@@ -1,0 +1,945 @@
+% written by table_simulation.py from the exam files; do not edit by hand
+\defres{mech100.rows}{\multicolumn{12}{l}{\emph{Covered by the training distribution}}\\
+Few informative variables & \cellcolor{red!25}0.28 & \textbf{0.60} & \cellcolor{red!25}0.27 & \cellcolor{red!25}0.17 & \cellcolor{red!25}0.20 & \cellcolor{red!25}0.17 & \cellcolor{red!25}0.20 & \cellcolor{red!25}0.28 & \cellcolor{red!25}0.23 & 0.56 & 0.30\\
+Outliers & \cellcolor{gray!12}0.57 & \textbf{0.75} & \cellcolor{gray!12}0.62 & \cellcolor{red!25}0.39 & \cellcolor{gray!12}0.58 & \cellcolor{red!25}0.44 & \cellcolor{gray!12}0.57 & \cellcolor{red!25}0.45 & \cellcolor{red!25}0.43 & 0.68 & 0.68\\
+Compositional data & \cellcolor{gray!12}0.72 & \textbf{0.83} & \cellcolor{gray!12}0.73 & \cellcolor{gray!26}0.63 & \cellcolor{gray!12}0.69 & \cellcolor{gray!26}0.61 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.65 & \cellcolor{gray!26}0.63 & 0.77 & 0.75\\
+Noise shared by groups of variables & 0.78 & \textbf{0.83} & \cellcolor{red!25}0.46 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.47 & \cellcolor{red!25}0.43 & \cellcolor{red!25}0.44 & \cellcolor{red!25}0.43 & 0.84\\
+Local responses & 0.75 & \textbf{0.79} & \cellcolor{gray!26}0.59 & 0.72 & 0.70 & 0.71 & \cellcolor{gray!12}0.69 & \cellcolor{gray!12}0.62 & \cellcolor{gray!12}0.69 & 0.75 & 0.75\\
+Two scales & 0.85 & \textbf{0.89} & \cellcolor{red!25}0.44 & 0.85 & 0.83 & 0.84 & 0.83 & \cellcolor{red!25}0.42 & \cellcolor{gray!12}0.75 & 0.86 & 0.85\\
+Rapidly varying responses & 0.86 & \textbf{0.88} & \cellcolor{red!25}0.55 & 0.82 & 0.82 & 0.80 & 0.79 & \cellcolor{gray!26}0.59 & \cellcolor{gray!12}0.76 & 0.79 & 0.86\\
+Categorical variables & 0.48 & \textbf{0.53} & 0.52 & \cellcolor{gray!12}0.41 & \cellcolor{gray!12}0.43 & \cellcolor{gray!12}0.41 & \cellcolor{gray!12}0.42 & 0.51 & 0.46 & 0.52 & 0.53\\
+Random walk & 0.78 & \textbf{0.79} & \cellcolor{gray!12}0.65 & 0.71 & 0.71 & 0.71 & 0.70 & \cellcolor{gray!12}0.66 & 0.71 & 0.76 & 0.78\\
+Missing values & 0.72 & \textbf{0.73} & 0.66 & \cellcolor{gray!12}0.59 & \cellcolor{gray!12}0.57 & \cellcolor{gray!12}0.56 & \cellcolor{gray!12}0.55 & 0.64 & \cellcolor{gray!12}0.63 & 0.68 & 0.72\\
+Linear, little noise & \textbf{0.91} & \textbf{0.91} & \cellcolor{gray!12}0.80 & \cellcolor{gray!12}0.80 & \cellcolor{gray!12}0.79 & \cellcolor{gray!12}0.77 & \cellcolor{gray!12}0.76 & \cellcolor{gray!12}0.72 & \cellcolor{gray!12}0.73 & \cellcolor{gray!12}0.79 & 0.91\\
+Linear, much noise & \textbf{0.47} & \textbf{0.47} & 0.42 & \cellcolor{gray!12}0.34 & \cellcolor{gray!12}0.33 & \cellcolor{gray!12}0.34 & \cellcolor{gray!12}0.33 & 0.43 & 0.40 & 0.45 & 0.47\\
+Rare groups & \textbf{0.62} & 0.61 & \cellcolor{gray!26}0.42 & \cellcolor{gray!12}0.44 & \cellcolor{gray!12}0.43 & \cellcolor{gray!12}0.45 & \cellcolor{gray!12}0.44 & \cellcolor{gray!12}0.50 & \cellcolor{gray!12}0.46 & \cellcolor{gray!12}0.51 & 0.62\\
+\addlinespace[1.5pt]
+Average & 0.68 & \textbf{0.74} & \cellcolor{gray!12}0.55 & \cellcolor{gray!12}0.57 & \cellcolor{gray!12}0.58 & \cellcolor{gray!12}0.56 & \cellcolor{gray!12}0.57 & \cellcolor{gray!26}0.53 & \cellcolor{gray!12}0.56 & 0.66 & 0.70\\
+\addlinespace[3pt]
+\multicolumn{12}{l}{\emph{Not covered by the training distribution}}\\
+Heavy-tailed noise & \cellcolor{gray!12}0.61 & \textbf{0.78} & \cellcolor{gray!12}0.65 & \cellcolor{red!25}0.47 & \cellcolor{gray!12}0.64 & \cellcolor{red!25}0.48 & \cellcolor{gray!12}0.62 & \cellcolor{red!25}0.46 & \cellcolor{gray!26}0.50 & 0.70 & 0.71\\
+Causal dependence among variables & 0.69 & \textbf{0.75} & \cellcolor{gray!26}0.49 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.58 & \cellcolor{gray!12}0.58 & \cellcolor{gray!26}0.47 & \cellcolor{gray!26}0.54 & \cellcolor{gray!12}0.57 & 0.73\\
+Rotating object & 0.94 & \textbf{0.95} & \cellcolor{red!25}0.51 & 0.93 & 0.92 & 0.88 & 0.88 & \cellcolor{red!25}0.57 & \cellcolor{gray!12}0.84 & 0.92 & 0.94\\
+Products of factors & \textbf{0.73} & \textbf{0.73} & \cellcolor{gray!26}0.45 & \cellcolor{gray!26}0.49 & \cellcolor{gray!26}0.49 & \cellcolor{gray!26}0.50 & \cellcolor{gray!26}0.49 & \cellcolor{red!25}0.41 & \cellcolor{gray!26}0.47 & \cellcolor{gray!26}0.49 & 0.73\\
+Observation-specific scale & \textbf{0.88} & \textbf{0.88} & \cellcolor{gray!12}0.71 & \cellcolor{gray!12}0.71 & \cellcolor{gray!12}0.72 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.67 & \cellcolor{red!25}0.58 & \cellcolor{gray!26}0.65 & \cellcolor{gray!12}0.71 & 0.88\\
+\addlinespace[1.5pt]
+Average & 0.77 & \textbf{0.82} & \cellcolor{gray!26}0.56 & \cellcolor{gray!12}0.64 & \cellcolor{gray!12}0.67 & \cellcolor{gray!26}0.62 & \cellcolor{gray!12}0.65 & \cellcolor{red!25}0.50 & \cellcolor{gray!26}0.60 & \cellcolor{gray!12}0.68 & 0.80\\
+\addlinespace[3pt]
+\multicolumn{12}{l}{\emph{Factors that affect only one feature other than the mean}}\\
+Only the variance & \cellcolor{red!25}0.10 & \textbf{0.43} & \cellcolor{gray!26}0.19 & \cellcolor{red!25}0.12 & \cellcolor{red!25}0.13 & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.12 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.11 & 0.41 & 0.19\\
+Only the skewness & \cellcolor{red!25}0.10 & \textbf{0.42} & \cellcolor{gray!26}0.14 & \cellcolor{red!25}0.10 & \cellcolor{gray!26}0.13 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.12 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.41 & 0.14\\
+Only the tails & \cellcolor{red!25}0.10 & \textbf{0.41} & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.40 & 0.12\\
+\addlinespace[1.5pt]
+Average & \cellcolor{red!25}0.10 & \textbf{0.42} & \cellcolor{gray!26}0.14 & \cellcolor{red!25}0.11 & \cellcolor{gray!26}0.13 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.12 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.41 & 0.15\\}
+\defres{mech100.se}{0.06}
+\defres{mech100.ahead}{16}
+\defres{mech100.level}{4}
+\defres{mech100.behind}{1}
+\defres{mech100.oracle.ahead}{19}
+\defres{mech100.avg.pca}{0.617}
+\defres{mech100.avg.place}{0.711}
+\defres{mech100.avg.mds1}{0.493}
+\defres{mech100.avg.tsne}{0.518}
+\defres{mech100.avg.tsne1}{0.540}
+\defres{mech100.avg.umap}{0.509}
+\defres{mech100.avg.umap1}{0.524}
+\defres{mech100.avg.kse}{0.462}
+\defres{mech100.avg.meta}{0.506}
+\defres{mech100.avg.placev}{0.627}
+\defres{mech100.in.pca}{0.68}
+\defres{mech100.in.place}{0.74}
+\defres{mech100.in.tsne1}{0.58}
+\defres{mech100.in.placev}{0.66}
+\defres{mech100.in.oracle}{0.70}
+\defres{mech100.in.n}{13}
+\defres{mech100.out.pca}{0.77}
+\defres{mech100.out.place}{0.82}
+\defres{mech100.out.tsne1}{0.67}
+\defres{mech100.out.placev}{0.68}
+\defres{mech100.out.oracle}{0.80}
+\defres{mech100.out.n}{5}
+\defres{mech100.err.pca}{0.10}
+\defres{mech100.err.place}{0.42}
+\defres{mech100.err.tsne1}{0.13}
+\defres{mech100.err.placev}{0.41}
+\defres{mech100.err.oracle}{0.15}
+\defres{mech100.err.n}{3}
+\defres{mech100.err.min}{0.41}
+\defres{mech100.err.max}{0.43}
+\defres{mech100.err.other}{0.19}
+\defres{mech100.avg.oracle}{0.644}
+\defres{mech100.avg.all}{0.714}
+\defres{mech100.avg18.tsne}{0.587}
+\defres{mech100.avg18.umap}{0.577}
+\defres{mech100.avg18.place}{0.760}
+\defres{mech100.avg18.pca}{0.703}
+\defres{mech100.short}{0.02}
+\defres{dim.median.100}{3}
+\defres{dim.q90.100}{13}
+\defres{dim.max.100}{30}
+\defres{mech100.avg.best2}{0.540}
+\defres{mech100.vis.ahead}{13}
+\defres{mech100.vis.level}{1}
+\defres{mech100.pca.gain}{0.094}
+\defres{mech100.pca.se}{0.002}
+\defres{mech100.vis.gain}{0.087}
+\defres{mech100.vis.se}{0.002}
+\defres{mech500.rows}{\multicolumn{12}{l}{\emph{Covered by the training distribution}}\\
+Few informative variables & \cellcolor{gray!26}0.60 & \textbf{0.81} & \cellcolor{gray!12}0.65 & \cellcolor{red!25}0.27 & \cellcolor{red!25}0.40 & \cellcolor{red!25}0.28 & \cellcolor{red!25}0.40 & \cellcolor{gray!12}0.66 & \cellcolor{red!25}0.46 & 0.76 & 0.66\\
+Outliers & \cellcolor{gray!12}0.73 & \textbf{0.86} & \cellcolor{gray!12}0.72 & \cellcolor{red!25}0.51 & \cellcolor{gray!26}0.65 & \cellcolor{red!25}0.51 & \cellcolor{gray!26}0.63 & \cellcolor{gray!26}0.60 & \cellcolor{red!25}0.55 & \cellcolor{gray!12}0.76 & 0.81\\
+Compositional data & 0.83 & \textbf{0.89} & 0.82 & \cellcolor{gray!12}0.74 & \cellcolor{gray!12}0.79 & \cellcolor{gray!12}0.70 & \cellcolor{gray!12}0.75 & \cellcolor{gray!26}0.69 & \cellcolor{gray!26}0.69 & 0.81 & 0.87\\
+Noise shared by groups of variables & \textbf{0.70} & 0.67 & \cellcolor{gray!12}0.59 & \cellcolor{gray!12}0.59 & \cellcolor{gray!12}0.58 & \cellcolor{gray!12}0.56 & \cellcolor{gray!12}0.56 & \cellcolor{gray!12}0.55 & \cellcolor{gray!12}0.54 & \cellcolor{gray!12}0.54 & 0.85\\
+Local responses & \textbf{0.92} & \textbf{0.92} & \cellcolor{gray!12}0.74 & 0.87 & 0.86 & 0.84 & 0.83 & \cellcolor{gray!12}0.75 & \cellcolor{gray!12}0.79 & 0.86 & 0.92\\
+Two scales & 0.92 & \textbf{0.93} & \cellcolor{red!25}0.53 & 0.89 & 0.88 & 0.85 & 0.84 & \cellcolor{red!25}0.53 & \cellcolor{gray!12}0.78 & 0.88 & 0.92\\
+Rapidly varying responses & \textbf{0.93} & \textbf{0.93} & \cellcolor{gray!26}0.67 & 0.89 & 0.89 & 0.85 & 0.84 & \cellcolor{gray!26}0.68 & \cellcolor{gray!12}0.80 & 0.85 & 0.93\\
+Categorical variables & 0.71 & \textbf{0.72} & 0.70 & \cellcolor{gray!12}0.53 & \cellcolor{gray!12}0.55 & \cellcolor{gray!12}0.53 & \cellcolor{gray!26}0.52 & 0.69 & \cellcolor{gray!12}0.59 & 0.69 & 0.71\\
+Random walk & \textbf{0.89} & \textbf{0.89} & \cellcolor{gray!12}0.76 & \cellcolor{gray!12}0.79 & 0.80 & \cellcolor{gray!12}0.77 & \cellcolor{gray!12}0.77 & \cellcolor{gray!12}0.77 & \cellcolor{gray!12}0.77 & 0.83 & 0.89\\
+Missing values & \textbf{0.87} & \textbf{0.87} & 0.78 & \cellcolor{gray!12}0.70 & \cellcolor{gray!12}0.71 & \cellcolor{gray!26}0.66 & \cellcolor{gray!26}0.66 & \cellcolor{gray!12}0.74 & \cellcolor{gray!12}0.73 & 0.79 & 0.87\\
+Linear, little noise & \textbf{0.96} & 0.95 & \cellcolor{gray!12}0.82 & \cellcolor{gray!12}0.82 & \cellcolor{gray!12}0.83 & \cellcolor{gray!12}0.78 & \cellcolor{gray!12}0.78 & \cellcolor{gray!26}0.74 & \cellcolor{gray!26}0.74 & \cellcolor{gray!12}0.81 & 0.96\\
+Linear, much noise & \textbf{0.75} & 0.74 & \cellcolor{gray!12}0.64 & \cellcolor{gray!26}0.51 & \cellcolor{gray!26}0.53 & \cellcolor{gray!26}0.51 & \cellcolor{gray!26}0.53 & 0.67 & \cellcolor{gray!12}0.61 & 0.69 & 0.75\\
+Rare groups & \textbf{0.82} & 0.81 & \cellcolor{red!25}0.52 & \cellcolor{gray!26}0.55 & \cellcolor{gray!26}0.57 & \cellcolor{gray!26}0.55 & \cellcolor{gray!26}0.57 & \cellcolor{gray!26}0.60 & \cellcolor{gray!26}0.55 & \cellcolor{gray!26}0.62 & 0.82\\
+\addlinespace[1.5pt]
+Average & 0.82 & \textbf{0.85} & \cellcolor{gray!12}0.69 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.69 & \cellcolor{gray!26}0.64 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.66 & 0.76 & 0.84\\
+\addlinespace[3pt]
+\multicolumn{12}{l}{\emph{Not covered by the training distribution}}\\
+Heavy-tailed noise & \cellcolor{gray!12}0.79 & \textbf{0.89} & \cellcolor{gray!12}0.74 & \cellcolor{red!25}0.57 & \cellcolor{gray!12}0.73 & \cellcolor{red!25}0.58 & \cellcolor{gray!12}0.71 & \cellcolor{red!25}0.59 & \cellcolor{red!25}0.59 & \cellcolor{gray!12}0.77 & 0.85\\
+Causal dependence among variables & 0.78 & \textbf{0.79} & \cellcolor{gray!26}0.58 & \cellcolor{gray!12}0.66 & \cellcolor{gray!12}0.66 & \cellcolor{gray!12}0.64 & \cellcolor{gray!12}0.64 & \cellcolor{gray!26}0.56 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.62 & 0.80\\
+Rotating object & \textbf{0.97} & \textbf{0.97} & \cellcolor{red!25}0.54 & 0.95 & 0.95 & 0.88 & 0.88 & \cellcolor{red!25}0.59 & \cellcolor{gray!12}0.85 & 0.95 & 0.97\\
+Products of factors & \textbf{0.87} & 0.86 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.56 & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.56 & \cellcolor{red!25}0.46 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.55 & 0.87\\
+Observation-specific scale & \textbf{0.94} & 0.93 & \cellcolor{gray!26}0.68 & \cellcolor{gray!26}0.73 & \cellcolor{gray!26}0.73 & \cellcolor{gray!26}0.69 & \cellcolor{gray!26}0.69 & \cellcolor{red!25}0.55 & \cellcolor{gray!26}0.66 & \cellcolor{gray!26}0.70 & 0.94\\
+\addlinespace[1.5pt]
+Average & 0.87 & \textbf{0.89} & \cellcolor{gray!26}0.61 & \cellcolor{gray!26}0.69 & \cellcolor{gray!12}0.73 & \cellcolor{gray!26}0.67 & \cellcolor{gray!12}0.70 & \cellcolor{red!25}0.55 & \cellcolor{gray!26}0.64 & \cellcolor{gray!12}0.72 & 0.89\\
+\addlinespace[3pt]
+\multicolumn{12}{l}{\emph{Factors that affect only one feature other than the mean}}\\
+Only the variance & \cellcolor{red!25}0.10 & \textbf{0.51} & \cellcolor{gray!26}0.22 & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.13 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.11 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.11 & 0.48 & 0.22\\
+Only the skewness & \cellcolor{red!25}0.10 & \textbf{0.57} & \cellcolor{red!25}0.19 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.14 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.13 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.54 & 0.19\\
+Only the tails & \cellcolor{red!25}0.10 & \textbf{0.68} & \cellcolor{red!25}0.29 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.17 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.14 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.67 & 0.29\\
+\addlinespace[1.5pt]
+Average & \cellcolor{red!25}0.10 & \textbf{0.59} & \cellcolor{red!25}0.23 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.15 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.13 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.10 & 0.56 & 0.23\\}
+\defres{mech500.se}{0.05}
+\defres{mech500.ahead}{10}
+\defres{mech500.level}{5}
+\defres{mech500.behind}{6}
+\defres{mech500.oracle.ahead}{14}
+\defres{mech500.avg.pca}{0.728}
+\defres{mech500.avg.place}{0.820}
+\defres{mech500.avg.mds1}{0.602}
+\defres{mech500.avg.tsne}{0.593}
+\defres{mech500.avg.tsne1}{0.624}
+\defres{mech500.avg.umap}{0.573}
+\defres{mech500.avg.umap1}{0.598}
+\defres{mech500.avg.kse}{0.559}
+\defres{mech500.avg.meta}{0.577}
+\defres{mech500.avg.placev}{0.722}
+\defres{mech500.in.pca}{0.82}
+\defres{mech500.in.place}{0.85}
+\defres{mech500.in.tsne1}{0.69}
+\defres{mech500.in.placev}{0.76}
+\defres{mech500.in.oracle}{0.84}
+\defres{mech500.in.n}{13}
+\defres{mech500.out.pca}{0.87}
+\defres{mech500.out.place}{0.89}
+\defres{mech500.out.tsne1}{0.73}
+\defres{mech500.out.placev}{0.72}
+\defres{mech500.out.oracle}{0.89}
+\defres{mech500.out.n}{5}
+\defres{mech500.err.pca}{0.10}
+\defres{mech500.err.place}{0.59}
+\defres{mech500.err.tsne1}{0.15}
+\defres{mech500.err.placev}{0.56}
+\defres{mech500.err.oracle}{0.23}
+\defres{mech500.err.n}{3}
+\defres{mech500.err.min}{0.51}
+\defres{mech500.err.max}{0.68}
+\defres{mech500.err.other}{0.29}
+\defres{mech500.avg.oracle}{0.767}
+\defres{mech500.avg.all}{0.826}
+\defres{mech500.avg18.tsne}{0.675}
+\defres{mech500.avg18.umap}{0.651}
+\defres{mech500.avg18.place}{0.859}
+\defres{mech500.avg18.pca}{0.832}
+\defres{mech500.short}{0.04}
+\defres{dim.median.500}{3}
+\defres{dim.q90.500}{11}
+\defres{dim.max.500}{28}
+\defres{mech500.avg.best2}{0.624}
+\defres{mech500.vis.ahead}{10}
+\defres{mech500.vis.level}{1}
+\defres{mech500.pca.gain}{0.092}
+\defres{mech500.pca.se}{0.002}
+\defres{mech500.vis.gain}{0.098}
+\defres{mech500.vis.se}{0.002}
+\defres{settings.rows}{Kernel-spectral & 0.25, 2--3 & 0.44 & 0.54 & PCA & 10, raw & 0.56 & 0.65\\
+Kernel-spectral & 0.25, 2--5 & 0.52 & 0.62 & PCA & 20, raw & 0.55 & 0.63\\
+Kernel-spectral & 0.25, 2--10 & 0.55 & 0.66 & PCA & 50, raw & 0.52 & 0.60\\
+Kernel-spectral & 0.5, 2--3$^*$ & 0.46 & 0.56 & UMAP & 5 & 0.47 & 0.52\\
+Kernel-spectral & 0.5, 2--5 & 0.54 & 0.64 & UMAP & 15$^*$ & 0.51 & 0.57\\
+Kernel-spectral & 0.5, 2--10 & 0.57 & 0.67 & UMAP & 30 & 0.52 & 0.58\\
+Kernel-spectral & 0.75, 2--3 & 0.47 & 0.57 & UMAP & 50 & 0.52 & 0.59\\
+Kernel-spectral & 0.75, 2--5 & 0.55 & 0.65 & UMAP & 5, raw & 0.46 & 0.50\\
+Kernel-spectral & 0.75, 2--10 & 0.58 & 0.67 & UMAP & 15, raw & 0.50 & 0.56\\
+MDS (Manhattan) & 2$^*$ & 0.49 & 0.60 & UMAP & 30, raw & 0.51 & 0.57\\
+MDS (Manhattan) & 3 & 0.56 & 0.67 & UMAP & 50, raw & 0.51 & 0.57\\
+MDS (Manhattan) & 5 & 0.58 & 0.70 & UMAP (Manhattan) & 5 & 0.48 & 0.54\\
+MDS (Manhattan) & 10 & 0.59 & 0.69 & UMAP (Manhattan) & 15$^*$ & 0.52 & 0.60\\
+MDS (Manhattan) & 20 & 0.57 & 0.67 & UMAP (Manhattan) & 30 & 0.53 & 0.61\\
+Meta-visualization & $^*$ & 0.51 & 0.58 & UMAP (Manhattan) & 50 & 0.53 & 0.61\\
+PCA & selected$^*$ & 0.62 & 0.73 & t-SNE & 5 & 0.46 & 0.52\\
+PCA & 1 & 0.32 & 0.38 & t-SNE & 15 & 0.50 & 0.57\\
+PCA & 2 & 0.48 & 0.58 & t-SNE & 30$^*$ & 0.52 & 0.59\\
+PCA & 3 & 0.55 & 0.65 & t-SNE & 50 & 0.53 & 0.61\\
+PCA & 5 & 0.57 & 0.67 & t-SNE & 5, raw & 0.45 & 0.50\\
+PCA & 10 & 0.57 & 0.66 & t-SNE & 15, raw & 0.49 & 0.55\\
+PCA & 20 & 0.55 & 0.64 & t-SNE & 30, raw & 0.51 & 0.57\\
+PCA & 50 & 0.53 & 0.61 & t-SNE & 50, raw & 0.52 & 0.59\\
+PCA & 1, raw & 0.31 & 0.36 & t-SNE (Manhattan) & 5 & 0.48 & 0.54\\
+PCA & 2, raw & 0.46 & 0.55 & t-SNE (Manhattan) & 15 & 0.52 & 0.60\\
+PCA & 3, raw & 0.52 & 0.62 & t-SNE (Manhattan) & 30$^*$ & 0.54 & 0.62\\
+PCA & 5, raw & 0.55 & 0.64 & t-SNE (Manhattan) & 50 & 0.55 & 0.64\\}
+\defres{tuning.rows}{PCA & Number of dimensions & Parallel analysis$^*$ & 0.62 & 0.73 & -- & --\\
+ &  & 1 & 0.32 & 0.38 & 0.31 & 0.36\\
+ &  & 2 & 0.48 & 0.58 & 0.46 & 0.55\\
+ &  & 3 & 0.55 & 0.65 & 0.52 & 0.62\\
+ &  & 5 & 0.57 & 0.67 & 0.55 & 0.64\\
+ &  & 10 & 0.57 & 0.66 & 0.56 & 0.65\\
+ &  & 20 & 0.55 & 0.64 & 0.55 & 0.63\\
+ &  & 50 & 0.53 & 0.61 & 0.52 & 0.60\\
+\addlinespace[2pt]
+MDS (Manhattan) & Number of dimensions & 2$^*$ & 0.49 & 0.60 & -- & --\\
+ &  & 3 & 0.56 & 0.67 & -- & --\\
+ &  & 5 & 0.58 & 0.70 & -- & --\\
+ &  & 10 & 0.59 & 0.69 & -- & --\\
+ &  & 20 & 0.57 & 0.67 & -- & --\\
+\addlinespace[2pt]
+t-SNE & Perplexity & 5 & 0.46 & 0.52 & 0.45 & 0.50\\
+ &  & 15 & 0.50 & 0.57 & 0.49 & 0.55\\
+ &  & 30$^*$ & 0.52 & 0.59 & 0.51 & 0.57\\
+ &  & 50 & 0.53 & 0.61 & 0.52 & 0.59\\
+\addlinespace[2pt]
+t-SNE (Manhattan) & Perplexity & 5 & 0.48 & 0.54 & -- & --\\
+ &  & 15 & 0.52 & 0.60 & -- & --\\
+ &  & 30$^*$ & 0.54 & 0.62 & -- & --\\
+ &  & 50 & 0.55 & 0.64 & -- & --\\
+\addlinespace[2pt]
+UMAP & Number of neighbors & 5 & 0.47 & 0.52 & 0.46 & 0.50\\
+ &  & 15$^*$ & 0.51 & 0.57 & 0.50 & 0.56\\
+ &  & 30 & 0.52 & 0.58 & 0.51 & 0.57\\
+ &  & 50 & 0.52 & 0.59 & 0.51 & 0.57\\
+\addlinespace[2pt]
+UMAP (Manhattan) & Number of neighbors & 5 & 0.48 & 0.54 & -- & --\\
+ &  & 15$^*$ & 0.52 & 0.60 & -- & --\\
+ &  & 30 & 0.53 & 0.61 & -- & --\\
+ &  & 50 & 0.53 & 0.61 & -- & --\\
+\addlinespace[2pt]
+Kernel-spectral embedding & Bandwidth, eigenvectors & 0.25, 2 to 3 & 0.44 & 0.54 & -- & --\\
+ &  & 0.25, 2 to 5 & 0.52 & 0.62 & -- & --\\
+ &  & 0.25, 2 to 10 & 0.55 & 0.66 & -- & --\\
+ &  & 0.5, 2 to 3$^*$ & 0.46 & 0.56 & -- & --\\
+ &  & 0.5, 2 to 5 & 0.54 & 0.64 & -- & --\\
+ &  & 0.5, 2 to 10 & 0.57 & 0.67 & -- & --\\
+ &  & 0.75, 2 to 3 & 0.47 & 0.57 & -- & --\\
+ &  & 0.75, 2 to 5 & 0.55 & 0.65 & -- & --\\
+ &  & 0.75, 2 to 10 & 0.58 & 0.67 & -- & --\\
+\addlinespace[2pt]
+Meta-visualization & None & --$^*$ & 0.51 & 0.58 & -- & --\\}
+\defres{settings.n}{54}
+\defres{sig.se}{0.02}
+\defres{sig.mean.100.0.25.PCA}{0.60}
+\defres{sig.mean.100.0.25.MDS1}{0.61}
+\defres{sig.mean.100.0.25.tSNE}{0.60}
+\defres{sig.mean.100.0.25.tSNE1}{0.60}
+\defres{sig.mean.100.0.25.UMAP}{0.60}
+\defres{sig.mean.100.0.25.UMAP1}{0.58}
+\defres{sig.mean.100.0.25.KSE}{0.63}
+\defres{sig.mean.100.0.25.Meta}{0.64}
+\defres{sig.mean.100.0.25.PLACE}{0.57}
+\defres{sig.mean.100.0.25.PLACEv}{0.62}
+\defres{sig.mean.100.0.5.PCA}{0.86}
+\defres{sig.mean.100.0.5.MDS1}{0.84}
+\defres{sig.mean.100.0.5.tSNE}{0.71}
+\defres{sig.mean.100.0.5.tSNE1}{0.70}
+\defres{sig.mean.100.0.5.UMAP}{0.73}
+\defres{sig.mean.100.0.5.UMAP1}{0.69}
+\defres{sig.mean.100.0.5.KSE}{0.86}
+\defres{sig.mean.100.0.5.Meta}{0.83}
+\defres{sig.mean.100.0.5.PLACE}{0.85}
+\defres{sig.mean.100.0.5.PLACEv}{0.86}
+\defres{sig.mean.100.1.PCA}{0.97}
+\defres{sig.mean.100.1.MDS1}{0.96}
+\defres{sig.mean.100.1.tSNE}{0.89}
+\defres{sig.mean.100.1.tSNE1}{0.88}
+\defres{sig.mean.100.1.UMAP}{0.89}
+\defres{sig.mean.100.1.UMAP1}{0.89}
+\defres{sig.mean.100.1.KSE}{0.97}
+\defres{sig.mean.100.1.Meta}{0.95}
+\defres{sig.mean.100.1.PLACE}{0.97}
+\defres{sig.mean.100.1.PLACEv}{0.97}
+\defres{sig.mean.100.2.PCA}{1.00}
+\defres{sig.mean.100.2.MDS1}{1.00}
+\defres{sig.mean.100.2.tSNE}{0.99}
+\defres{sig.mean.100.2.tSNE1}{0.99}
+\defres{sig.mean.100.2.UMAP}{0.99}
+\defres{sig.mean.100.2.UMAP1}{0.98}
+\defres{sig.mean.100.2.KSE}{1.00}
+\defres{sig.mean.100.2.Meta}{0.99}
+\defres{sig.mean.100.2.PLACE}{0.99}
+\defres{sig.mean.100.2.PLACEv}{0.99}
+\defres{sig.mean.100.4.PCA}{1.00}
+\defres{sig.mean.100.4.MDS1}{1.00}
+\defres{sig.mean.100.4.tSNE}{1.00}
+\defres{sig.mean.100.4.tSNE1}{1.00}
+\defres{sig.mean.100.4.UMAP}{1.00}
+\defres{sig.mean.100.4.UMAP1}{1.00}
+\defres{sig.mean.100.4.KSE}{1.00}
+\defres{sig.mean.100.4.Meta}{1.00}
+\defres{sig.mean.100.4.PLACE}{1.00}
+\defres{sig.mean.100.4.PLACEv}{1.00}
+\defres{sig.mean.100.8.PCA}{1.00}
+\defres{sig.mean.100.8.MDS1}{1.00}
+\defres{sig.mean.100.8.tSNE}{1.00}
+\defres{sig.mean.100.8.tSNE1}{1.00}
+\defres{sig.mean.100.8.UMAP}{1.00}
+\defres{sig.mean.100.8.UMAP1}{1.00}
+\defres{sig.mean.100.8.KSE}{1.00}
+\defres{sig.mean.100.8.Meta}{1.00}
+\defres{sig.mean.100.8.PLACE}{1.00}
+\defres{sig.mean.100.8.PLACEv}{1.00}
+\defres{sig.mean.500.0.25.PCA}{0.49}
+\defres{sig.mean.500.0.25.MDS1}{0.52}
+\defres{sig.mean.500.0.25.tSNE}{0.53}
+\defres{sig.mean.500.0.25.tSNE1}{0.52}
+\defres{sig.mean.500.0.25.UMAP}{0.53}
+\defres{sig.mean.500.0.25.UMAP1}{0.54}
+\defres{sig.mean.500.0.25.KSE}{0.52}
+\defres{sig.mean.500.0.25.Meta}{0.53}
+\defres{sig.mean.500.0.25.PLACE}{0.50}
+\defres{sig.mean.500.0.25.PLACEv}{0.52}
+\defres{sig.mean.500.0.5.PCA}{0.57}
+\defres{sig.mean.500.0.5.MDS1}{0.58}
+\defres{sig.mean.500.0.5.tSNE}{0.57}
+\defres{sig.mean.500.0.5.tSNE1}{0.57}
+\defres{sig.mean.500.0.5.UMAP}{0.57}
+\defres{sig.mean.500.0.5.UMAP1}{0.59}
+\defres{sig.mean.500.0.5.KSE}{0.60}
+\defres{sig.mean.500.0.5.Meta}{0.62}
+\defres{sig.mean.500.0.5.PLACE}{0.53}
+\defres{sig.mean.500.0.5.PLACEv}{0.56}
+\defres{sig.mean.500.1.PCA}{0.88}
+\defres{sig.mean.500.1.MDS1}{0.85}
+\defres{sig.mean.500.1.tSNE}{0.67}
+\defres{sig.mean.500.1.tSNE1}{0.67}
+\defres{sig.mean.500.1.UMAP}{0.68}
+\defres{sig.mean.500.1.UMAP1}{0.67}
+\defres{sig.mean.500.1.KSE}{0.89}
+\defres{sig.mean.500.1.Meta}{0.84}
+\defres{sig.mean.500.1.PLACE}{0.86}
+\defres{sig.mean.500.1.PLACEv}{0.86}
+\defres{sig.mean.500.2.PCA}{0.99}
+\defres{sig.mean.500.2.MDS1}{0.99}
+\defres{sig.mean.500.2.tSNE}{0.87}
+\defres{sig.mean.500.2.tSNE1}{0.90}
+\defres{sig.mean.500.2.UMAP}{0.87}
+\defres{sig.mean.500.2.UMAP1}{0.88}
+\defres{sig.mean.500.2.KSE}{0.99}
+\defres{sig.mean.500.2.Meta}{0.97}
+\defres{sig.mean.500.2.PLACE}{0.99}
+\defres{sig.mean.500.2.PLACEv}{0.99}
+\defres{sig.mean.500.4.PCA}{1.00}
+\defres{sig.mean.500.4.MDS1}{1.00}
+\defres{sig.mean.500.4.tSNE}{0.99}
+\defres{sig.mean.500.4.tSNE1}{0.99}
+\defres{sig.mean.500.4.UMAP}{0.99}
+\defres{sig.mean.500.4.UMAP1}{0.99}
+\defres{sig.mean.500.4.KSE}{1.00}
+\defres{sig.mean.500.4.Meta}{0.99}
+\defres{sig.mean.500.4.PLACE}{1.00}
+\defres{sig.mean.500.4.PLACEv}{1.00}
+\defres{sig.mean.500.8.PCA}{1.00}
+\defres{sig.mean.500.8.MDS1}{1.00}
+\defres{sig.mean.500.8.tSNE}{1.00}
+\defres{sig.mean.500.8.tSNE1}{1.00}
+\defres{sig.mean.500.8.UMAP}{1.00}
+\defres{sig.mean.500.8.UMAP1}{1.00}
+\defres{sig.mean.500.8.KSE}{1.00}
+\defres{sig.mean.500.8.Meta}{1.00}
+\defres{sig.mean.500.8.PLACE}{1.00}
+\defres{sig.mean.500.8.PLACEv}{1.00}
+\defres{sig.variance.100.0.25.PCA}{0.49}
+\defres{sig.variance.100.0.25.MDS1}{0.50}
+\defres{sig.variance.100.0.25.tSNE}{0.51}
+\defres{sig.variance.100.0.25.tSNE1}{0.53}
+\defres{sig.variance.100.0.25.UMAP}{0.51}
+\defres{sig.variance.100.0.25.UMAP1}{0.53}
+\defres{sig.variance.100.0.25.KSE}{0.48}
+\defres{sig.variance.100.0.25.Meta}{0.50}
+\defres{sig.variance.100.0.25.PLACE}{0.52}
+\defres{sig.variance.100.0.25.PLACEv}{0.53}
+\defres{sig.variance.100.0.5.PCA}{0.48}
+\defres{sig.variance.100.0.5.MDS1}{0.50}
+\defres{sig.variance.100.0.5.tSNE}{0.49}
+\defres{sig.variance.100.0.5.tSNE1}{0.54}
+\defres{sig.variance.100.0.5.UMAP}{0.52}
+\defres{sig.variance.100.0.5.UMAP1}{0.54}
+\defres{sig.variance.100.0.5.KSE}{0.48}
+\defres{sig.variance.100.0.5.Meta}{0.51}
+\defres{sig.variance.100.0.5.PLACE}{0.82}
+\defres{sig.variance.100.0.5.PLACEv}{0.84}
+\defres{sig.variance.100.1.PCA}{0.49}
+\defres{sig.variance.100.1.MDS1}{0.53}
+\defres{sig.variance.100.1.tSNE}{0.53}
+\defres{sig.variance.100.1.tSNE1}{0.61}
+\defres{sig.variance.100.1.UMAP}{0.55}
+\defres{sig.variance.100.1.UMAP1}{0.62}
+\defres{sig.variance.100.1.KSE}{0.50}
+\defres{sig.variance.100.1.Meta}{0.52}
+\defres{sig.variance.100.1.PLACE}{0.97}
+\defres{sig.variance.100.1.PLACEv}{0.97}
+\defres{sig.variance.100.2.PCA}{0.50}
+\defres{sig.variance.100.2.MDS1}{0.73}
+\defres{sig.variance.100.2.tSNE}{0.60}
+\defres{sig.variance.100.2.tSNE1}{0.74}
+\defres{sig.variance.100.2.UMAP}{0.61}
+\defres{sig.variance.100.2.UMAP1}{0.75}
+\defres{sig.variance.100.2.KSE}{0.49}
+\defres{sig.variance.100.2.Meta}{0.57}
+\defres{sig.variance.100.2.PLACE}{0.99}
+\defres{sig.variance.100.2.PLACEv}{0.99}
+\defres{sig.variance.100.4.PCA}{0.49}
+\defres{sig.variance.100.4.MDS1}{0.99}
+\defres{sig.variance.100.4.tSNE}{0.70}
+\defres{sig.variance.100.4.tSNE1}{0.96}
+\defres{sig.variance.100.4.UMAP}{0.71}
+\defres{sig.variance.100.4.UMAP1}{0.96}
+\defres{sig.variance.100.4.KSE}{0.54}
+\defres{sig.variance.100.4.Meta}{0.66}
+\defres{sig.variance.100.4.PLACE}{1.00}
+\defres{sig.variance.100.4.PLACEv}{1.00}
+\defres{sig.variance.100.8.PCA}{0.51}
+\defres{sig.variance.100.8.MDS1}{1.00}
+\defres{sig.variance.100.8.tSNE}{0.87}
+\defres{sig.variance.100.8.tSNE1}{1.00}
+\defres{sig.variance.100.8.UMAP}{0.90}
+\defres{sig.variance.100.8.UMAP1}{1.00}
+\defres{sig.variance.100.8.KSE}{0.57}
+\defres{sig.variance.100.8.Meta}{0.91}
+\defres{sig.variance.100.8.PLACE}{1.00}
+\defres{sig.variance.100.8.PLACEv}{1.00}
+\defres{sig.variance.500.0.25.PCA}{0.49}
+\defres{sig.variance.500.0.25.MDS1}{0.50}
+\defres{sig.variance.500.0.25.tSNE}{0.49}
+\defres{sig.variance.500.0.25.tSNE1}{0.51}
+\defres{sig.variance.500.0.25.UMAP}{0.51}
+\defres{sig.variance.500.0.25.UMAP1}{0.52}
+\defres{sig.variance.500.0.25.KSE}{0.49}
+\defres{sig.variance.500.0.25.Meta}{0.50}
+\defres{sig.variance.500.0.25.PLACE}{0.50}
+\defres{sig.variance.500.0.25.PLACEv}{0.49}
+\defres{sig.variance.500.0.5.PCA}{0.47}
+\defres{sig.variance.500.0.5.MDS1}{0.48}
+\defres{sig.variance.500.0.5.tSNE}{0.47}
+\defres{sig.variance.500.0.5.tSNE1}{0.50}
+\defres{sig.variance.500.0.5.UMAP}{0.50}
+\defres{sig.variance.500.0.5.UMAP1}{0.52}
+\defres{sig.variance.500.0.5.KSE}{0.49}
+\defres{sig.variance.500.0.5.Meta}{0.48}
+\defres{sig.variance.500.0.5.PLACE}{0.48}
+\defres{sig.variance.500.0.5.PLACEv}{0.49}
+\defres{sig.variance.500.1.PCA}{0.47}
+\defres{sig.variance.500.1.MDS1}{0.51}
+\defres{sig.variance.500.1.tSNE}{0.50}
+\defres{sig.variance.500.1.tSNE1}{0.53}
+\defres{sig.variance.500.1.UMAP}{0.53}
+\defres{sig.variance.500.1.UMAP1}{0.54}
+\defres{sig.variance.500.1.KSE}{0.48}
+\defres{sig.variance.500.1.Meta}{0.50}
+\defres{sig.variance.500.1.PLACE}{0.87}
+\defres{sig.variance.500.1.PLACEv}{0.87}
+\defres{sig.variance.500.2.PCA}{0.48}
+\defres{sig.variance.500.2.MDS1}{0.54}
+\defres{sig.variance.500.2.tSNE}{0.50}
+\defres{sig.variance.500.2.tSNE1}{0.55}
+\defres{sig.variance.500.2.UMAP}{0.52}
+\defres{sig.variance.500.2.UMAP1}{0.58}
+\defres{sig.variance.500.2.KSE}{0.49}
+\defres{sig.variance.500.2.Meta}{0.50}
+\defres{sig.variance.500.2.PLACE}{0.99}
+\defres{sig.variance.500.2.PLACEv}{0.99}
+\defres{sig.variance.500.4.PCA}{0.48}
+\defres{sig.variance.500.4.MDS1}{0.84}
+\defres{sig.variance.500.4.tSNE}{0.52}
+\defres{sig.variance.500.4.tSNE1}{0.70}
+\defres{sig.variance.500.4.UMAP}{0.55}
+\defres{sig.variance.500.4.UMAP1}{0.68}
+\defres{sig.variance.500.4.KSE}{0.50}
+\defres{sig.variance.500.4.Meta}{0.52}
+\defres{sig.variance.500.4.PLACE}{1.00}
+\defres{sig.variance.500.4.PLACEv}{1.00}
+\defres{sig.variance.500.8.PCA}{0.47}
+\defres{sig.variance.500.8.MDS1}{1.00}
+\defres{sig.variance.500.8.tSNE}{0.54}
+\defres{sig.variance.500.8.tSNE1}{0.94}
+\defres{sig.variance.500.8.UMAP}{0.55}
+\defres{sig.variance.500.8.UMAP1}{0.92}
+\defres{sig.variance.500.8.KSE}{0.50}
+\defres{sig.variance.500.8.Meta}{0.53}
+\defres{sig.variance.500.8.PLACE}{1.00}
+\defres{sig.variance.500.8.PLACEv}{1.00}
+\defres{sig.skewness.100.0.25.PCA}{0.50}
+\defres{sig.skewness.100.0.25.MDS1}{0.49}
+\defres{sig.skewness.100.0.25.tSNE}{0.49}
+\defres{sig.skewness.100.0.25.tSNE1}{0.50}
+\defres{sig.skewness.100.0.25.UMAP}{0.49}
+\defres{sig.skewness.100.0.25.UMAP1}{0.52}
+\defres{sig.skewness.100.0.25.KSE}{0.49}
+\defres{sig.skewness.100.0.25.Meta}{0.48}
+\defres{sig.skewness.100.0.25.PLACE}{0.49}
+\defres{sig.skewness.100.0.25.PLACEv}{0.52}
+\defres{sig.skewness.100.0.5.PCA}{0.49}
+\defres{sig.skewness.100.0.5.MDS1}{0.49}
+\defres{sig.skewness.100.0.5.tSNE}{0.50}
+\defres{sig.skewness.100.0.5.tSNE1}{0.50}
+\defres{sig.skewness.100.0.5.UMAP}{0.50}
+\defres{sig.skewness.100.0.5.UMAP1}{0.52}
+\defres{sig.skewness.100.0.5.KSE}{0.49}
+\defres{sig.skewness.100.0.5.Meta}{0.49}
+\defres{sig.skewness.100.0.5.PLACE}{0.62}
+\defres{sig.skewness.100.0.5.PLACEv}{0.65}
+\defres{sig.skewness.100.1.PCA}{0.50}
+\defres{sig.skewness.100.1.MDS1}{0.51}
+\defres{sig.skewness.100.1.tSNE}{0.51}
+\defres{sig.skewness.100.1.tSNE1}{0.53}
+\defres{sig.skewness.100.1.UMAP}{0.52}
+\defres{sig.skewness.100.1.UMAP1}{0.56}
+\defres{sig.skewness.100.1.KSE}{0.49}
+\defres{sig.skewness.100.1.Meta}{0.49}
+\defres{sig.skewness.100.1.PLACE}{0.93}
+\defres{sig.skewness.100.1.PLACEv}{0.93}
+\defres{sig.skewness.100.2.PCA}{0.48}
+\defres{sig.skewness.100.2.MDS1}{0.59}
+\defres{sig.skewness.100.2.tSNE}{0.51}
+\defres{sig.skewness.100.2.tSNE1}{0.59}
+\defres{sig.skewness.100.2.UMAP}{0.51}
+\defres{sig.skewness.100.2.UMAP1}{0.60}
+\defres{sig.skewness.100.2.KSE}{0.51}
+\defres{sig.skewness.100.2.Meta}{0.51}
+\defres{sig.skewness.100.2.PLACE}{0.99}
+\defres{sig.skewness.100.2.PLACEv}{0.99}
+\defres{sig.skewness.100.4.PCA}{0.46}
+\defres{sig.skewness.100.4.MDS1}{0.77}
+\defres{sig.skewness.100.4.tSNE}{0.51}
+\defres{sig.skewness.100.4.tSNE1}{0.75}
+\defres{sig.skewness.100.4.UMAP}{0.54}
+\defres{sig.skewness.100.4.UMAP1}{0.72}
+\defres{sig.skewness.100.4.KSE}{0.48}
+\defres{sig.skewness.100.4.Meta}{0.51}
+\defres{sig.skewness.100.4.PLACE}{1.00}
+\defres{sig.skewness.100.4.PLACEv}{1.00}
+\defres{sig.skewness.100.8.PCA}{0.48}
+\defres{sig.skewness.100.8.MDS1}{0.98}
+\defres{sig.skewness.100.8.tSNE}{0.55}
+\defres{sig.skewness.100.8.tSNE1}{0.95}
+\defres{sig.skewness.100.8.UMAP}{0.54}
+\defres{sig.skewness.100.8.UMAP1}{0.95}
+\defres{sig.skewness.100.8.KSE}{0.48}
+\defres{sig.skewness.100.8.Meta}{0.53}
+\defres{sig.skewness.100.8.PLACE}{1.00}
+\defres{sig.skewness.100.8.PLACEv}{1.00}
+\defres{sig.skewness.500.0.25.PCA}{0.48}
+\defres{sig.skewness.500.0.25.MDS1}{0.50}
+\defres{sig.skewness.500.0.25.tSNE}{0.49}
+\defres{sig.skewness.500.0.25.tSNE1}{0.50}
+\defres{sig.skewness.500.0.25.UMAP}{0.51}
+\defres{sig.skewness.500.0.25.UMAP1}{0.49}
+\defres{sig.skewness.500.0.25.KSE}{0.48}
+\defres{sig.skewness.500.0.25.Meta}{0.49}
+\defres{sig.skewness.500.0.25.PLACE}{0.48}
+\defres{sig.skewness.500.0.25.PLACEv}{0.50}
+\defres{sig.skewness.500.0.5.PCA}{0.47}
+\defres{sig.skewness.500.0.5.MDS1}{0.47}
+\defres{sig.skewness.500.0.5.tSNE}{0.50}
+\defres{sig.skewness.500.0.5.tSNE1}{0.50}
+\defres{sig.skewness.500.0.5.UMAP}{0.52}
+\defres{sig.skewness.500.0.5.UMAP1}{0.52}
+\defres{sig.skewness.500.0.5.KSE}{0.47}
+\defres{sig.skewness.500.0.5.Meta}{0.48}
+\defres{sig.skewness.500.0.5.PLACE}{0.49}
+\defres{sig.skewness.500.0.5.PLACEv}{0.50}
+\defres{sig.skewness.500.1.PCA}{0.48}
+\defres{sig.skewness.500.1.MDS1}{0.50}
+\defres{sig.skewness.500.1.tSNE}{0.49}
+\defres{sig.skewness.500.1.tSNE1}{0.51}
+\defres{sig.skewness.500.1.UMAP}{0.51}
+\defres{sig.skewness.500.1.UMAP1}{0.53}
+\defres{sig.skewness.500.1.KSE}{0.49}
+\defres{sig.skewness.500.1.Meta}{0.47}
+\defres{sig.skewness.500.1.PLACE}{0.60}
+\defres{sig.skewness.500.1.PLACEv}{0.62}
+\defres{sig.skewness.500.2.PCA}{0.47}
+\defres{sig.skewness.500.2.MDS1}{0.51}
+\defres{sig.skewness.500.2.tSNE}{0.49}
+\defres{sig.skewness.500.2.tSNE1}{0.52}
+\defres{sig.skewness.500.2.UMAP}{0.50}
+\defres{sig.skewness.500.2.UMAP1}{0.54}
+\defres{sig.skewness.500.2.KSE}{0.50}
+\defres{sig.skewness.500.2.Meta}{0.49}
+\defres{sig.skewness.500.2.PLACE}{0.96}
+\defres{sig.skewness.500.2.PLACEv}{0.96}
+\defres{sig.skewness.500.4.PCA}{0.49}
+\defres{sig.skewness.500.4.MDS1}{0.55}
+\defres{sig.skewness.500.4.tSNE}{0.49}
+\defres{sig.skewness.500.4.tSNE1}{0.56}
+\defres{sig.skewness.500.4.UMAP}{0.51}
+\defres{sig.skewness.500.4.UMAP1}{0.60}
+\defres{sig.skewness.500.4.KSE}{0.49}
+\defres{sig.skewness.500.4.Meta}{0.49}
+\defres{sig.skewness.500.4.PLACE}{1.00}
+\defres{sig.skewness.500.4.PLACEv}{0.99}
+\defres{sig.skewness.500.8.PCA}{0.49}
+\defres{sig.skewness.500.8.MDS1}{0.84}
+\defres{sig.skewness.500.8.tSNE}{0.51}
+\defres{sig.skewness.500.8.tSNE1}{0.69}
+\defres{sig.skewness.500.8.UMAP}{0.52}
+\defres{sig.skewness.500.8.UMAP1}{0.69}
+\defres{sig.skewness.500.8.KSE}{0.48}
+\defres{sig.skewness.500.8.Meta}{0.50}
+\defres{sig.skewness.500.8.PLACE}{1.00}
+\defres{sig.skewness.500.8.PLACEv}{1.00}
+\defres{sig.dependence.100.0.25.PCA}{0.63}
+\defres{sig.dependence.100.0.25.MDS1}{0.55}
+\defres{sig.dependence.100.0.25.tSNE}{0.56}
+\defres{sig.dependence.100.0.25.tSNE1}{0.56}
+\defres{sig.dependence.100.0.25.UMAP}{0.55}
+\defres{sig.dependence.100.0.25.UMAP1}{0.56}
+\defres{sig.dependence.100.0.25.KSE}{0.54}
+\defres{sig.dependence.100.0.25.Meta}{0.58}
+\defres{sig.dependence.100.0.25.PLACE}{0.57}
+\defres{sig.dependence.100.0.25.PLACEv}{0.58}
+\defres{sig.dependence.100.0.5.PCA}{0.76}
+\defres{sig.dependence.100.0.5.MDS1}{0.61}
+\defres{sig.dependence.100.0.5.tSNE}{0.63}
+\defres{sig.dependence.100.0.5.tSNE1}{0.60}
+\defres{sig.dependence.100.0.5.UMAP}{0.63}
+\defres{sig.dependence.100.0.5.UMAP1}{0.61}
+\defres{sig.dependence.100.0.5.KSE}{0.62}
+\defres{sig.dependence.100.0.5.Meta}{0.67}
+\defres{sig.dependence.100.0.5.PLACE}{0.73}
+\defres{sig.dependence.100.0.5.PLACEv}{0.71}
+\defres{sig.dependence.100.1.PCA}{0.89}
+\defres{sig.dependence.100.1.MDS1}{0.63}
+\defres{sig.dependence.100.1.tSNE}{0.74}
+\defres{sig.dependence.100.1.tSNE1}{0.71}
+\defres{sig.dependence.100.1.UMAP}{0.74}
+\defres{sig.dependence.100.1.UMAP1}{0.71}
+\defres{sig.dependence.100.1.KSE}{0.63}
+\defres{sig.dependence.100.1.Meta}{0.74}
+\defres{sig.dependence.100.1.PLACE}{0.89}
+\defres{sig.dependence.100.1.PLACEv}{0.84}
+\defres{sig.dependence.100.2.PCA}{0.97}
+\defres{sig.dependence.100.2.MDS1}{0.66}
+\defres{sig.dependence.100.2.tSNE}{0.87}
+\defres{sig.dependence.100.2.tSNE1}{0.85}
+\defres{sig.dependence.100.2.UMAP}{0.87}
+\defres{sig.dependence.100.2.UMAP1}{0.85}
+\defres{sig.dependence.100.2.KSE}{0.66}
+\defres{sig.dependence.100.2.Meta}{0.86}
+\defres{sig.dependence.100.2.PLACE}{0.97}
+\defres{sig.dependence.100.2.PLACEv}{0.92}
+\defres{sig.dependence.100.4.PCA}{0.99}
+\defres{sig.dependence.100.4.MDS1}{0.69}
+\defres{sig.dependence.100.4.tSNE}{0.95}
+\defres{sig.dependence.100.4.tSNE1}{0.94}
+\defres{sig.dependence.100.4.UMAP}{0.97}
+\defres{sig.dependence.100.4.UMAP1}{0.96}
+\defres{sig.dependence.100.4.KSE}{0.67}
+\defres{sig.dependence.100.4.Meta}{0.96}
+\defres{sig.dependence.100.4.PLACE}{0.99}
+\defres{sig.dependence.100.4.PLACEv}{0.97}
+\defres{sig.dependence.100.8.PCA}{1.00}
+\defres{sig.dependence.100.8.MDS1}{0.71}
+\defres{sig.dependence.100.8.tSNE}{0.99}
+\defres{sig.dependence.100.8.tSNE1}{0.98}
+\defres{sig.dependence.100.8.UMAP}{1.00}
+\defres{sig.dependence.100.8.UMAP1}{0.99}
+\defres{sig.dependence.100.8.KSE}{0.69}
+\defres{sig.dependence.100.8.Meta}{0.99}
+\defres{sig.dependence.100.8.PLACE}{1.00}
+\defres{sig.dependence.100.8.PLACEv}{0.99}
+\defres{sig.dependence.500.0.25.PCA}{0.48}
+\defres{sig.dependence.500.0.25.MDS1}{0.48}
+\defres{sig.dependence.500.0.25.tSNE}{0.50}
+\defres{sig.dependence.500.0.25.tSNE1}{0.50}
+\defres{sig.dependence.500.0.25.UMAP}{0.52}
+\defres{sig.dependence.500.0.25.UMAP1}{0.53}
+\defres{sig.dependence.500.0.25.KSE}{0.49}
+\defres{sig.dependence.500.0.25.Meta}{0.51}
+\defres{sig.dependence.500.0.25.PLACE}{0.49}
+\defres{sig.dependence.500.0.25.PLACEv}{0.49}
+\defres{sig.dependence.500.0.5.PCA}{0.53}
+\defres{sig.dependence.500.0.5.MDS1}{0.53}
+\defres{sig.dependence.500.0.5.tSNE}{0.51}
+\defres{sig.dependence.500.0.5.tSNE1}{0.50}
+\defres{sig.dependence.500.0.5.UMAP}{0.53}
+\defres{sig.dependence.500.0.5.UMAP1}{0.53}
+\defres{sig.dependence.500.0.5.KSE}{0.53}
+\defres{sig.dependence.500.0.5.Meta}{0.53}
+\defres{sig.dependence.500.0.5.PLACE}{0.51}
+\defres{sig.dependence.500.0.5.PLACEv}{0.53}
+\defres{sig.dependence.500.1.PCA}{0.63}
+\defres{sig.dependence.500.1.MDS1}{0.57}
+\defres{sig.dependence.500.1.tSNE}{0.53}
+\defres{sig.dependence.500.1.tSNE1}{0.54}
+\defres{sig.dependence.500.1.UMAP}{0.56}
+\defres{sig.dependence.500.1.UMAP1}{0.55}
+\defres{sig.dependence.500.1.KSE}{0.56}
+\defres{sig.dependence.500.1.Meta}{0.56}
+\defres{sig.dependence.500.1.PLACE}{0.56}
+\defres{sig.dependence.500.1.PLACEv}{0.59}
+\defres{sig.dependence.500.2.PCA}{0.77}
+\defres{sig.dependence.500.2.MDS1}{0.63}
+\defres{sig.dependence.500.2.tSNE}{0.60}
+\defres{sig.dependence.500.2.tSNE1}{0.57}
+\defres{sig.dependence.500.2.UMAP}{0.60}
+\defres{sig.dependence.500.2.UMAP1}{0.60}
+\defres{sig.dependence.500.2.KSE}{0.65}
+\defres{sig.dependence.500.2.Meta}{0.66}
+\defres{sig.dependence.500.2.PLACE}{0.77}
+\defres{sig.dependence.500.2.PLACEv}{0.76}
+\defres{sig.dependence.500.4.PCA}{0.91}
+\defres{sig.dependence.500.4.MDS1}{0.68}
+\defres{sig.dependence.500.4.tSNE}{0.69}
+\defres{sig.dependence.500.4.tSNE1}{0.68}
+\defres{sig.dependence.500.4.UMAP}{0.70}
+\defres{sig.dependence.500.4.UMAP1}{0.67}
+\defres{sig.dependence.500.4.KSE}{0.70}
+\defres{sig.dependence.500.4.Meta}{0.76}
+\defres{sig.dependence.500.4.PLACE}{0.93}
+\defres{sig.dependence.500.4.PLACEv}{0.89}
+\defres{sig.dependence.500.8.PCA}{0.98}
+\defres{sig.dependence.500.8.MDS1}{0.77}
+\defres{sig.dependence.500.8.tSNE}{0.83}
+\defres{sig.dependence.500.8.tSNE1}{0.82}
+\defres{sig.dependence.500.8.UMAP}{0.82}
+\defres{sig.dependence.500.8.UMAP1}{0.80}
+\defres{sig.dependence.500.8.KSE}{0.77}
+\defres{sig.dependence.500.8.Meta}{0.88}
+\defres{sig.dependence.500.8.PLACE}{0.98}
+\defres{sig.dependence.500.8.PLACEv}{0.95}
+\defres{sig.var.other}{0.62}
+\defres{sig.skew.other}{0.56}
+\defres{sig.need.100.PLACE}{1.63}
+\defres{sig.need.100.MDS1}{2.66}
+\defres{sig.need.500.PLACE}{1.36}
+\defres{sig.need.500.MDS1}{1.86}
+\defres{sigall.rows}{Mean & 100 & 0.17 & 0.60 & 0.57 & 0.61 & 0.60 & 0.60 & 0.60 & 0.58 & 0.63 & \textbf{0.64} & 0.62\\
+ &  & 0.23 & \textbf{0.86} & 0.85 & 0.84 & \cellcolor{gray!12}0.71 & \cellcolor{gray!12}0.70 & \cellcolor{gray!12}0.73 & \cellcolor{gray!12}0.69 & \textbf{0.86} & 0.83 & \textbf{0.86}\\
+ &  & 0.33 & \textbf{0.97} & \textbf{0.97} & 0.96 & 0.89 & 0.88 & 0.89 & 0.89 & \textbf{0.97} & 0.95 & \textbf{0.97}\\
+ &  & 0.47 & \textbf{1.00} & 0.99 & \textbf{1.00} & 0.99 & 0.99 & 0.99 & 0.98 & \textbf{1.00} & 0.99 & 0.99\\
+ &  & 0.66 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00}\\
+ &  & 0.93 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00}\\
+\addlinespace[2pt]
+ & 500 & 0.07 & 0.49 & 0.50 & 0.52 & 0.53 & 0.52 & 0.53 & \textbf{0.54} & 0.52 & 0.53 & 0.52\\
+ &  & 0.10 & 0.57 & 0.53 & 0.58 & 0.57 & 0.57 & 0.57 & 0.59 & 0.60 & \textbf{0.62} & 0.56\\
+ &  & 0.15 & 0.88 & 0.86 & 0.85 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.68 & \cellcolor{gray!26}0.67 & \textbf{0.89} & 0.84 & 0.86\\
+ &  & 0.21 & \textbf{0.99} & \textbf{0.99} & \textbf{0.99} & \cellcolor{gray!12}0.87 & 0.90 & \cellcolor{gray!12}0.87 & \cellcolor{gray!12}0.88 & \textbf{0.99} & 0.97 & \textbf{0.99}\\
+ &  & 0.30 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & 0.99 & 0.99 & 0.99 & 0.99 & \textbf{1.00} & 0.99 & \textbf{1.00}\\
+ &  & 0.42 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00}\\
+\midrule
+Variance & 100 & 1.28 & 0.49 & 0.52 & 0.50 & 0.51 & \textbf{0.53} & 0.51 & \textbf{0.53} & 0.48 & 0.50 & \textbf{0.53}\\
+ &  & 1.41 & \cellcolor{red!25}0.48 & 0.82 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.51 & \textbf{0.84}\\
+ &  & 1.63 & \cellcolor{red!25}0.49 & \textbf{0.97} & \cellcolor{red!25}0.53 & \cellcolor{red!25}0.53 & \cellcolor{red!25}0.61 & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.62 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.52 & \textbf{0.97}\\
+ &  & 2.00 & \cellcolor{red!25}0.50 & \textbf{0.99} & \cellcolor{gray!26}0.73 & \cellcolor{red!25}0.60 & \cellcolor{gray!26}0.74 & \cellcolor{red!25}0.61 & \cellcolor{gray!26}0.75 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.57 & \textbf{0.99}\\
+ &  & 2.66 & \cellcolor{red!25}0.49 & \textbf{1.00} & 0.99 & \cellcolor{red!25}0.70 & 0.96 & \cellcolor{gray!26}0.71 & 0.96 & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.66 & \textbf{1.00}\\
+ &  & 3.99 & \cellcolor{red!25}0.51 & \textbf{1.00} & \textbf{1.00} & \cellcolor{gray!12}0.87 & \textbf{1.00} & \cellcolor{gray!12}0.90 & \textbf{1.00} & \cellcolor{red!25}0.57 & 0.91 & \textbf{1.00}\\
+\addlinespace[2pt]
+ & 500 & 1.12 & 0.49 & 0.50 & 0.50 & 0.49 & 0.51 & 0.51 & \textbf{0.52} & 0.49 & 0.50 & 0.49\\
+ &  & 1.17 & 0.47 & 0.48 & 0.48 & 0.47 & 0.50 & 0.50 & \textbf{0.52} & 0.49 & 0.48 & 0.49\\
+ &  & 1.24 & \cellcolor{red!25}0.47 & \textbf{0.87} & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.53 & \cellcolor{red!25}0.53 & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.50 & \textbf{0.87}\\
+ &  & 1.36 & \cellcolor{red!25}0.48 & \textbf{0.99} & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.58 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.50 & \textbf{0.99}\\
+ &  & 1.55 & \cellcolor{red!25}0.48 & \textbf{1.00} & \cellcolor{gray!12}0.84 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.70 & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.68 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.52 & \textbf{1.00}\\
+ &  & 1.86 & \cellcolor{red!25}0.47 & \textbf{1.00} & \textbf{1.00} & \cellcolor{red!25}0.54 & 0.94 & \cellcolor{red!25}0.55 & 0.92 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.53 & \textbf{1.00}\\
+\midrule
+Skewness & 100 & $\pm0.20$ & 0.50 & 0.49 & 0.49 & 0.49 & 0.50 & 0.49 & \textbf{0.52} & 0.49 & 0.48 & \textbf{0.52}\\
+ &  & $\pm0.29$ & \cellcolor{gray!12}0.49 & 0.62 & \cellcolor{gray!12}0.49 & \cellcolor{gray!12}0.50 & \cellcolor{gray!12}0.50 & \cellcolor{gray!12}0.50 & \cellcolor{gray!12}0.52 & \cellcolor{gray!12}0.49 & \cellcolor{gray!12}0.49 & \textbf{0.65}\\
+ &  & $\pm0.41$ & \cellcolor{red!25}0.50 & \textbf{0.93} & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.53 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.56 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.49 & \textbf{0.93}\\
+ &  & $\pm0.58$ & \cellcolor{red!25}0.48 & \textbf{0.99} & \cellcolor{red!25}0.59 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.59 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.60 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.51 & \textbf{0.99}\\
+ &  & $\pm0.82$ & \cellcolor{red!25}0.46 & \textbf{1.00} & \cellcolor{gray!26}0.77 & \cellcolor{red!25}0.51 & \cellcolor{gray!26}0.75 & \cellcolor{red!25}0.54 & \cellcolor{gray!26}0.72 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.51 & \textbf{1.00}\\
+ &  & $\pm1.16$ & \cellcolor{red!25}0.48 & \textbf{1.00} & 0.98 & \cellcolor{red!25}0.55 & 0.95 & \cellcolor{red!25}0.54 & 0.95 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.53 & \textbf{1.00}\\
+\addlinespace[2pt]
+ & 500 & $\pm0.09$ & 0.48 & 0.48 & 0.50 & 0.49 & 0.50 & \textbf{0.51} & 0.49 & 0.48 & 0.49 & 0.50\\
+ &  & $\pm0.13$ & 0.47 & 0.49 & 0.47 & 0.50 & 0.50 & \textbf{0.52} & \textbf{0.52} & 0.47 & 0.48 & 0.50\\
+ &  & $\pm0.18$ & \cellcolor{gray!12}0.48 & 0.60 & \cellcolor{gray!12}0.50 & \cellcolor{gray!12}0.49 & \cellcolor{gray!12}0.51 & \cellcolor{gray!12}0.51 & 0.53 & \cellcolor{gray!12}0.49 & \cellcolor{gray!12}0.47 & \textbf{0.62}\\
+ &  & $\pm0.26$ & \cellcolor{red!25}0.47 & \textbf{0.96} & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.54 & \cellcolor{red!25}0.50 & \cellcolor{red!25}0.49 & \textbf{0.96}\\
+ &  & $\pm0.37$ & \cellcolor{red!25}0.49 & \textbf{1.00} & \cellcolor{red!25}0.55 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.56 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.60 & \cellcolor{red!25}0.49 & \cellcolor{red!25}0.49 & 0.99\\
+ &  & $\pm0.52$ & \cellcolor{red!25}0.49 & \textbf{1.00} & \cellcolor{gray!12}0.84 & \cellcolor{red!25}0.51 & \cellcolor{red!25}0.69 & \cellcolor{red!25}0.52 & \cellcolor{red!25}0.69 & \cellcolor{red!25}0.48 & \cellcolor{red!25}0.50 & \textbf{1.00}\\
+\midrule
+Dependence & 100 & 0.09 & \textbf{0.63} & 0.57 & 0.55 & 0.56 & 0.56 & 0.55 & 0.56 & 0.54 & 0.58 & 0.58\\
+ &  & 0.12 & \textbf{0.76} & 0.73 & \cellcolor{gray!12}0.61 & \cellcolor{gray!12}0.63 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.63 & \cellcolor{gray!12}0.61 & \cellcolor{gray!12}0.62 & 0.67 & 0.71\\
+ &  & 0.17 & \textbf{0.89} & \textbf{0.89} & \cellcolor{gray!26}0.63 & \cellcolor{gray!12}0.74 & \cellcolor{gray!12}0.71 & \cellcolor{gray!12}0.74 & \cellcolor{gray!12}0.71 & \cellcolor{gray!26}0.63 & \cellcolor{gray!12}0.74 & 0.84\\
+ &  & 0.24 & \textbf{0.97} & \textbf{0.97} & \cellcolor{red!25}0.66 & \cellcolor{gray!12}0.87 & \cellcolor{gray!12}0.85 & \cellcolor{gray!12}0.87 & \cellcolor{gray!12}0.85 & \cellcolor{red!25}0.66 & \cellcolor{gray!12}0.86 & 0.92\\
+ &  & 0.34 & \textbf{0.99} & \textbf{0.99} & \cellcolor{red!25}0.69 & 0.95 & 0.94 & 0.97 & 0.96 & \cellcolor{red!25}0.67 & 0.96 & 0.97\\
+ &  & 0.48 & \textbf{1.00} & \textbf{1.00} & \cellcolor{gray!26}0.71 & 0.99 & 0.98 & \textbf{1.00} & 0.99 & \cellcolor{red!25}0.69 & 0.99 & 0.99\\
+\addlinespace[2pt]
+ & 500 & 0.017 & 0.48 & 0.49 & 0.48 & 0.50 & 0.50 & 0.52 & \textbf{0.53} & 0.49 & 0.51 & 0.49\\
+ &  & 0.024 & \textbf{0.53} & 0.51 & \textbf{0.53} & 0.51 & 0.50 & \textbf{0.53} & \textbf{0.53} & \textbf{0.53} & \textbf{0.53} & \textbf{0.53}\\
+ &  & 0.034 & \textbf{0.63} & 0.56 & 0.57 & \cellcolor{gray!12}0.53 & 0.54 & 0.56 & 0.55 & 0.56 & 0.56 & 0.59\\
+ &  & 0.048 & \textbf{0.77} & \textbf{0.77} & \cellcolor{gray!12}0.63 & \cellcolor{gray!12}0.60 & \cellcolor{gray!26}0.57 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.65 & \cellcolor{gray!12}0.66 & 0.76\\
+ &  & 0.068 & 0.91 & \textbf{0.93} & \cellcolor{gray!26}0.68 & \cellcolor{gray!26}0.69 & \cellcolor{gray!26}0.68 & \cellcolor{gray!26}0.70 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.70 & \cellcolor{gray!12}0.76 & 0.89\\
+ &  & 0.096 & \textbf{0.98} & \textbf{0.98} & \cellcolor{gray!26}0.77 & \cellcolor{gray!12}0.83 & \cellcolor{gray!12}0.82 & \cellcolor{gray!12}0.82 & \cellcolor{gray!12}0.80 & \cellcolor{gray!26}0.77 & \cellcolor{gray!12}0.88 & 0.95\\}
+\defres{tail.se}{0.02}
+\defres{tail.1.PCA}{0.22}
+\defres{tail.1.MDS1}{0.54}
+\defres{tail.1.tSNE}{0.19}
+\defres{tail.1.tSNE1}{0.47}
+\defres{tail.1.UMAP}{0.20}
+\defres{tail.1.UMAP1}{0.46}
+\defres{tail.1.KSE}{0.25}
+\defres{tail.1.Meta}{0.21}
+\defres{tail.1.PLACE}{0.70}
+\defres{tail.1.PLACEv}{0.65}
+\defres{tail.15.PCA}{0.52}
+\defres{tail.15.MDS1}{0.64}
+\defres{tail.15.tSNE}{0.39}
+\defres{tail.15.tSNE1}{0.59}
+\defres{tail.15.UMAP}{0.40}
+\defres{tail.15.UMAP1}{0.58}
+\defres{tail.15.KSE}{0.43}
+\defres{tail.15.Meta}{0.42}
+\defres{tail.15.PLACE}{0.74}
+\defres{tail.15.PLACEv}{0.68}
+\defres{tail.2.PCA}{0.64}
+\defres{tail.2.MDS1}{0.67}
+\defres{tail.2.tSNE}{0.50}
+\defres{tail.2.tSNE1}{0.62}
+\defres{tail.2.UMAP}{0.51}
+\defres{tail.2.UMAP1}{0.62}
+\defres{tail.2.KSE}{0.53}
+\defres{tail.2.Meta}{0.53}
+\defres{tail.2.PLACE}{0.75}
+\defres{tail.2.PLACEv}{0.69}
+\defres{tail.3.PCA}{0.73}
+\defres{tail.3.MDS1}{0.70}
+\defres{tail.3.tSNE}{0.59}
+\defres{tail.3.tSNE1}{0.65}
+\defres{tail.3.UMAP}{0.59}
+\defres{tail.3.UMAP1}{0.64}
+\defres{tail.3.KSE}{0.62}
+\defres{tail.3.Meta}{0.61}
+\defres{tail.3.PLACE}{0.76}
+\defres{tail.3.PLACEv}{0.70}
+\defres{tail.5.PCA}{0.77}
+\defres{tail.5.MDS1}{0.71}
+\defres{tail.5.tSNE}{0.65}
+\defres{tail.5.tSNE1}{0.67}
+\defres{tail.5.UMAP}{0.64}
+\defres{tail.5.UMAP1}{0.66}
+\defres{tail.5.KSE}{0.66}
+\defres{tail.5.Meta}{0.65}
+\defres{tail.5.PLACE}{0.78}
+\defres{tail.5.PLACEv}{0.71}
+\defres{tail.inf.PCA}{0.80}
+\defres{tail.inf.MDS1}{0.73}
+\defres{tail.inf.tSNE}{0.69}
+\defres{tail.inf.tSNE1}{0.69}
+\defres{tail.inf.UMAP}{0.68}
+\defres{tail.inf.UMAP1}{0.68}
+\defres{tail.inf.KSE}{0.69}
+\defres{tail.inf.Meta}{0.67}
+\defres{tail.inf.PLACE}{0.79}
+\defres{tail.inf.PLACEv}{0.73}
+\defres{comp.rows}{(a) No additional variables & 0.76 & \cellcolor{gray!12}0.72 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.66 & \cellcolor{gray!26}0.59 & \textbf{0.82} & 0.81\\
+(b) $100$ ratios & \cellcolor{red!25}0.44 & \cellcolor{red!25}0.28 & \cellcolor{red!25}0.38 & \cellcolor{red!25}0.38 & \cellcolor{gray!26}0.59 & \cellcolor{gray!12}0.64 & \cellcolor{gray!26}0.58 & \textbf{0.81} & \textbf{0.81}\\
+(c) $100$ weighted sums & \cellcolor{red!25}0.45 & \cellcolor{red!25}0.40 & \cellcolor{red!25}0.46 & \cellcolor{red!25}0.46 & \cellcolor{red!25}0.47 & \cellcolor{gray!26}0.55 & \cellcolor{gray!26}0.57 & \textbf{0.81} & 0.80\\
+(d) Strong signal & 0.89 & 0.83 & 0.85 & 0.85 & 0.83 & \cellcolor{gray!26}0.64 & \cellcolor{red!25}0.35 & 0.90 & \textbf{0.91}\\
+(e) Strong signal, $100$ copies & \cellcolor{gray!26}0.67 & \cellcolor{red!25}0.52 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.68 & 0.84 & \cellcolor{gray!26}0.64 & \cellcolor{red!25}0.37 & \textbf{0.90} & \textbf{0.90}\\}
+\defres{comp.cut}{(a) No additional variables & 0.76 & \cellcolor{gray!12}0.72 & \cellcolor{gray!12}0.67 & \cellcolor{gray!12}0.67 & \textbf{0.82} & 0.81\\
+(b) $100$ ratios & \cellcolor{red!25}0.44 & \cellcolor{red!25}0.28 & \cellcolor{red!25}0.38 & \cellcolor{red!25}0.38 & \textbf{0.81} & \textbf{0.81}\\
+(c) $100$ weighted sums & \cellcolor{red!25}0.45 & \cellcolor{red!25}0.40 & \cellcolor{red!25}0.46 & \cellcolor{red!25}0.46 & \textbf{0.81} & 0.80\\
+(d) Strong signal & 0.89 & 0.83 & 0.85 & 0.85 & 0.90 & \textbf{0.91}\\
+(e) Strong signal, $100$ copies & \cellcolor{gray!26}0.67 & \cellcolor{red!25}0.52 & \cellcolor{gray!26}0.67 & \cellcolor{gray!26}0.68 & \textbf{0.90} & \textbf{0.90}\\}
+\defres{comp.se}{0.03}
+\defres{comp.a.PCA}{0.76}
+\defres{comp.a.tSNE}{0.67}
+\defres{comp.a.UMAP}{0.67}
+\defres{comp.a.MDS1}{0.72}
+\defres{comp.a.PLACE}{0.82}
+\defres{comp.a.PLACEv}{0.81}
+\defres{comp.b.PCA}{0.44}
+\defres{comp.b.tSNE}{0.38}
+\defres{comp.b.UMAP}{0.38}
+\defres{comp.b.MDS1}{0.28}
+\defres{comp.b.PLACE}{0.81}
+\defres{comp.b.PLACEv}{0.81}
+\defres{comp.c.PCA}{0.45}
+\defres{comp.c.tSNE}{0.46}
+\defres{comp.c.UMAP}{0.46}
+\defres{comp.c.MDS1}{0.40}
+\defres{comp.c.PLACE}{0.81}
+\defres{comp.c.PLACEv}{0.80}
+\defres{comp.d.PCA}{0.89}
+\defres{comp.d.tSNE}{0.85}
+\defres{comp.d.UMAP}{0.85}
+\defres{comp.d.MDS1}{0.83}
+\defres{comp.d.PLACE}{0.90}
+\defres{comp.d.PLACEv}{0.91}
+\defres{comp.e.PCA}{0.67}
+\defres{comp.e.tSNE}{0.67}
+\defres{comp.e.UMAP}{0.68}
+\defres{comp.e.MDS1}{0.52}
+\defres{comp.e.PLACE}{0.90}
+\defres{comp.e.PLACEv}{0.90}
+\defres{cal.60.60.rep}{0.55}
+\defres{cal.60.60.rec}{0.51}
+\defres{cal.100.5000.rep}{0.78}
+\defres{cal.100.5000.rec}{0.72}
+\defres{cal.200.100.rep}{0.57}
+\defres{cal.200.100.rec}{0.55}
+\defres{cal.300.600.rep}{0.57}
+\defres{cal.300.600.rec}{0.59}
+\defres{cal.500.1000.rep}{0.58}
+\defres{cal.500.1000.rec}{0.58}
+\defres{cal.600.100.rep}{0.44}
+\defres{cal.600.100.rec}{0.46}
+\defres{cal.800.300.rep}{0.57}
+\defres{cal.800.300.rec}{0.53}
+\defres{cal.1000.100.rep}{0.47}
+\defres{cal.1000.100.rec}{0.48}
+\defres{cal.single}{0.07}
+\defres{cal.max}{0.07}
+\defres{cal.corr}{0.94}
+\defres{cal.shares}{0.000}
+\defres{cal.errors}{0.27}
+\defres{cal.n}{144}
+\defres{prac.se}{0.06}
+\defres{prac.rows}{Distances between groups & 0.91 & 1.00 & 0.91 & 0.90 & 0.77 & 0.82 & 0.99\\
+Spreads of the groups & 0.91 & 0.96 & 0.89 & 0.42 & 0.47 & 0.47 & 0.92\\
+After a negligible change & 1.00 & 1.00 & 1.00 & 0.87 & 0.75 & 0.86 & 1.00\\}
+\defres{prac.bet.pca2}{0.91}
+\defres{prac.size.pca2}{0.91}
+\defres{prac.again.pca2}{1.00}
+\defres{prac.bet.pca}{1.00}
+\defres{prac.size.pca}{0.96}
+\defres{prac.again.pca}{1.00}
+\defres{prac.bet.mds}{0.91}
+\defres{prac.size.mds}{0.89}
+\defres{prac.again.mds}{1.00}
+\defres{prac.bet.tsne}{0.90}
+\defres{prac.size.tsne}{0.42}
+\defres{prac.again.tsne}{0.87}
+\defres{prac.bet.umap}{0.77}
+\defres{prac.size.umap}{0.47}
+\defres{prac.again.umap}{0.75}
+\defres{prac.bet.map}{0.82}
+\defres{prac.size.map}{0.47}
+\defres{prac.again.map}{0.86}
+\defres{prac.bet.pos}{0.99}
+\defres{prac.size.pos}{0.92}
+\defres{prac.again.pos}{1.00}
+\defres{noise.recovered}{0.06}
+\defres{noise.max}{0.13}
+\defres{noise.sil.pca2}{0.36}
+\defres{noise.sil.tsne}{0.35}
+\defres{noise.sil.umap}{0.38}
+\defres{noise.sil.mds}{0.36}
+\defres{noise.sil.ref}{0.36}
+\defres{noise.sil.map}{0.45}
+\defres{noise.sil.pos}{0.58}

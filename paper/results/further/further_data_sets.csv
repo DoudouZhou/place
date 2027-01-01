@@ -1,0 +1,1201 @@
+name,n,p,categorical,measure,method,d,model,recovered,value
+Guerry,85,19,True,stability,KSE,,,,0.3823529411764707
+Guerry,85,19,True,stability,MDS,,,,0.2282352941176471
+Guerry,85,19,True,stability,Meta,,,,0.3847058823529412
+Guerry,85,19,True,stability,PCA,,,,0.4705882352941177
+Guerry,85,19,True,stability,PLACE,,,0.8003107370801559,0.8623529411764709
+Guerry,85,19,True,stability,"PLACE, visualization",,,,0.6623529411764706
+Guerry,85,19,True,stability,UMAP,,,,0.4623529411764704
+Guerry,85,19,True,stability,"UMAP, Manhattan",,,,0.3564705882352941
+Guerry,85,19,True,stability,t-SNE,,,,0.4682352941176471
+Guerry,85,19,True,stability,"t-SNE, Manhattan",,,,0.38
+kommos,88,20,True,stability,KSE,,,,0.4806818181818181
+kommos,88,20,True,stability,MDS,,,,0.4909090909090909
+kommos,88,20,True,stability,Meta,,,,0.4909090909090909
+kommos,88,20,True,stability,PCA,,,,0.6147727272727272
+kommos,88,20,True,stability,PLACE,,,0.913175234925669,0.9079545454545456
+kommos,88,20,True,stability,"PLACE, visualization",,,,0.7250000000000001
+kommos,88,20,True,stability,UMAP,,,,0.5420454545454546
+kommos,88,20,True,stability,"UMAP, Manhattan",,,,0.4795454545454545
+kommos,88,20,True,stability,t-SNE,,,,0.5795454545454546
+kommos,88,20,True,stability,"t-SNE, Manhattan",,,,0.5215909090909091
+MockJury,113,15,True,stability,KSE,,,,0.1796460176991151
+MockJury,113,15,True,stability,MDS,,,,0.1557522123893805
+MockJury,113,15,True,stability,Meta,,,,0.2725663716814159
+MockJury,113,15,True,stability,PCA,,,,0.3309734513274336
+MockJury,113,15,True,stability,PLACE,,,0.5008989087929073,0.7017699115044248
+MockJury,113,15,True,stability,"PLACE, visualization",,,,0.6601769911504426
+MockJury,113,15,True,stability,UMAP,,,,0.2973451327433628
+MockJury,113,15,True,stability,"UMAP, Manhattan",,,,0.2345132743362832
+MockJury,113,15,True,stability,t-SNE,,,,0.3017699115044248
+MockJury,113,15,True,stability,"t-SNE, Manhattan",,,,0.2530973451327434
+Sonar,208,60,True,stability,KSE,,,,0.123076923076923
+Sonar,208,60,True,stability,MDS,,,,0.1331730769230769
+Sonar,208,60,True,stability,Meta,,,,0.3504807692307692
+Sonar,208,60,True,stability,PCA,,,,0.4480769230769231
+Sonar,208,60,True,stability,PLACE,,,0.8427472016432991,0.8879807692307694
+Sonar,208,60,True,stability,"PLACE, visualization",,,,0.6899038461538461
+Sonar,208,60,True,stability,UMAP,,,,0.4052884615384614
+Sonar,208,60,True,stability,"UMAP, Manhattan",,,,0.2932692307692308
+Sonar,208,60,True,stability,t-SNE,,,,0.3913461538461539
+Sonar,208,60,True,stability,"t-SNE, Manhattan",,,,0.3245192307692308
+vargas.wheat1.traits,126,16,True,stability,KSE,,,,0.219047619047619
+vargas.wheat1.traits,126,16,True,stability,MDS,,,,0.1992063492063492
+vargas.wheat1.traits,126,16,True,stability,Meta,,,,0.4222222222222221
+vargas.wheat1.traits,126,16,True,stability,PCA,,,,0.6444444444444445
+vargas.wheat1.traits,126,16,True,stability,PLACE,,,0.5246564763067223,0.622222222222222
+vargas.wheat1.traits,126,16,True,stability,"PLACE, visualization",,,,0.5595238095238093
+vargas.wheat1.traits,126,16,True,stability,UMAP,,,,0.5214285714285714
+vargas.wheat1.traits,126,16,True,stability,"UMAP, Manhattan",,,,0.4388888888888889
+vargas.wheat1.traits,126,16,True,stability,t-SNE,,,,0.5325396825396824
+vargas.wheat1.traits,126,16,True,stability,"t-SNE, Manhattan",,,,0.4595238095238094
+HC,244,17,True,stability,KSE,,,,0.060655737704918
+HC,244,17,True,stability,MDS,,,,0.0577868852459016
+HC,244,17,True,stability,Meta,,,,0.1245901639344262
+HC,244,17,True,stability,PCA,,,,0.3045081967213115
+HC,244,17,True,stability,PLACE,,,0.4047684308650709,0.6622950819672131
+HC,244,17,True,stability,"PLACE, visualization",,,,0.5508196721311476
+HC,244,17,True,stability,UMAP,,,,0.1831967213114754
+HC,244,17,True,stability,"UMAP, Manhattan",,,,0.1155737704918032
+HC,244,17,True,stability,t-SNE,,,,0.2311475409836065
+HC,244,17,True,stability,"t-SNE, Manhattan",,,,0.1413934426229508
+Bornholm,74,39,True,stability,KSE,,,,0.3472972972972973
+Bornholm,74,39,True,stability,MDS,,,,0.4054054054054054
+Bornholm,74,39,True,stability,Meta,,,,0.5162162162162163
+Bornholm,74,39,True,stability,PCA,,,,0.427027027027027
+Bornholm,74,39,True,stability,PLACE,,,0.6110142346826758,0.8202702702702703
+Bornholm,74,39,True,stability,"PLACE, visualization",,,,0.7945945945945946
+Bornholm,74,39,True,stability,UMAP,,,,0.4864864864864864
+Bornholm,74,39,True,stability,"UMAP, Manhattan",,,,0.5891891891891893
+Bornholm,74,39,True,stability,t-SNE,,,,0.4527027027027028
+Bornholm,74,39,True,stability,"t-SNE, Manhattan",,,,0.4337837837837838
+hepatoCellular,227,40,True,stability,KSE,,,,0.1709251101321586
+hepatoCellular,227,40,True,stability,MDS,,,,0.173568281938326
+hepatoCellular,227,40,True,stability,Meta,,,,0.4731277533039648
+hepatoCellular,227,40,True,stability,PCA,,,,0.4162995594713656
+hepatoCellular,227,40,True,stability,PLACE,,,0.8081217292051015,0.7590308370044053
+hepatoCellular,227,40,True,stability,"PLACE, visualization",,,,0.7193832599118943
+hepatoCellular,227,40,True,stability,UMAP,,,,0.4290748898678414
+hepatoCellular,227,40,True,stability,"UMAP, Manhattan",,,,0.2995594713656387
+hepatoCellular,227,40,True,stability,t-SNE,,,,0.5273127753303966
+hepatoCellular,227,40,True,stability,"t-SNE, Manhattan",,,,0.3519823788546256
+Libras,330,90,True,stability,KSE,,,,0.2081818181818182
+Libras,330,90,True,stability,MDS,,,,0.1875757575757576
+Libras,330,90,True,stability,Meta,,,,0.5363636363636364
+Libras,330,90,True,stability,PCA,,,,0.7196969696969697
+Libras,330,90,True,stability,PLACE,,,0.9725062820611812,0.9372727272727271
+Libras,330,90,True,stability,"PLACE, visualization",,,,0.77
+Libras,330,90,True,stability,UMAP,,,,0.6406060606060605
+Libras,330,90,True,stability,"UMAP, Manhattan",,,,0.5581818181818181
+Libras,330,90,True,stability,t-SNE,,,,0.6745454545454546
+Libras,330,90,True,stability,"t-SNE, Manhattan",,,,0.5766666666666667
+weather_australia,300,15,True,stability,KSE,,,,0.1886666666666666
+weather_australia,300,15,True,stability,MDS,,,,0.181
+weather_australia,300,15,True,stability,Meta,,,,0.3263333333333333
+weather_australia,300,15,True,stability,PCA,,,,0.416
+weather_australia,300,15,True,stability,PLACE,,,0.8723938323721023,0.9026666666666668
+weather_australia,300,15,True,stability,"PLACE, visualization",,,,0.6733333333333333
+weather_australia,300,15,True,stability,UMAP,,,,0.3946666666666666
+weather_australia,300,15,True,stability,"UMAP, Manhattan",,,,0.361
+weather_australia,300,15,True,stability,t-SNE,,,,0.4473333333333333
+weather_australia,300,15,True,stability,"t-SNE, Manhattan",,,,0.3656666666666666
+University,62,16,False,stability,KSE,,,,0.417741935483871
+University,62,16,False,stability,MDS,,,,0.5403225806451613
+University,62,16,False,stability,Meta,,,,0.4870967741935484
+University,62,16,False,stability,PCA,,,,0.5016129032258063
+University,62,16,False,stability,PLACE,,,0.8906837597848813,0.8661290322580646
+University,62,16,False,stability,"PLACE, visualization",,,,0.8790322580645161
+University,62,16,False,stability,UMAP,,,,0.5387096774193549
+University,62,16,False,stability,"UMAP, Manhattan",,,,0.6161290322580645
+University,62,16,False,stability,t-SNE,,,,0.5306451612903226
+University,62,16,False,stability,"t-SNE, Manhattan",,,,0.6403225806451613
+votes.repub,50,30,False,stability,KSE,,,,0.4399999999999999
+votes.repub,50,30,False,stability,MDS,,,,0.61
+votes.repub,50,30,False,stability,Meta,,,,0.54
+votes.repub,50,30,False,stability,PCA,,,,0.556
+votes.repub,50,30,False,stability,PLACE,,,0.9147544587006272,0.8879999999999998
+votes.repub,50,30,False,stability,"PLACE, visualization",,,,0.7299999999999999
+votes.repub,50,30,False,stability,UMAP,,,,0.562
+votes.repub,50,30,False,stability,"UMAP, Manhattan",,,,0.6060000000000001
+votes.repub,50,30,False,stability,t-SNE,,,,0.608
+votes.repub,50,30,False,stability,"t-SNE, Manhattan",,,,0.5660000000000001
+basketball,146,27,False,stability,KSE,,,,0.3636986301369863
+basketball,146,27,False,stability,MDS,,,,0.3732876712328767
+basketball,146,27,False,stability,Meta,,,,0.3561643835616438
+basketball,146,27,False,stability,PCA,,,,0.3958904109589041
+basketball,146,27,False,stability,PLACE,,,0.7999257776670544,0.8356164383561644
+basketball,146,27,False,stability,"PLACE, visualization",,,,0.741095890410959
+basketball,146,27,False,stability,UMAP,,,,0.4157534246575343
+basketball,146,27,False,stability,"UMAP, Manhattan",,,,0.3691780821917808
+basketball,146,27,False,stability,t-SNE,,,,0.4006849315068493
+basketball,146,27,False,stability,"t-SNE, Manhattan",,,,0.4027397260273972
+visnights,76,19,False,stability,KSE,,,,0.5276315789473683
+visnights,76,19,False,stability,MDS,,,,0.5302631578947368
+visnights,76,19,False,stability,Meta,,,,0.6013157894736841
+visnights,76,19,False,stability,PCA,,,,0.5144736842105262
+visnights,76,19,False,stability,PLACE,,,0.8308321410870769,0.8697368421052633
+visnights,76,19,False,stability,"PLACE, visualization",,,,0.8789473684210526
+visnights,76,19,False,stability,UMAP,,,,0.5486842105263159
+visnights,76,19,False,stability,"UMAP, Manhattan",,,,0.5328947368421053
+visnights,76,19,False,stability,t-SNE,,,,0.5697368421052632
+visnights,76,19,False,stability,"t-SNE, Manhattan",,,,0.4921052631578947
+smartpill,95,18,False,stability,KSE,,,,0.1547368421052631
+smartpill,95,18,False,stability,MDS,,,,0.1947368421052631
+smartpill,95,18,False,stability,Meta,,,,0.2810526315789474
+smartpill,95,18,False,stability,PCA,,,,0.3968421052631578
+smartpill,95,18,False,stability,PLACE,,,0.7735761868844627,0.6252631578947367
+smartpill,95,18,False,stability,"PLACE, visualization",,,,0.631578947368421
+smartpill,95,18,False,stability,UMAP,,,,0.3263157894736842
+smartpill,95,18,False,stability,"UMAP, Manhattan",,,,0.2484210526315789
+smartpill,95,18,False,stability,t-SNE,,,,0.3242105263157895
+smartpill,95,18,False,stability,"t-SNE, Manhattan",,,,0.26
+fandango,146,18,False,stability,KSE,,,,0.3582191780821918
+fandango,146,18,False,stability,MDS,,,,0.3547945205479452
+fandango,146,18,False,stability,Meta,,,,0.336986301369863
+fandango,146,18,False,stability,PCA,,,,0.4321917808219178
+fandango,146,18,False,stability,PLACE,,,0.9331447820587516,0.9054794520547946
+fandango,146,18,False,stability,"PLACE, visualization",,,,0.7123287671232876
+fandango,146,18,False,stability,UMAP,,,,0.4191780821917807
+fandango,146,18,False,stability,"UMAP, Manhattan",,,,0.4554794520547945
+fandango,146,18,False,stability,t-SNE,,,,0.4253424657534247
+fandango,146,18,False,stability,"t-SNE, Manhattan",,,,0.4458904109589041
+bomregions2021,122,33,False,stability,KSE,,,,0.3868852459016393
+bomregions2021,122,33,False,stability,MDS,,,,0.3647540983606557
+bomregions2021,122,33,False,stability,Meta,,,,0.3737704918032787
+bomregions2021,122,33,False,stability,PCA,,,,0.4139344262295082
+bomregions2021,122,33,False,stability,PLACE,,,0.9076684216423526,0.8729508196721314
+bomregions2021,122,33,False,stability,"PLACE, visualization",,,,0.6426229508196721
+bomregions2021,122,33,False,stability,UMAP,,,,0.3549180327868852
+bomregions2021,122,33,False,stability,"UMAP, Manhattan",,,,0.2877049180327869
+bomregions2021,122,33,False,stability,t-SNE,,,,0.3614754098360656
+bomregions2021,122,33,False,stability,"t-SNE, Manhattan",,,,0.3032786885245902
+bmt,137,20,False,stability,KSE,,,,0.2970802919708029
+bmt,137,20,False,stability,MDS,,,,0.2372262773722627
+bmt,137,20,False,stability,Meta,,,,0.4459854014598541
+bmt,137,20,False,stability,PCA,,,,0.4029197080291971
+bmt,137,20,False,stability,PLACE,,,0.6099048486692894,0.627007299270073
+bmt,137,20,False,stability,"PLACE, visualization",,,,0.5883211678832116
+bmt,137,20,False,stability,UMAP,,,,0.5481751824817518
+bmt,137,20,False,stability,"UMAP, Manhattan",,,,0.3386861313868614
+bmt,137,20,False,stability,t-SNE,,,,0.5364963503649635
+bmt,137,20,False,stability,"t-SNE, Manhattan",,,,0.3547445255474452
+OCC1950,281,30,False,stability,KSE,,,,0.201423487544484
+OCC1950,281,30,False,stability,MDS,,,,0.3241992882562277
+OCC1950,281,30,False,stability,Meta,,,,0.3341637010676156
+OCC1950,281,30,False,stability,PCA,,,,0.2120996441281139
+OCC1950,281,30,False,stability,PLACE,,,0.3005373314973978,0.3861209964412811
+OCC1950,281,30,False,stability,"PLACE, visualization",,,,0.3548042704626334
+OCC1950,281,30,False,stability,UMAP,,,,0.3469750889679715
+OCC1950,281,30,False,stability,"UMAP, Manhattan",,,,0.3875444839857651
+OCC1950,281,30,False,stability,t-SNE,,,,0.3779359430604981
+OCC1950,281,30,False,stability,"t-SNE, Manhattan",,,,0.4249110320284697
+blood_storage,316,16,False,stability,KSE,,,,0.1104430379746835
+blood_storage,316,16,False,stability,MDS,,,,0.080379746835443
+blood_storage,316,16,False,stability,Meta,,,,0.3075949367088607
+blood_storage,316,16,False,stability,PCA,,,,0.3705696202531645
+blood_storage,316,16,False,stability,PLACE,,,0.5158422702820454,0.4246835443037974
+blood_storage,316,16,False,stability,"PLACE, visualization",,,,0.4471518987341772
+blood_storage,316,16,False,stability,UMAP,,,,0.3781645569620253
+blood_storage,316,16,False,stability,"UMAP, Manhattan",,,,0.1493670886075949
+blood_storage,316,16,False,stability,t-SNE,,,,0.4041139240506329
+blood_storage,316,16,False,stability,"t-SNE, Manhattan",,,,0.2215189873417721
+Guerry,85,19,True,prediction,KSE,2.0,forest,,0.6094117647058823
+Guerry,85,19,True,prediction,KSE,2.0,linear,,0.5552941176470588
+Guerry,85,19,True,prediction,KSE,5.0,forest,,0.6988235294117647
+Guerry,85,19,True,prediction,KSE,5.0,linear,,0.6729411764705883
+Guerry,85,19,True,prediction,KSE,10.0,forest,,0.7129411764705882
+Guerry,85,19,True,prediction,KSE,10.0,linear,,0.7270588235294118
+Guerry,85,19,True,prediction,MDS,2.0,forest,,0.5270588235294118
+Guerry,85,19,True,prediction,MDS,2.0,linear,,0.5835294117647057
+Guerry,85,19,True,prediction,MDS,5.0,forest,,0.6258823529411764
+Guerry,85,19,True,prediction,MDS,5.0,linear,,0.6423529411764706
+Guerry,85,19,True,prediction,MDS,10.0,forest,,0.6799999999999999
+Guerry,85,19,True,prediction,MDS,10.0,linear,,0.6847058823529413
+Guerry,85,19,True,prediction,No reduction,19.0,forest,,0.7529411764705882
+Guerry,85,19,True,prediction,No reduction,19.0,linear,,0.7364705882352942
+Guerry,85,19,True,prediction,PCA,2.0,forest,,0.5458823529411765
+Guerry,85,19,True,prediction,PCA,2.0,linear,,0.5764705882352941
+Guerry,85,19,True,prediction,PCA,5.0,forest,,0.6470588235294118
+Guerry,85,19,True,prediction,PCA,5.0,linear,,0.64
+Guerry,85,19,True,prediction,PCA,10.0,forest,,0.6658823529411764
+Guerry,85,19,True,prediction,PCA,10.0,linear,,0.6752941176470589
+Guerry,85,19,True,prediction,PLACE,2.0,forest,,0.6211764705882353
+Guerry,85,19,True,prediction,PLACE,2.0,linear,,0.5670588235294117
+Guerry,85,19,True,prediction,PLACE,5.0,forest,,0.7011764705882353
+Guerry,85,19,True,prediction,PLACE,5.0,linear,,0.731764705882353
+Guerry,85,19,True,prediction,PLACE,10.0,forest,,0.7176470588235293
+Guerry,85,19,True,prediction,PLACE,10.0,linear,,0.7364705882352942
+Guerry,85,19,True,prediction,UMAP,2.0,forest,,0.668235294117647
+Guerry,85,19,True,prediction,UMAP,2.0,linear,,0.5576470588235294
+Guerry,85,19,True,prediction,UMAP,5.0,forest,,0.6658823529411764
+Guerry,85,19,True,prediction,UMAP,5.0,linear,,0.6541176470588236
+Guerry,85,19,True,prediction,UMAP,10.0,forest,,0.6541176470588235
+Guerry,85,19,True,prediction,UMAP,10.0,linear,,0.6541176470588236
+Guerry,85,19,True,prediction,"UMAP, Manhattan",2.0,forest,,0.6376470588235295
+Guerry,85,19,True,prediction,"UMAP, Manhattan",2.0,linear,,0.5623529411764705
+Guerry,85,19,True,prediction,"UMAP, Manhattan",5.0,forest,,0.6564705882352941
+Guerry,85,19,True,prediction,"UMAP, Manhattan",5.0,linear,,0.5694117647058823
+Guerry,85,19,True,prediction,"UMAP, Manhattan",10.0,forest,,0.6894117647058824
+Guerry,85,19,True,prediction,"UMAP, Manhattan",10.0,linear,,0.6541176470588235
+Guerry,85,19,True,prediction,t-SNE,2.0,forest,,0.6164705882352941
+Guerry,85,19,True,prediction,t-SNE,2.0,linear,,0.5035294117647059
+Guerry,85,19,True,prediction,t-SNE,5.0,forest,,0.3294117647058823
+Guerry,85,19,True,prediction,t-SNE,5.0,linear,,0.2870588235294118
+Guerry,85,19,True,prediction,t-SNE,10.0,forest,,0.2988235294117647
+Guerry,85,19,True,prediction,t-SNE,10.0,linear,,0.2729411764705882
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.6588235294117648
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.4752941176470588
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.32
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.2141176470588235
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.3129411764705882
+Guerry,85,19,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.3058823529411765
+kommos,88,20,True,prediction,KSE,2.0,forest,,0.5955018939393939
+kommos,88,20,True,prediction,KSE,2.0,linear,,0.5562026515151515
+kommos,88,20,True,prediction,KSE,5.0,forest,,0.6489109848484848
+kommos,88,20,True,prediction,KSE,5.0,linear,,0.6542455808080808
+kommos,88,20,True,prediction,KSE,10.0,forest,,0.6795770202020203
+kommos,88,20,True,prediction,KSE,10.0,linear,,0.7148674242424242
+kommos,88,20,True,prediction,MDS,2.0,forest,,0.6344854797979798
+kommos,88,20,True,prediction,MDS,2.0,linear,,0.578219696969697
+kommos,88,20,True,prediction,MDS,5.0,forest,,0.6892676767676769
+kommos,88,20,True,prediction,MDS,5.0,linear,,0.6337594696969697
+kommos,88,20,True,prediction,MDS,10.0,forest,,0.6882102272727273
+kommos,88,20,True,prediction,MDS,10.0,linear,,0.7202651515151516
+kommos,88,20,True,prediction,No reduction,20.0,forest,,0.7388257575757575
+kommos,88,20,True,prediction,No reduction,20.0,linear,,0.7229797979797981
+kommos,88,20,True,prediction,PCA,2.0,forest,,0.6174400252525253
+kommos,88,20,True,prediction,PCA,2.0,linear,,0.5096748737373737
+kommos,88,20,True,prediction,PCA,5.0,forest,,0.720486111111111
+kommos,88,20,True,prediction,PCA,5.0,linear,,0.6622159090909092
+kommos,88,20,True,prediction,PCA,10.0,forest,,0.6861584595959597
+kommos,88,20,True,prediction,PCA,10.0,linear,,0.7278724747474747
+kommos,88,20,True,prediction,PLACE,2.0,forest,,0.6157670454545455
+kommos,88,20,True,prediction,PLACE,2.0,linear,,0.5219696969696971
+kommos,88,20,True,prediction,PLACE,5.0,forest,,0.7246527777777777
+kommos,88,20,True,prediction,PLACE,5.0,linear,,0.7039141414141414
+kommos,88,20,True,prediction,PLACE,10.0,forest,,0.7079387626262625
+kommos,88,20,True,prediction,PLACE,10.0,linear,,0.7417929292929293
+kommos,88,20,True,prediction,UMAP,2.0,forest,,0.6880997474747473
+kommos,88,20,True,prediction,UMAP,2.0,linear,,0.6215277777777777
+kommos,88,20,True,prediction,UMAP,5.0,forest,,0.7125473484848486
+kommos,88,20,True,prediction,UMAP,5.0,linear,,0.6475694444444444
+kommos,88,20,True,prediction,UMAP,10.0,forest,,0.6617266414141414
+kommos,88,20,True,prediction,UMAP,10.0,linear,,0.6510101010101009
+kommos,88,20,True,prediction,"UMAP, Manhattan",2.0,forest,,0.7235006313131314
+kommos,88,20,True,prediction,"UMAP, Manhattan",2.0,linear,,0.4359532828282828
+kommos,88,20,True,prediction,"UMAP, Manhattan",5.0,forest,,0.6688446969696971
+kommos,88,20,True,prediction,"UMAP, Manhattan",5.0,linear,,0.5989109848484848
+kommos,88,20,True,prediction,"UMAP, Manhattan",10.0,forest,,0.6837436868686869
+kommos,88,20,True,prediction,"UMAP, Manhattan",10.0,linear,,0.6700757575757577
+kommos,88,20,True,prediction,t-SNE,2.0,forest,,0.6826862373737373
+kommos,88,20,True,prediction,t-SNE,2.0,linear,,0.5829545454545455
+kommos,88,20,True,prediction,t-SNE,5.0,forest,,0.3372474747474747
+kommos,88,20,True,prediction,t-SNE,5.0,linear,,0.3191445707070707
+kommos,88,20,True,prediction,t-SNE,10.0,forest,,0.3278409090909091
+kommos,88,20,True,prediction,t-SNE,10.0,linear,,0.2991319444444444
+kommos,88,20,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.7127683080808079
+kommos,88,20,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.5899463383838384
+kommos,88,20,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.2450441919191919
+kommos,88,20,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.2755839646464647
+kommos,88,20,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.3598642676767677
+kommos,88,20,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.3026515151515151
+MockJury,113,15,True,prediction,KSE,2.0,forest,,0.5990595611285267
+MockJury,113,15,True,prediction,KSE,2.0,linear,,0.4640438871473354
+MockJury,113,15,True,prediction,KSE,5.0,forest,,0.5158620689655173
+MockJury,113,15,True,prediction,KSE,5.0,linear,,0.5469905956112854
+MockJury,113,15,True,prediction,KSE,10.0,forest,,0.5443887147335423
+MockJury,113,15,True,prediction,KSE,10.0,linear,,0.5445768025078369
+MockJury,113,15,True,prediction,MDS,2.0,forest,,0.5558620689655174
+MockJury,113,15,True,prediction,MDS,2.0,linear,,0.481692789968652
+MockJury,113,15,True,prediction,MDS,5.0,forest,,0.5232288401253917
+MockJury,113,15,True,prediction,MDS,5.0,linear,,0.5096551724137931
+MockJury,113,15,True,prediction,MDS,10.0,forest,,0.5399059561128526
+MockJury,113,15,True,prediction,MDS,10.0,linear,,0.520846394984326
+MockJury,113,15,True,prediction,No reduction,15.0,forest,,0.5201880877742947
+MockJury,113,15,True,prediction,No reduction,15.0,linear,,0.5373040752351097
+MockJury,113,15,True,prediction,PCA,2.0,forest,,0.5144200626959247
+MockJury,113,15,True,prediction,PCA,2.0,linear,,0.5079937304075235
+MockJury,113,15,True,prediction,PCA,5.0,forest,,0.4732601880877743
+MockJury,113,15,True,prediction,PCA,5.0,linear,,0.5043887147335424
+MockJury,113,15,True,prediction,PCA,10.0,forest,,0.530909090909091
+MockJury,113,15,True,prediction,PCA,10.0,linear,,0.5403761755485894
+MockJury,113,15,True,prediction,PLACE,2.0,forest,,0.5383385579937304
+MockJury,113,15,True,prediction,PLACE,2.0,linear,,0.4297805642633229
+MockJury,113,15,True,prediction,PLACE,5.0,forest,,0.5250470219435737
+MockJury,113,15,True,prediction,PLACE,5.0,linear,,0.4209404388714733
+MockJury,113,15,True,prediction,PLACE,10.0,forest,,0.5091536050156739
+MockJury,113,15,True,prediction,PLACE,10.0,linear,,0.5242946708463949
+MockJury,113,15,True,prediction,UMAP,2.0,forest,,0.5176802507836991
+MockJury,113,15,True,prediction,UMAP,2.0,linear,,0.447398119122257
+MockJury,113,15,True,prediction,UMAP,5.0,forest,,0.5031347962382444
+MockJury,113,15,True,prediction,UMAP,5.0,linear,,0.5110031347962383
+MockJury,113,15,True,prediction,UMAP,10.0,forest,,0.5635423197492162
+MockJury,113,15,True,prediction,UMAP,10.0,linear,,0.4823510971786833
+MockJury,113,15,True,prediction,"UMAP, Manhattan",2.0,forest,,0.583730407523511
+MockJury,113,15,True,prediction,"UMAP, Manhattan",2.0,linear,,0.5022884012539185
+MockJury,113,15,True,prediction,"UMAP, Manhattan",5.0,forest,,0.6155172413793103
+MockJury,113,15,True,prediction,"UMAP, Manhattan",5.0,linear,,0.484858934169279
+MockJury,113,15,True,prediction,"UMAP, Manhattan",10.0,forest,,0.5743573667711599
+MockJury,113,15,True,prediction,"UMAP, Manhattan",10.0,linear,,0.4608150470219436
+MockJury,113,15,True,prediction,t-SNE,2.0,forest,,0.5261128526645769
+MockJury,113,15,True,prediction,t-SNE,2.0,linear,,0.5072727272727273
+MockJury,113,15,True,prediction,t-SNE,5.0,forest,,0.5266771159874608
+MockJury,113,15,True,prediction,t-SNE,5.0,linear,,0.4786206896551723
+MockJury,113,15,True,prediction,t-SNE,10.0,forest,,0.4721003134796239
+MockJury,113,15,True,prediction,t-SNE,10.0,linear,,0.4683699059561128
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.5221630094043886
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.4561128526645769
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.5084012539184953
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.4244514106583071
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.5144200626959248
+MockJury,113,15,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.4687460815047021
+Sonar,208,60,True,prediction,KSE,2.0,forest,,0.5364632673911025
+Sonar,208,60,True,prediction,KSE,2.0,linear,,0.5687656728893842
+Sonar,208,60,True,prediction,KSE,5.0,forest,,0.7948453608247423
+Sonar,208,60,True,prediction,KSE,5.0,linear,,0.7455001393145724
+Sonar,208,60,True,prediction,KSE,10.0,forest,,0.8101699637782112
+Sonar,208,60,True,prediction,KSE,10.0,linear,,0.7761586328596637
+Sonar,208,60,True,prediction,MDS,2.0,forest,,0.5821863100213616
+Sonar,208,60,True,prediction,MDS,2.0,linear,,0.5791121017925142
+Sonar,208,60,True,prediction,MDS,5.0,forest,,0.7893099284851862
+Sonar,208,60,True,prediction,MDS,5.0,linear,,0.7541469304355902
+Sonar,208,60,True,prediction,MDS,10.0,forest,,0.8148044952168663
+Sonar,208,60,True,prediction,MDS,10.0,linear,,0.7981796229218909
+Sonar,208,60,True,prediction,No reduction,60.0,forest,,0.8025262375777841
+Sonar,208,60,True,prediction,No reduction,60.0,linear,,0.7479520757871274
+Sonar,208,60,True,prediction,PCA,2.0,forest,,0.6271291910467168
+Sonar,208,60,True,prediction,PCA,2.0,linear,,0.5806631373641683
+Sonar,208,60,True,prediction,PCA,5.0,forest,,0.7993684406055539
+Sonar,208,60,True,prediction,PCA,5.0,linear,,0.7478406241292839
+Sonar,208,60,True,prediction,PCA,10.0,forest,,0.8105786198569703
+Sonar,208,60,True,prediction,PCA,10.0,linear,,0.7840159747376243
+Sonar,208,60,True,prediction,PLACE,2.0,forest,,0.7342342342342342
+Sonar,208,60,True,prediction,PLACE,2.0,linear,,0.668747097613077
+Sonar,208,60,True,prediction,PLACE,5.0,forest,,0.7833751277050246
+Sonar,208,60,True,prediction,PLACE,5.0,linear,,0.7340484814711619
+Sonar,208,60,True,prediction,PLACE,10.0,forest,,0.8215101699637783
+Sonar,208,60,True,prediction,PLACE,10.0,linear,,0.8056468839973995
+Sonar,208,60,True,prediction,UMAP,2.0,forest,,0.7467911210179251
+Sonar,208,60,True,prediction,UMAP,2.0,linear,,0.576130769945203
+Sonar,208,60,True,prediction,UMAP,5.0,forest,,0.8100306492059068
+Sonar,208,60,True,prediction,UMAP,5.0,linear,,0.7147209064734839
+Sonar,208,60,True,prediction,UMAP,10.0,forest,,0.8104114423702052
+Sonar,208,60,True,prediction,UMAP,10.0,linear,,0.7641404290888827
+Sonar,208,60,True,prediction,"UMAP, Manhattan",2.0,forest,,0.7837652085074766
+Sonar,208,60,True,prediction,"UMAP, Manhattan",2.0,linear,,0.6989783598031021
+Sonar,208,60,True,prediction,"UMAP, Manhattan",5.0,forest,,0.8172564316894213
+Sonar,208,60,True,prediction,"UMAP, Manhattan",5.0,linear,,0.7501160954769202
+Sonar,208,60,True,prediction,"UMAP, Manhattan",10.0,forest,,0.8119624779418594
+Sonar,208,60,True,prediction,"UMAP, Manhattan",10.0,linear,,0.7533296182780719
+Sonar,208,60,True,prediction,t-SNE,2.0,forest,,0.8092690628773103
+Sonar,208,60,True,prediction,t-SNE,2.0,linear,,0.7120089161326276
+Sonar,208,60,True,prediction,t-SNE,5.0,forest,,0.7293675118417385
+Sonar,208,60,True,prediction,t-SNE,5.0,linear,,0.651992198383951
+Sonar,208,60,True,prediction,t-SNE,10.0,forest,,0.6925420265626452
+Sonar,208,60,True,prediction,t-SNE,10.0,linear,,0.700167177486765
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.800241478591994
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.5450543326831987
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.749586700102164
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.692059069378657
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.7630166248722949
+Sonar,208,60,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.7435683105786198
+vargas.wheat1.traits,126,16,True,prediction,KSE,2.0,forest,,0.3365079365079365
+vargas.wheat1.traits,126,16,True,prediction,KSE,2.0,linear,,0.2841269841269841
+vargas.wheat1.traits,126,16,True,prediction,KSE,5.0,forest,,0.4587301587301587
+vargas.wheat1.traits,126,16,True,prediction,KSE,5.0,linear,,0.4603174603174603
+vargas.wheat1.traits,126,16,True,prediction,KSE,10.0,forest,,0.4492063492063491
+vargas.wheat1.traits,126,16,True,prediction,KSE,10.0,linear,,0.438095238095238
+vargas.wheat1.traits,126,16,True,prediction,MDS,2.0,forest,,0.326984126984127
+vargas.wheat1.traits,126,16,True,prediction,MDS,2.0,linear,,0.2920634920634921
+vargas.wheat1.traits,126,16,True,prediction,MDS,5.0,forest,,0.4333333333333333
+vargas.wheat1.traits,126,16,True,prediction,MDS,5.0,linear,,0.4936507936507937
+vargas.wheat1.traits,126,16,True,prediction,MDS,10.0,forest,,0.4349206349206349
+vargas.wheat1.traits,126,16,True,prediction,MDS,10.0,linear,,0.4793650793650793
+vargas.wheat1.traits,126,16,True,prediction,No reduction,16.0,forest,,0.4904761904761904
+vargas.wheat1.traits,126,16,True,prediction,No reduction,16.0,linear,,0.4619047619047619
+vargas.wheat1.traits,126,16,True,prediction,PCA,2.0,forest,,0.3428571428571429
+vargas.wheat1.traits,126,16,True,prediction,PCA,2.0,linear,,0.2888888888888888
+vargas.wheat1.traits,126,16,True,prediction,PCA,5.0,forest,,0.4460317460317459
+vargas.wheat1.traits,126,16,True,prediction,PCA,5.0,linear,,0.4841269841269841
+vargas.wheat1.traits,126,16,True,prediction,PCA,10.0,forest,,0.4666666666666667
+vargas.wheat1.traits,126,16,True,prediction,PCA,10.0,linear,,0.4793650793650793
+vargas.wheat1.traits,126,16,True,prediction,PLACE,2.0,forest,,0.3888888888888888
+vargas.wheat1.traits,126,16,True,prediction,PLACE,2.0,linear,,0.3301587301587301
+vargas.wheat1.traits,126,16,True,prediction,PLACE,5.0,forest,,0.4619047619047619
+vargas.wheat1.traits,126,16,True,prediction,PLACE,5.0,linear,,0.4587301587301587
+vargas.wheat1.traits,126,16,True,prediction,PLACE,10.0,forest,,0.438095238095238
+vargas.wheat1.traits,126,16,True,prediction,PLACE,10.0,linear,,0.473015873015873
+vargas.wheat1.traits,126,16,True,prediction,UMAP,2.0,forest,,0.4476190476190476
+vargas.wheat1.traits,126,16,True,prediction,UMAP,2.0,linear,,0.4047619047619046
+vargas.wheat1.traits,126,16,True,prediction,UMAP,5.0,forest,,0.4603174603174603
+vargas.wheat1.traits,126,16,True,prediction,UMAP,5.0,linear,,0.4174603174603174
+vargas.wheat1.traits,126,16,True,prediction,UMAP,10.0,forest,,0.4174603174603174
+vargas.wheat1.traits,126,16,True,prediction,UMAP,10.0,linear,,0.438095238095238
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",2.0,forest,,0.473015873015873
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",2.0,linear,,0.3984126984126984
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",5.0,forest,,0.4523809523809524
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",5.0,linear,,0.4031746031746032
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",10.0,forest,,0.4936507936507935
+vargas.wheat1.traits,126,16,True,prediction,"UMAP, Manhattan",10.0,linear,,0.4174603174603174
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,2.0,forest,,0.4714285714285714
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,2.0,linear,,0.2603174603174603
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,5.0,forest,,0.4174603174603174
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,5.0,linear,,0.3142857142857143
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,10.0,forest,,0.4063492063492064
+vargas.wheat1.traits,126,16,True,prediction,t-SNE,10.0,linear,,0.3936507936507936
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.4507936507936508
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.4285714285714285
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.3444444444444444
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.3190476190476191
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.419047619047619
+vargas.wheat1.traits,126,16,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.3777777777777777
+HC,244,17,True,prediction,KSE,2.0,forest,,0.2533912324234905
+HC,244,17,True,prediction,KSE,2.0,linear,,0.25
+HC,244,17,True,prediction,KSE,5.0,forest,,0.2524865591397849
+HC,244,17,True,prediction,KSE,5.0,linear,,0.2677419354838709
+HC,244,17,True,prediction,KSE,10.0,forest,,0.3097446236559139
+HC,244,17,True,prediction,KSE,10.0,linear,,0.3883736559139785
+HC,244,17,True,prediction,MDS,2.0,forest,,0.2454301075268817
+HC,244,17,True,prediction,MDS,2.0,linear,,0.25
+HC,244,17,True,prediction,MDS,5.0,forest,,0.2453629032258065
+HC,244,17,True,prediction,MDS,5.0,linear,,0.2813533912324235
+HC,244,17,True,prediction,MDS,10.0,forest,,0.2510494210090984
+HC,244,17,True,prediction,MDS,10.0,linear,,0.386197270471464
+HC,244,17,True,prediction,No reduction,17.0,forest,,0.2921370967741935
+HC,244,17,True,prediction,No reduction,17.0,linear,,0.4299782878411911
+HC,244,17,True,prediction,PCA,2.0,forest,,0.2518817204301075
+HC,244,17,True,prediction,PCA,2.0,linear,,0.25
+HC,244,17,True,prediction,PCA,5.0,forest,,0.2583953680727874
+HC,244,17,True,prediction,PCA,5.0,linear,,0.268010752688172
+HC,244,17,True,prediction,PCA,10.0,forest,,0.2602822580645161
+HC,244,17,True,prediction,PCA,10.0,linear,,0.3728908188585608
+HC,244,17,True,prediction,PLACE,2.0,forest,,0.2483870967741935
+HC,244,17,True,prediction,PLACE,2.0,linear,,0.2489247311827957
+HC,244,17,True,prediction,PLACE,5.0,forest,,0.2738575268817204
+HC,244,17,True,prediction,PLACE,5.0,linear,,0.2969758064516129
+HC,244,17,True,prediction,PLACE,10.0,forest,,0.2590519023986766
+HC,244,17,True,prediction,PLACE,10.0,linear,,0.3570719602977667
+HC,244,17,True,prediction,UMAP,2.0,forest,,0.2496639784946236
+HC,244,17,True,prediction,UMAP,2.0,linear,,0.25
+HC,244,17,True,prediction,UMAP,5.0,forest,,0.2588192721257237
+HC,244,17,True,prediction,UMAP,5.0,linear,,0.25
+HC,244,17,True,prediction,UMAP,10.0,forest,,0.2520988420181969
+HC,244,17,True,prediction,UMAP,10.0,linear,,0.2509408602150538
+HC,244,17,True,prediction,"UMAP, Manhattan",2.0,forest,,0.2652502067824648
+HC,244,17,True,prediction,"UMAP, Manhattan",2.0,linear,,0.25
+HC,244,17,True,prediction,"UMAP, Manhattan",5.0,forest,,0.2504704301075269
+HC,244,17,True,prediction,"UMAP, Manhattan",5.0,linear,,0.2491935483870967
+HC,244,17,True,prediction,"UMAP, Manhattan",10.0,forest,,0.2630014474772539
+HC,244,17,True,prediction,"UMAP, Manhattan",10.0,linear,,0.2568341604631927
+HC,244,17,True,prediction,t-SNE,2.0,forest,,0.2571236559139785
+HC,244,17,True,prediction,t-SNE,2.0,linear,,0.25
+HC,244,17,True,prediction,t-SNE,5.0,forest,,0.251008064516129
+HC,244,17,True,prediction,t-SNE,5.0,linear,,0.2478494623655914
+HC,244,17,True,prediction,t-SNE,10.0,forest,,0.2494623655913978
+HC,244,17,True,prediction,t-SNE,10.0,linear,,0.3232940446650124
+HC,244,17,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.2475134408602151
+HC,244,17,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.25
+HC,244,17,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.26404052936311
+HC,244,17,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.2514267990074442
+HC,244,17,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.2494623655913978
+HC,244,17,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.2654880066170388
+Bornholm,74,39,True,prediction,KSE,2.0,forest,,0.8819883040935672
+Bornholm,74,39,True,prediction,KSE,2.0,linear,,0.8854970760233918
+Bornholm,74,39,True,prediction,KSE,5.0,forest,,0.8952280701754386
+Bornholm,74,39,True,prediction,KSE,5.0,linear,,0.862970760233918
+Bornholm,74,39,True,prediction,KSE,10.0,forest,,0.9208654970760234
+Bornholm,74,39,True,prediction,KSE,10.0,linear,,0.9229005847953216
+Bornholm,74,39,True,prediction,MDS,2.0,forest,,0.9135672514619884
+Bornholm,74,39,True,prediction,MDS,2.0,linear,,0.8752280701754387
+Bornholm,74,39,True,prediction,MDS,5.0,forest,,0.909122807017544
+Bornholm,74,39,True,prediction,MDS,5.0,linear,,0.8904795321637428
+Bornholm,74,39,True,prediction,MDS,10.0,forest,,0.9031345029239766
+Bornholm,74,39,True,prediction,MDS,10.0,linear,,0.9042339181286552
+Bornholm,74,39,True,prediction,No reduction,39.0,forest,,0.8407719298245615
+Bornholm,74,39,True,prediction,No reduction,39.0,linear,,0.9061988304093566
+Bornholm,74,39,True,prediction,PCA,2.0,forest,,0.92846783625731
+Bornholm,74,39,True,prediction,PCA,2.0,linear,,0.9119298245614036
+Bornholm,74,39,True,prediction,PCA,5.0,forest,,0.9258011695906432
+Bornholm,74,39,True,prediction,PCA,5.0,linear,,0.917309941520468
+Bornholm,74,39,True,prediction,PCA,10.0,forest,,0.9440233918128657
+Bornholm,74,39,True,prediction,PCA,10.0,linear,,0.9145964912280702
+Bornholm,74,39,True,prediction,PLACE,2.0,forest,,0.9300116959064328
+Bornholm,74,39,True,prediction,PLACE,2.0,linear,,0.931345029239766
+Bornholm,74,39,True,prediction,PLACE,5.0,forest,,0.916233918128655
+Bornholm,74,39,True,prediction,PLACE,5.0,linear,,0.9357894736842104
+Bornholm,74,39,True,prediction,PLACE,10.0,forest,,0.9109005847953217
+Bornholm,74,39,True,prediction,PLACE,10.0,linear,,0.9309005847953216
+Bornholm,74,39,True,prediction,UMAP,2.0,forest,,0.8456374269005849
+Bornholm,74,39,True,prediction,UMAP,2.0,linear,,0.8253801169590643
+Bornholm,74,39,True,prediction,UMAP,5.0,forest,,0.8816374269005849
+Bornholm,74,39,True,prediction,UMAP,5.0,linear,,0.888654970760234
+Bornholm,74,39,True,prediction,UMAP,10.0,forest,,0.8970994152046783
+Bornholm,74,39,True,prediction,UMAP,10.0,linear,,0.8920701754385965
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",2.0,forest,,0.8058947368421052
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",2.0,linear,,0.8439064327485382
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",5.0,forest,,0.8575438596491228
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",5.0,linear,,0.8743391812865496
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",10.0,forest,,0.8822456140350876
+Bornholm,74,39,True,prediction,"UMAP, Manhattan",10.0,linear,,0.8933567251461987
+Bornholm,74,39,True,prediction,t-SNE,2.0,forest,,0.8372397660818713
+Bornholm,74,39,True,prediction,t-SNE,2.0,linear,,0.7748771929824562
+Bornholm,74,39,True,prediction,t-SNE,5.0,forest,,0.527906432748538
+Bornholm,74,39,True,prediction,t-SNE,5.0,linear,,0.4801637426900584
+Bornholm,74,39,True,prediction,t-SNE,10.0,forest,,0.5181052631578947
+Bornholm,74,39,True,prediction,t-SNE,10.0,linear,,0.3546666666666666
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.8050994152046783
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.751298245614035
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.5242339181286549
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.4391345029239765
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.6603976608187134
+Bornholm,74,39,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.5986666666666667
+hepatoCellular,227,40,True,prediction,KSE,2.0,forest,,0.5353355426677714
+hepatoCellular,227,40,True,prediction,KSE,2.0,linear,,0.5002568351284176
+hepatoCellular,227,40,True,prediction,KSE,5.0,forest,,0.5007456503728251
+hepatoCellular,227,40,True,prediction,KSE,5.0,linear,,0.488135874067937
+hepatoCellular,227,40,True,prediction,KSE,10.0,forest,,0.5378541839270919
+hepatoCellular,227,40,True,prediction,KSE,10.0,linear,,0.5874896437448218
+hepatoCellular,227,40,True,prediction,MDS,2.0,forest,,0.5229080364540182
+hepatoCellular,227,40,True,prediction,MDS,2.0,linear,,0.4936868268434134
+hepatoCellular,227,40,True,prediction,MDS,5.0,forest,,0.4798094449047224
+hepatoCellular,227,40,True,prediction,MDS,5.0,linear,,0.4843330571665286
+hepatoCellular,227,40,True,prediction,MDS,10.0,forest,,0.4975973487986744
+hepatoCellular,227,40,True,prediction,MDS,10.0,linear,,0.4883595691797845
+hepatoCellular,227,40,True,prediction,No reduction,40.0,forest,,0.5319304059652029
+hepatoCellular,227,40,True,prediction,No reduction,40.0,linear,,0.5191714995857498
+hepatoCellular,227,40,True,prediction,PCA,2.0,forest,,0.4575062137531069
+hepatoCellular,227,40,True,prediction,PCA,2.0,linear,,0.4906379453189727
+hepatoCellular,227,40,True,prediction,PCA,5.0,forest,,0.5051946975973488
+hepatoCellular,227,40,True,prediction,PCA,5.0,linear,,0.4793869096934548
+hepatoCellular,227,40,True,prediction,PCA,10.0,forest,,0.5091549295774648
+hepatoCellular,227,40,True,prediction,PCA,10.0,linear,,0.4843579121789562
+hepatoCellular,227,40,True,prediction,PLACE,2.0,forest,,0.5014913007456504
+hepatoCellular,227,40,True,prediction,PLACE,2.0,linear,,0.4913504556752278
+hepatoCellular,227,40,True,prediction,PLACE,5.0,forest,,0.5084838442419222
+hepatoCellular,227,40,True,prediction,PLACE,5.0,linear,,0.4954101077050538
+hepatoCellular,227,40,True,prediction,PLACE,10.0,forest,,0.4733968516984258
+hepatoCellular,227,40,True,prediction,PLACE,10.0,linear,,0.4928831814415907
+hepatoCellular,227,40,True,prediction,UMAP,2.0,forest,,0.534142502071251
+hepatoCellular,227,40,True,prediction,UMAP,2.0,linear,,0.5007125103562552
+hepatoCellular,227,40,True,prediction,UMAP,5.0,forest,,0.5122535211267606
+hepatoCellular,227,40,True,prediction,UMAP,5.0,linear,,0.5083678541839272
+hepatoCellular,227,40,True,prediction,UMAP,10.0,forest,,0.5334051367025683
+hepatoCellular,227,40,True,prediction,UMAP,10.0,linear,,0.5071996685998343
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",2.0,forest,,0.5430654515327258
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",2.0,linear,,0.511864125932063
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",5.0,forest,,0.535758077879039
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",5.0,linear,,0.5255758077879039
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",10.0,forest,,0.5562137531068766
+hepatoCellular,227,40,True,prediction,"UMAP, Manhattan",10.0,linear,,0.5246644573322287
+hepatoCellular,227,40,True,prediction,t-SNE,2.0,forest,,0.5400248550124276
+hepatoCellular,227,40,True,prediction,t-SNE,2.0,linear,,0.5080613090306546
+hepatoCellular,227,40,True,prediction,t-SNE,5.0,forest,,0.507986743993372
+hepatoCellular,227,40,True,prediction,t-SNE,5.0,linear,,0.4984258492129245
+hepatoCellular,227,40,True,prediction,t-SNE,10.0,forest,,0.4968516984258492
+hepatoCellular,227,40,True,prediction,t-SNE,10.0,linear,,0.4742502071251035
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.5176884838442419
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.5259983429991715
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.5107539353769678
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.4840513670256835
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.4846478873239436
+hepatoCellular,227,40,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.4888732394366196
+Libras,330,90,True,prediction,KSE,2.0,forest,,0.2888095238095237
+Libras,330,90,True,prediction,KSE,2.0,linear,,0.2269047619047619
+Libras,330,90,True,prediction,KSE,5.0,forest,,0.6126190476190475
+Libras,330,90,True,prediction,KSE,5.0,linear,,0.4916666666666667
+Libras,330,90,True,prediction,KSE,10.0,forest,,0.7087301587301587
+Libras,330,90,True,prediction,KSE,10.0,linear,,0.6964285714285714
+Libras,330,90,True,prediction,MDS,2.0,forest,,0.2779365079365079
+Libras,330,90,True,prediction,MDS,2.0,linear,,0.2145238095238095
+Libras,330,90,True,prediction,MDS,5.0,forest,,0.6074603174603175
+Libras,330,90,True,prediction,MDS,5.0,linear,,0.5006349206349207
+Libras,330,90,True,prediction,MDS,10.0,forest,,0.7514285714285714
+Libras,330,90,True,prediction,MDS,10.0,linear,,0.6894444444444444
+Libras,330,90,True,prediction,No reduction,90.0,forest,,0.7338888888888888
+Libras,330,90,True,prediction,No reduction,90.0,linear,,0.736031746031746
+Libras,330,90,True,prediction,PCA,2.0,forest,,0.2550793650793651
+Libras,330,90,True,prediction,PCA,2.0,linear,,0.2005555555555556
+Libras,330,90,True,prediction,PCA,5.0,forest,,0.6377777777777777
+Libras,330,90,True,prediction,PCA,5.0,linear,,0.4681746031746032
+Libras,330,90,True,prediction,PCA,10.0,forest,,0.7726190476190474
+Libras,330,90,True,prediction,PCA,10.0,linear,,0.6823015873015873
+Libras,330,90,True,prediction,PLACE,2.0,forest,,0.3414285714285713
+Libras,330,90,True,prediction,PLACE,2.0,linear,,0.256031746031746
+Libras,330,90,True,prediction,PLACE,5.0,forest,,0.6695238095238094
+Libras,330,90,True,prediction,PLACE,5.0,linear,,0.5
+Libras,330,90,True,prediction,PLACE,10.0,forest,,0.7608730158730159
+Libras,330,90,True,prediction,PLACE,10.0,linear,,0.6817460317460318
+Libras,330,90,True,prediction,UMAP,2.0,forest,,0.667063492063492
+Libras,330,90,True,prediction,UMAP,2.0,linear,,0.3705555555555556
+Libras,330,90,True,prediction,UMAP,5.0,forest,,0.663888888888889
+Libras,330,90,True,prediction,UMAP,5.0,linear,,0.5284920634920635
+Libras,330,90,True,prediction,UMAP,10.0,forest,,0.6807142857142857
+Libras,330,90,True,prediction,UMAP,10.0,linear,,0.5384920634920635
+Libras,330,90,True,prediction,"UMAP, Manhattan",2.0,forest,,0.6669047619047618
+Libras,330,90,True,prediction,"UMAP, Manhattan",2.0,linear,,0.3129365079365079
+Libras,330,90,True,prediction,"UMAP, Manhattan",5.0,forest,,0.6818253968253967
+Libras,330,90,True,prediction,"UMAP, Manhattan",5.0,linear,,0.5033333333333333
+Libras,330,90,True,prediction,"UMAP, Manhattan",10.0,forest,,0.6735714285714287
+Libras,330,90,True,prediction,"UMAP, Manhattan",10.0,linear,,0.4990476190476191
+Libras,330,90,True,prediction,t-SNE,2.0,forest,,0.7223809523809523
+Libras,330,90,True,prediction,t-SNE,2.0,linear,,0.2921428571428571
+Libras,330,90,True,prediction,t-SNE,5.0,forest,,0.6184920634920635
+Libras,330,90,True,prediction,t-SNE,5.0,linear,,0.5251587301587302
+Libras,330,90,True,prediction,t-SNE,10.0,forest,,0.5434920634920635
+Libras,330,90,True,prediction,t-SNE,10.0,linear,,0.3544444444444444
+Libras,330,90,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.6919047619047618
+Libras,330,90,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.3521428571428571
+Libras,330,90,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.6242857142857143
+Libras,330,90,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.4866666666666667
+Libras,330,90,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.4811904761904761
+Libras,330,90,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.3284920634920635
+weather_australia,300,15,True,prediction,KSE,2.0,forest,,0.5766666666666667
+weather_australia,300,15,True,prediction,KSE,2.0,linear,,0.53
+weather_australia,300,15,True,prediction,KSE,5.0,forest,,0.7619999999999999
+weather_australia,300,15,True,prediction,KSE,5.0,linear,,0.7253333333333334
+weather_australia,300,15,True,prediction,KSE,10.0,forest,,0.7873333333333334
+weather_australia,300,15,True,prediction,KSE,10.0,linear,,0.7506666666666667
+weather_australia,300,15,True,prediction,MDS,2.0,forest,,0.5986666666666667
+weather_australia,300,15,True,prediction,MDS,2.0,linear,,0.5746666666666665
+weather_australia,300,15,True,prediction,MDS,5.0,forest,,0.772
+weather_australia,300,15,True,prediction,MDS,5.0,linear,,0.7420000000000001
+weather_australia,300,15,True,prediction,MDS,10.0,forest,,0.8293333333333333
+weather_australia,300,15,True,prediction,MDS,10.0,linear,,0.8146666666666669
+weather_australia,300,15,True,prediction,No reduction,15.0,forest,,0.8606666666666667
+weather_australia,300,15,True,prediction,No reduction,15.0,linear,,0.8160000000000001
+weather_australia,300,15,True,prediction,PCA,2.0,forest,,0.6306666666666667
+weather_australia,300,15,True,prediction,PCA,2.0,linear,,0.6506666666666667
+weather_australia,300,15,True,prediction,PCA,5.0,forest,,0.7766666666666666
+weather_australia,300,15,True,prediction,PCA,5.0,linear,,0.712
+weather_australia,300,15,True,prediction,PCA,10.0,forest,,0.8173333333333334
+weather_australia,300,15,True,prediction,PCA,10.0,linear,,0.808
+weather_australia,300,15,True,prediction,PLACE,2.0,forest,,0.6826666666666668
+weather_australia,300,15,True,prediction,PLACE,2.0,linear,,0.7153333333333334
+weather_australia,300,15,True,prediction,PLACE,5.0,forest,,0.834
+weather_australia,300,15,True,prediction,PLACE,5.0,linear,,0.7753333333333334
+weather_australia,300,15,True,prediction,PLACE,10.0,forest,,0.8626666666666667
+weather_australia,300,15,True,prediction,PLACE,10.0,linear,,0.8226666666666667
+weather_australia,300,15,True,prediction,UMAP,2.0,forest,,0.7406666666666666
+weather_australia,300,15,True,prediction,UMAP,2.0,linear,,0.4526666666666666
+weather_australia,300,15,True,prediction,UMAP,5.0,forest,,0.7373333333333333
+weather_australia,300,15,True,prediction,UMAP,5.0,linear,,0.7226666666666667
+weather_australia,300,15,True,prediction,UMAP,10.0,forest,,0.7699999999999999
+weather_australia,300,15,True,prediction,UMAP,10.0,linear,,0.728
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",2.0,forest,,0.7546666666666667
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",2.0,linear,,0.6206666666666667
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",5.0,forest,,0.8193333333333334
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",5.0,linear,,0.7746666666666668
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",10.0,forest,,0.8166666666666668
+weather_australia,300,15,True,prediction,"UMAP, Manhattan",10.0,linear,,0.8206666666666667
+weather_australia,300,15,True,prediction,t-SNE,2.0,forest,,0.7686666666666666
+weather_australia,300,15,True,prediction,t-SNE,2.0,linear,,0.542
+weather_australia,300,15,True,prediction,t-SNE,5.0,forest,,0.7313333333333334
+weather_australia,300,15,True,prediction,t-SNE,5.0,linear,,0.6506666666666666
+weather_australia,300,15,True,prediction,t-SNE,10.0,forest,,0.6466666666666667
+weather_australia,300,15,True,prediction,t-SNE,10.0,linear,,0.5873333333333333
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",2.0,forest,,0.7986666666666667
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",2.0,linear,,0.6646666666666667
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",5.0,forest,,0.79
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",5.0,linear,,0.6726666666666667
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",10.0,forest,,0.6473333333333333
+weather_australia,300,15,True,prediction,"t-SNE, Manhattan",10.0,linear,,0.5999999999999999
+University,62,16,False,prediction,KSE,2.0,forest,,0.5059434557939767
+University,62,16,False,prediction,KSE,2.0,linear,,0.1723888384613233
+University,62,16,False,prediction,KSE,5.0,forest,,0.4632470157454573
+University,62,16,False,prediction,KSE,5.0,linear,,0.387492831091043
+University,62,16,False,prediction,KSE,10.0,forest,,0.4224342628667214
+University,62,16,False,prediction,KSE,10.0,linear,,-183.3186401541156
+University,62,16,False,prediction,MDS,2.0,forest,,0.6552331528458006
+University,62,16,False,prediction,MDS,2.0,linear,,0.7205208124328295
+University,62,16,False,prediction,MDS,5.0,forest,,0.5502600987511067
+University,62,16,False,prediction,MDS,5.0,linear,,0.779764500084546
+University,62,16,False,prediction,MDS,10.0,forest,,0.5759113794156508
+University,62,16,False,prediction,MDS,10.0,linear,,0.8017553054561894
+University,62,16,False,prediction,No reduction,16.0,forest,,0.7762645292115502
+University,62,16,False,prediction,No reduction,16.0,linear,,0.8377106503841896
+University,62,16,False,prediction,PCA,2.0,forest,,0.6408009272676808
+University,62,16,False,prediction,PCA,2.0,linear,,0.7244567608788699
+University,62,16,False,prediction,PCA,5.0,forest,,0.5632154245860325
+University,62,16,False,prediction,PCA,5.0,linear,,0.7005852075783566
+University,62,16,False,prediction,PCA,10.0,forest,,0.5815173886157062
+University,62,16,False,prediction,PCA,10.0,linear,,0.7252875597455085
+University,62,16,False,prediction,PLACE,2.0,forest,,0.6737324094717214
+University,62,16,False,prediction,PLACE,2.0,linear,,0.7488285396275739
+University,62,16,False,prediction,PLACE,5.0,forest,,0.4601786456640203
+University,62,16,False,prediction,PLACE,5.0,linear,,0.430462065013362
+University,62,16,False,prediction,PLACE,10.0,forest,,0.5218618835728488
+University,62,16,False,prediction,PLACE,10.0,linear,,0.8424361449574388
+University,62,16,False,prediction,UMAP,2.0,forest,,0.6536473184239517
+University,62,16,False,prediction,UMAP,2.0,linear,,0.6427873359333283
+University,62,16,False,prediction,UMAP,5.0,forest,,0.6546354953605809
+University,62,16,False,prediction,UMAP,5.0,linear,,0.7301073406462304
+University,62,16,False,prediction,UMAP,10.0,forest,,0.7158027220073313
+University,62,16,False,prediction,UMAP,10.0,linear,,0.6816812190302162
+University,62,16,False,prediction,"UMAP, Manhattan",2.0,forest,,0.6244875093034523
+University,62,16,False,prediction,"UMAP, Manhattan",2.0,linear,,0.6825766044877296
+University,62,16,False,prediction,"UMAP, Manhattan",5.0,forest,,0.7519425733404745
+University,62,16,False,prediction,"UMAP, Manhattan",5.0,linear,,0.5730594610983026
+University,62,16,False,prediction,"UMAP, Manhattan",10.0,forest,,0.7402214918746602
+University,62,16,False,prediction,"UMAP, Manhattan",10.0,linear,,0.7566694340372729
+University,62,16,False,prediction,t-SNE,2.0,forest,,0.6911304271822641
+University,62,16,False,prediction,t-SNE,2.0,linear,,0.5478375560266253
+University,62,16,False,prediction,t-SNE,5.0,forest,,0.092724320251944
+University,62,16,False,prediction,t-SNE,5.0,linear,,-0.2803198126346838
+University,62,16,False,prediction,t-SNE,10.0,forest,,0.1543363207903527
+University,62,16,False,prediction,t-SNE,10.0,linear,,-1.5614642620515755
+University,62,16,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.6434337749856206
+University,62,16,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.5643495944159598
+University,62,16,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.3042908632356542
+University,62,16,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.1962005568223367
+University,62,16,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.324352775705251
+University,62,16,False,prediction,"t-SNE, Manhattan",10.0,linear,,-0.0971830344912553
+votes.repub,50,30,False,prediction,KSE,2.0,forest,,0.1675888962935318
+votes.repub,50,30,False,prediction,KSE,2.0,linear,,0.0261763914677992
+votes.repub,50,30,False,prediction,KSE,5.0,forest,,0.3479278131361585
+votes.repub,50,30,False,prediction,KSE,5.0,linear,,0.5399355030918762
+votes.repub,50,30,False,prediction,KSE,10.0,forest,,0.3079728128556269
+votes.repub,50,30,False,prediction,KSE,10.0,linear,,0.4556937598904847
+votes.repub,50,30,False,prediction,MDS,2.0,forest,,0.1849527661290445
+votes.repub,50,30,False,prediction,MDS,2.0,linear,,0.091323390975701
+votes.repub,50,30,False,prediction,MDS,5.0,forest,,0.262850849145905
+votes.repub,50,30,False,prediction,MDS,5.0,linear,,0.4467038292706885
+votes.repub,50,30,False,prediction,MDS,10.0,forest,,0.2238305254402948
+votes.repub,50,30,False,prediction,MDS,10.0,linear,,0.369636186160599
+votes.repub,50,30,False,prediction,No reduction,30.0,forest,,0.5098357038547984
+votes.repub,50,30,False,prediction,No reduction,30.0,linear,,-1.094558958840871
+votes.repub,50,30,False,prediction,PCA,2.0,forest,,0.0658342736506421
+votes.repub,50,30,False,prediction,PCA,2.0,linear,,0.0752718312426086
+votes.repub,50,30,False,prediction,PCA,5.0,forest,,0.3030684755070315
+votes.repub,50,30,False,prediction,PCA,5.0,linear,,0.3953760600117134
+votes.repub,50,30,False,prediction,PCA,10.0,forest,,0.2540614152246574
+votes.repub,50,30,False,prediction,PCA,10.0,linear,,0.2826956757625805
+votes.repub,50,30,False,prediction,PLACE,2.0,forest,,0.0900714394565205
+votes.repub,50,30,False,prediction,PLACE,2.0,linear,,0.0697412884011399
+votes.repub,50,30,False,prediction,PLACE,5.0,forest,,0.3069229126342922
+votes.repub,50,30,False,prediction,PLACE,5.0,linear,,0.3777712364588812
+votes.repub,50,30,False,prediction,PLACE,10.0,forest,,0.2528010669601381
+votes.repub,50,30,False,prediction,PLACE,10.0,linear,,0.2811055470633229
+votes.repub,50,30,False,prediction,UMAP,2.0,forest,,0.2772092089378118
+votes.repub,50,30,False,prediction,UMAP,2.0,linear,,0.0945484265290536
+votes.repub,50,30,False,prediction,UMAP,5.0,forest,,0.3375893314119068
+votes.repub,50,30,False,prediction,UMAP,5.0,linear,,0.4529875120826332
+votes.repub,50,30,False,prediction,UMAP,10.0,forest,,0.3666956050429334
+votes.repub,50,30,False,prediction,UMAP,10.0,linear,,0.2359166853783468
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",2.0,forest,,0.3841972147673965
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",2.0,linear,,0.2780601354100948
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",5.0,forest,,0.2723947713345575
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",5.0,linear,,0.3889257847186863
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",10.0,forest,,0.3698659521402769
+votes.repub,50,30,False,prediction,"UMAP, Manhattan",10.0,linear,,0.4321812126307603
+votes.repub,50,30,False,prediction,t-SNE,2.0,forest,,0.2804196948299292
+votes.repub,50,30,False,prediction,t-SNE,2.0,linear,,-0.0231276424644963
+votes.repub,50,30,False,prediction,t-SNE,5.0,forest,,-0.0560025899562786
+votes.repub,50,30,False,prediction,t-SNE,5.0,linear,,-0.0737396979577048
+votes.repub,50,30,False,prediction,t-SNE,10.0,forest,,0.0726314349992378
+votes.repub,50,30,False,prediction,t-SNE,10.0,linear,,-0.2416612989449775
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.3202305550888232
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.1931711929452063
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",5.0,forest,,-0.0964455388673029
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.1494024032576624
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",10.0,forest,,-0.1270937907729218
+votes.repub,50,30,False,prediction,"t-SNE, Manhattan",10.0,linear,,-0.8130372206976654
+basketball,146,27,False,prediction,KSE,2.0,forest,,0.358298950438252
+basketball,146,27,False,prediction,KSE,2.0,linear,,0.4064865527411309
+basketball,146,27,False,prediction,KSE,5.0,forest,,0.3922728973079333
+basketball,146,27,False,prediction,KSE,5.0,linear,,0.4272081449904091
+basketball,146,27,False,prediction,KSE,10.0,forest,,0.3734092683867571
+basketball,146,27,False,prediction,KSE,10.0,linear,,0.4193040000111759
+basketball,146,27,False,prediction,MDS,2.0,forest,,0.3684159836882077
+basketball,146,27,False,prediction,MDS,2.0,linear,,0.39993858829162
+basketball,146,27,False,prediction,MDS,5.0,forest,,0.3753226657501752
+basketball,146,27,False,prediction,MDS,5.0,linear,,0.4075058378377635
+basketball,146,27,False,prediction,MDS,10.0,forest,,0.4304411413583449
+basketball,146,27,False,prediction,MDS,10.0,linear,,0.3790043679557953
+basketball,146,27,False,prediction,No reduction,27.0,forest,,0.423453355136373
+basketball,146,27,False,prediction,No reduction,27.0,linear,,0.3113397445483947
+basketball,146,27,False,prediction,PCA,2.0,forest,,0.380720102252893
+basketball,146,27,False,prediction,PCA,2.0,linear,,0.4034850648151074
+basketball,146,27,False,prediction,PCA,5.0,forest,,0.4059693213021564
+basketball,146,27,False,prediction,PCA,5.0,linear,,0.4198364177221233
+basketball,146,27,False,prediction,PCA,10.0,forest,,0.4304182493057608
+basketball,146,27,False,prediction,PCA,10.0,linear,,0.3898572055158915
+basketball,146,27,False,prediction,PLACE,2.0,forest,,0.4504332969526146
+basketball,146,27,False,prediction,PLACE,2.0,linear,,0.4542614066367279
+basketball,146,27,False,prediction,PLACE,5.0,forest,,0.4518230050195442
+basketball,146,27,False,prediction,PLACE,5.0,linear,,0.4595785099821552
+basketball,146,27,False,prediction,PLACE,10.0,forest,,0.4860083080210183
+basketball,146,27,False,prediction,PLACE,10.0,linear,,0.4272901435158679
+basketball,146,27,False,prediction,UMAP,2.0,forest,,0.2868405288966477
+basketball,146,27,False,prediction,UMAP,2.0,linear,,0.0698972465873499
+basketball,146,27,False,prediction,UMAP,5.0,forest,,0.3775123973378357
+basketball,146,27,False,prediction,UMAP,5.0,linear,,0.4189768707574437
+basketball,146,27,False,prediction,UMAP,10.0,forest,,0.3401486431905544
+basketball,146,27,False,prediction,UMAP,10.0,linear,,0.3706099399555508
+basketball,146,27,False,prediction,"UMAP, Manhattan",2.0,forest,,0.3188367217763511
+basketball,146,27,False,prediction,"UMAP, Manhattan",2.0,linear,,0.3149303311666447
+basketball,146,27,False,prediction,"UMAP, Manhattan",5.0,forest,,0.3141217673295272
+basketball,146,27,False,prediction,"UMAP, Manhattan",5.0,linear,,0.3653961784911291
+basketball,146,27,False,prediction,"UMAP, Manhattan",10.0,forest,,0.3274158104527619
+basketball,146,27,False,prediction,"UMAP, Manhattan",10.0,linear,,0.3508414318652227
+basketball,146,27,False,prediction,t-SNE,2.0,forest,,0.2412652516486895
+basketball,146,27,False,prediction,t-SNE,2.0,linear,,0.3228799697070162
+basketball,146,27,False,prediction,t-SNE,5.0,forest,,0.2424127011547687
+basketball,146,27,False,prediction,t-SNE,5.0,linear,,-0.0123339442120707
+basketball,146,27,False,prediction,t-SNE,10.0,forest,,0.2173710538699849
+basketball,146,27,False,prediction,t-SNE,10.0,linear,,-1.1560297601163003
+basketball,146,27,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.3214997945222936
+basketball,146,27,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.2717488089595837
+basketball,146,27,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.2534040778627969
+basketball,146,27,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.6223487847388346
+basketball,146,27,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.2753199504524403
+basketball,146,27,False,prediction,"t-SNE, Manhattan",10.0,linear,,0.2604323214980384
+visnights,76,19,False,prediction,KSE,2.0,forest,,0.5309025156275337
+visnights,76,19,False,prediction,KSE,2.0,linear,,0.5200835706454093
+visnights,76,19,False,prediction,KSE,5.0,forest,,0.4138939430814559
+visnights,76,19,False,prediction,KSE,5.0,linear,,0.4906996566591609
+visnights,76,19,False,prediction,KSE,10.0,forest,,0.4486826521574301
+visnights,76,19,False,prediction,KSE,10.0,linear,,0.4511667662287763
+visnights,76,19,False,prediction,MDS,2.0,forest,,0.4266258448326171
+visnights,76,19,False,prediction,MDS,2.0,linear,,0.4841955270602295
+visnights,76,19,False,prediction,MDS,5.0,forest,,0.3193712150733747
+visnights,76,19,False,prediction,MDS,5.0,linear,,0.4364839364646579
+visnights,76,19,False,prediction,MDS,10.0,forest,,0.3694794779634491
+visnights,76,19,False,prediction,MDS,10.0,linear,,0.3670915910376707
+visnights,76,19,False,prediction,No reduction,19.0,forest,,0.5132966539661944
+visnights,76,19,False,prediction,No reduction,19.0,linear,,0.2379295291966988
+visnights,76,19,False,prediction,PCA,2.0,forest,,0.4477831157864235
+visnights,76,19,False,prediction,PCA,2.0,linear,,0.4975939989238739
+visnights,76,19,False,prediction,PCA,5.0,forest,,0.3477826629857159
+visnights,76,19,False,prediction,PCA,5.0,linear,,0.445317043068593
+visnights,76,19,False,prediction,PCA,10.0,forest,,0.3755597276317549
+visnights,76,19,False,prediction,PCA,10.0,linear,,0.3813808753244438
+visnights,76,19,False,prediction,PLACE,2.0,forest,,0.5073690687841834
+visnights,76,19,False,prediction,PLACE,2.0,linear,,0.4743485743110298
+visnights,76,19,False,prediction,PLACE,5.0,forest,,0.3677489861069117
+visnights,76,19,False,prediction,PLACE,5.0,linear,,0.4463152881013501
+visnights,76,19,False,prediction,PLACE,10.0,forest,,0.4535305721360196
+visnights,76,19,False,prediction,PLACE,10.0,linear,,0.4072120970316257
+visnights,76,19,False,prediction,UMAP,2.0,forest,,0.3868409041550867
+visnights,76,19,False,prediction,UMAP,2.0,linear,,0.3798497879356151
+visnights,76,19,False,prediction,UMAP,5.0,forest,,0.447458939016826
+visnights,76,19,False,prediction,UMAP,5.0,linear,,0.417501323147492
+visnights,76,19,False,prediction,UMAP,10.0,forest,,0.4014021718573796
+visnights,76,19,False,prediction,UMAP,10.0,linear,,0.3096673626839682
+visnights,76,19,False,prediction,"UMAP, Manhattan",2.0,forest,,0.419618733173579
+visnights,76,19,False,prediction,"UMAP, Manhattan",2.0,linear,,0.3992891062262577
+visnights,76,19,False,prediction,"UMAP, Manhattan",5.0,forest,,0.4651209674869664
+visnights,76,19,False,prediction,"UMAP, Manhattan",5.0,linear,,0.4416613533635174
+visnights,76,19,False,prediction,"UMAP, Manhattan",10.0,forest,,0.4701031259363789
+visnights,76,19,False,prediction,"UMAP, Manhattan",10.0,linear,,0.3835828955349351
+visnights,76,19,False,prediction,t-SNE,2.0,forest,,0.4308607745597053
+visnights,76,19,False,prediction,t-SNE,2.0,linear,,0.4827119431946255
+visnights,76,19,False,prediction,t-SNE,5.0,forest,,0.0208563270141683
+visnights,76,19,False,prediction,t-SNE,5.0,linear,,-0.2119494353878331
+visnights,76,19,False,prediction,t-SNE,10.0,forest,,0.1459092540026562
+visnights,76,19,False,prediction,t-SNE,10.0,linear,,-1.0806794774218111
+visnights,76,19,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.4516879725619359
+visnights,76,19,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.4646744650491516
+visnights,76,19,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.199361381455652
+visnights,76,19,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.4061513501189974
+visnights,76,19,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.0512775530480189
+visnights,76,19,False,prediction,"t-SNE, Manhattan",10.0,linear,,-0.8989914920912547
+smartpill,95,18,False,prediction,KSE,2.0,forest,,-0.0923098442383896
+smartpill,95,18,False,prediction,KSE,2.0,linear,,-0.0754330620864768
+smartpill,95,18,False,prediction,KSE,5.0,forest,,-3.854997786900682e-05
+smartpill,95,18,False,prediction,KSE,5.0,linear,,-0.0713805612602783
+smartpill,95,18,False,prediction,KSE,10.0,forest,,0.0405713946611209
+smartpill,95,18,False,prediction,KSE,10.0,linear,,-0.1256460048328071
+smartpill,95,18,False,prediction,MDS,2.0,forest,,-0.1788742791697719
+smartpill,95,18,False,prediction,MDS,2.0,linear,,-0.0491081893043661
+smartpill,95,18,False,prediction,MDS,5.0,forest,,-0.0720372731960206
+smartpill,95,18,False,prediction,MDS,5.0,linear,,0.0091382008884801
+smartpill,95,18,False,prediction,MDS,10.0,forest,,-0.0471816202129722
+smartpill,95,18,False,prediction,MDS,10.0,linear,,-0.0346438574095518
+smartpill,95,18,False,prediction,No reduction,18.0,forest,,-0.0249236282085772
+smartpill,95,18,False,prediction,No reduction,18.0,linear,,-0.3754828603652888
+smartpill,95,18,False,prediction,PCA,2.0,forest,,-0.1218724336694494
+smartpill,95,18,False,prediction,PCA,2.0,linear,,-0.0395988857781642
+smartpill,95,18,False,prediction,PCA,5.0,forest,,-0.0868408956744487
+smartpill,95,18,False,prediction,PCA,5.0,linear,,-0.0221461726618605
+smartpill,95,18,False,prediction,PCA,10.0,forest,,-0.010457913383327
+smartpill,95,18,False,prediction,PCA,10.0,linear,,-0.0525858358939117
+smartpill,95,18,False,prediction,PLACE,2.0,forest,,-0.2092316075474301
+smartpill,95,18,False,prediction,PLACE,2.0,linear,,-0.074793141506242
+smartpill,95,18,False,prediction,PLACE,5.0,forest,,-0.1151741151068112
+smartpill,95,18,False,prediction,PLACE,5.0,linear,,-0.0838124344439878
+smartpill,95,18,False,prediction,PLACE,10.0,forest,,-0.0407121141208807
+smartpill,95,18,False,prediction,PLACE,10.0,linear,,-0.0115683561268243
+smartpill,95,18,False,prediction,UMAP,2.0,forest,,-0.1040274444042295
+smartpill,95,18,False,prediction,UMAP,2.0,linear,,-0.069280148854231
+smartpill,95,18,False,prediction,UMAP,5.0,forest,,-0.035475831677159
+smartpill,95,18,False,prediction,UMAP,5.0,linear,,-0.0526549063047457
+smartpill,95,18,False,prediction,UMAP,10.0,forest,,-0.0554544484164787
+smartpill,95,18,False,prediction,UMAP,10.0,linear,,-0.2005915484852101
+smartpill,95,18,False,prediction,"UMAP, Manhattan",2.0,forest,,-0.0053511073626592
+smartpill,95,18,False,prediction,"UMAP, Manhattan",2.0,linear,,-0.0009708417372059
+smartpill,95,18,False,prediction,"UMAP, Manhattan",5.0,forest,,-0.0059482018524844
+smartpill,95,18,False,prediction,"UMAP, Manhattan",5.0,linear,,-0.0173980342337886
+smartpill,95,18,False,prediction,"UMAP, Manhattan",10.0,forest,,0.0122038986858558
+smartpill,95,18,False,prediction,"UMAP, Manhattan",10.0,linear,,-0.054493153008964
+smartpill,95,18,False,prediction,t-SNE,2.0,forest,,-0.1442053876837624
+smartpill,95,18,False,prediction,t-SNE,2.0,linear,,-0.0744206917192328
+smartpill,95,18,False,prediction,t-SNE,5.0,forest,,-0.0951234501362798
+smartpill,95,18,False,prediction,t-SNE,5.0,linear,,-0.1199674110473308
+smartpill,95,18,False,prediction,t-SNE,10.0,forest,,-0.189611418204347
+smartpill,95,18,False,prediction,t-SNE,10.0,linear,,-0.9387577399127564
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",2.0,forest,,-0.1714468366201503
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",2.0,linear,,-0.0452679202004679
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",5.0,forest,,-0.1139115586339072
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.1375194141297865
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",10.0,forest,,-0.1432948767377657
+smartpill,95,18,False,prediction,"t-SNE, Manhattan",10.0,linear,,-1.3832037022531194
+fandango,146,18,False,prediction,KSE,2.0,forest,,0.668805979474825
+fandango,146,18,False,prediction,KSE,2.0,linear,,0.6984495065474018
+fandango,146,18,False,prediction,KSE,5.0,forest,,0.6322374996937098
+fandango,146,18,False,prediction,KSE,5.0,linear,,0.6903169222559576
+fandango,146,18,False,prediction,KSE,10.0,forest,,0.6721369579246287
+fandango,146,18,False,prediction,KSE,10.0,linear,,0.7059438504882672
+fandango,146,18,False,prediction,MDS,2.0,forest,,0.7515368291802608
+fandango,146,18,False,prediction,MDS,2.0,linear,,0.8032951205093095
+fandango,146,18,False,prediction,MDS,5.0,forest,,0.5763679802954561
+fandango,146,18,False,prediction,MDS,5.0,linear,,0.8127257330331314
+fandango,146,18,False,prediction,MDS,10.0,forest,,0.6668966560975707
+fandango,146,18,False,prediction,MDS,10.0,linear,,0.7966740467479909
+fandango,146,18,False,prediction,No reduction,18.0,forest,,0.8043989814181043
+fandango,146,18,False,prediction,No reduction,18.0,linear,,0.8190733425755173
+fandango,146,18,False,prediction,PCA,2.0,forest,,0.7550227115345738
+fandango,146,18,False,prediction,PCA,2.0,linear,,0.8035934040951187
+fandango,146,18,False,prediction,PCA,5.0,forest,,0.6205670695330447
+fandango,146,18,False,prediction,PCA,5.0,linear,,0.8056032466391347
+fandango,146,18,False,prediction,PCA,10.0,forest,,0.6757026300978253
+fandango,146,18,False,prediction,PCA,10.0,linear,,0.8160964430485217
+fandango,146,18,False,prediction,PLACE,2.0,forest,,0.75736829388608
+fandango,146,18,False,prediction,PLACE,2.0,linear,,0.7938913660872251
+fandango,146,18,False,prediction,PLACE,5.0,forest,,0.5979152007375637
+fandango,146,18,False,prediction,PLACE,5.0,linear,,0.8233786136872612
+fandango,146,18,False,prediction,PLACE,10.0,forest,,0.6631118556412755
+fandango,146,18,False,prediction,PLACE,10.0,linear,,0.824128067009595
+fandango,146,18,False,prediction,UMAP,2.0,forest,,0.7241802606081967
+fandango,146,18,False,prediction,UMAP,2.0,linear,,0.674358373881577
+fandango,146,18,False,prediction,UMAP,5.0,forest,,0.7299003992424593
+fandango,146,18,False,prediction,UMAP,5.0,linear,,0.7212018659555464
+fandango,146,18,False,prediction,UMAP,10.0,forest,,0.7356312409414041
+fandango,146,18,False,prediction,UMAP,10.0,linear,,0.732517686548743
+fandango,146,18,False,prediction,"UMAP, Manhattan",2.0,forest,,0.7701505601065872
+fandango,146,18,False,prediction,"UMAP, Manhattan",2.0,linear,,0.7317551584151115
+fandango,146,18,False,prediction,"UMAP, Manhattan",5.0,forest,,0.7622503993778701
+fandango,146,18,False,prediction,"UMAP, Manhattan",5.0,linear,,0.670369021943551
+fandango,146,18,False,prediction,"UMAP, Manhattan",10.0,forest,,0.7668471873413971
+fandango,146,18,False,prediction,"UMAP, Manhattan",10.0,linear,,0.7724370633558115
+fandango,146,18,False,prediction,t-SNE,2.0,forest,,0.7262056767717563
+fandango,146,18,False,prediction,t-SNE,2.0,linear,,0.6968452206779512
+fandango,146,18,False,prediction,t-SNE,5.0,forest,,0.6550191760955005
+fandango,146,18,False,prediction,t-SNE,5.0,linear,,0.7195706728399582
+fandango,146,18,False,prediction,t-SNE,10.0,forest,,0.6384445499324668
+fandango,146,18,False,prediction,t-SNE,10.0,linear,,0.6770674264691292
+fandango,146,18,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.7432100584418692
+fandango,146,18,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.7794414446890917
+fandango,146,18,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.6990085021120059
+fandango,146,18,False,prediction,"t-SNE, Manhattan",5.0,linear,,0.6961988589554521
+fandango,146,18,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.7226823525992964
+fandango,146,18,False,prediction,"t-SNE, Manhattan",10.0,linear,,0.609247140778374
+bomregions2021,122,33,False,prediction,KSE,2.0,forest,,0.1847577722136439
+bomregions2021,122,33,False,prediction,KSE,2.0,linear,,0.2249236008857852
+bomregions2021,122,33,False,prediction,KSE,5.0,forest,,0.1840899333099367
+bomregions2021,122,33,False,prediction,KSE,5.0,linear,,0.2049221499023888
+bomregions2021,122,33,False,prediction,KSE,10.0,forest,,0.2154335617257916
+bomregions2021,122,33,False,prediction,KSE,10.0,linear,,0.2458418870892962
+bomregions2021,122,33,False,prediction,MDS,2.0,forest,,0.2087664807391429
+bomregions2021,122,33,False,prediction,MDS,2.0,linear,,0.263992534459058
+bomregions2021,122,33,False,prediction,MDS,5.0,forest,,0.1478037956437269
+bomregions2021,122,33,False,prediction,MDS,5.0,linear,,0.2236097483563532
+bomregions2021,122,33,False,prediction,MDS,10.0,forest,,0.1655371087575054
+bomregions2021,122,33,False,prediction,MDS,10.0,linear,,0.1703722015697669
+bomregions2021,122,33,False,prediction,No reduction,33.0,forest,,0.334975480353023
+bomregions2021,122,33,False,prediction,No reduction,33.0,linear,,0.1766997209291103
+bomregions2021,122,33,False,prediction,PCA,2.0,forest,,0.2068267328374306
+bomregions2021,122,33,False,prediction,PCA,2.0,linear,,0.2948131795764455
+bomregions2021,122,33,False,prediction,PCA,5.0,forest,,0.160785663710609
+bomregions2021,122,33,False,prediction,PCA,5.0,linear,,0.2501792384581517
+bomregions2021,122,33,False,prediction,PCA,10.0,forest,,0.1938231823180676
+bomregions2021,122,33,False,prediction,PCA,10.0,linear,,0.270406528068814
+bomregions2021,122,33,False,prediction,PLACE,2.0,forest,,0.2677635318875382
+bomregions2021,122,33,False,prediction,PLACE,2.0,linear,,0.2729234019868521
+bomregions2021,122,33,False,prediction,PLACE,5.0,forest,,0.1469286918248734
+bomregions2021,122,33,False,prediction,PLACE,5.0,linear,,0.2326787100292701
+bomregions2021,122,33,False,prediction,PLACE,10.0,forest,,0.232645476526721
+bomregions2021,122,33,False,prediction,PLACE,10.0,linear,,0.2839698197774787
+bomregions2021,122,33,False,prediction,UMAP,2.0,forest,,0.1956211772849816
+bomregions2021,122,33,False,prediction,UMAP,2.0,linear,,0.3012516312062025
+bomregions2021,122,33,False,prediction,UMAP,5.0,forest,,0.2672605708544014
+bomregions2021,122,33,False,prediction,UMAP,5.0,linear,,0.2581038975734621
+bomregions2021,122,33,False,prediction,UMAP,10.0,forest,,0.236500684697566
+bomregions2021,122,33,False,prediction,UMAP,10.0,linear,,0.2264784336900407
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",2.0,forest,,0.1878630338678308
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",2.0,linear,,0.2132465172619742
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",5.0,forest,,0.1615244192545922
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",5.0,linear,,0.2126201991755643
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",10.0,forest,,0.2254789267373247
+bomregions2021,122,33,False,prediction,"UMAP, Manhattan",10.0,linear,,0.1593515511803535
+bomregions2021,122,33,False,prediction,t-SNE,2.0,forest,,0.2411410629051307
+bomregions2021,122,33,False,prediction,t-SNE,2.0,linear,,0.1070342692170587
+bomregions2021,122,33,False,prediction,t-SNE,5.0,forest,,0.0532535548485026
+bomregions2021,122,33,False,prediction,t-SNE,5.0,linear,,-0.0080501265065859
+bomregions2021,122,33,False,prediction,t-SNE,10.0,forest,,0.0901774519872643
+bomregions2021,122,33,False,prediction,t-SNE,10.0,linear,,-0.0469021659661877
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.1910385688647614
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.24844789710771
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.0674725161715428
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",5.0,linear,,0.0263213243178307
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.1402205772205514
+bomregions2021,122,33,False,prediction,"t-SNE, Manhattan",10.0,linear,,0.0019004475669458
+bmt,137,20,False,prediction,KSE,2.0,forest,,0.1991468567429559
+bmt,137,20,False,prediction,KSE,2.0,linear,,0.1900018250910723
+bmt,137,20,False,prediction,KSE,5.0,forest,,0.1614689483086678
+bmt,137,20,False,prediction,KSE,5.0,linear,,0.2175271671038204
+bmt,137,20,False,prediction,KSE,10.0,forest,,0.3198984159362666
+bmt,137,20,False,prediction,KSE,10.0,linear,,0.4478131265942459
+bmt,137,20,False,prediction,MDS,2.0,forest,,0.1014015021356903
+bmt,137,20,False,prediction,MDS,2.0,linear,,0.1064279026469379
+bmt,137,20,False,prediction,MDS,5.0,forest,,0.0262062060339808
+bmt,137,20,False,prediction,MDS,5.0,linear,,0.0732958871675726
+bmt,137,20,False,prediction,MDS,10.0,forest,,0.4098853985148802
+bmt,137,20,False,prediction,MDS,10.0,linear,,0.4669405679859193
+bmt,137,20,False,prediction,No reduction,20.0,forest,,0.4549321767278954
+bmt,137,20,False,prediction,No reduction,20.0,linear,,0.5403364780963128
+bmt,137,20,False,prediction,PCA,2.0,forest,,0.0995455179471585
+bmt,137,20,False,prediction,PCA,2.0,linear,,0.1538750931121418
+bmt,137,20,False,prediction,PCA,5.0,forest,,0.1912187491680686
+bmt,137,20,False,prediction,PCA,5.0,linear,,0.2805470669993632
+bmt,137,20,False,prediction,PCA,10.0,forest,,0.3353203911681857
+bmt,137,20,False,prediction,PCA,10.0,linear,,0.4359711614441005
+bmt,137,20,False,prediction,PLACE,2.0,forest,,-0.0448820181269731
+bmt,137,20,False,prediction,PLACE,2.0,linear,,0.0233787692307278
+bmt,137,20,False,prediction,PLACE,5.0,forest,,-0.0187681046155227
+bmt,137,20,False,prediction,PLACE,5.0,linear,,0.0252628694060635
+bmt,137,20,False,prediction,PLACE,10.0,forest,,0.1710655380982129
+bmt,137,20,False,prediction,PLACE,10.0,linear,,0.1567515710046752
+bmt,137,20,False,prediction,UMAP,2.0,forest,,0.0724934839154037
+bmt,137,20,False,prediction,UMAP,2.0,linear,,0.0177837236541798
+bmt,137,20,False,prediction,UMAP,5.0,forest,,0.1163285208939789
+bmt,137,20,False,prediction,UMAP,5.0,linear,,0.1122244720872495
+bmt,137,20,False,prediction,UMAP,10.0,forest,,0.1679324647382381
+bmt,137,20,False,prediction,UMAP,10.0,linear,,0.2247059811558044
+bmt,137,20,False,prediction,"UMAP, Manhattan",2.0,forest,,0.0786934042959565
+bmt,137,20,False,prediction,"UMAP, Manhattan",2.0,linear,,-0.0218092746897857
+bmt,137,20,False,prediction,"UMAP, Manhattan",5.0,forest,,0.0575452061293638
+bmt,137,20,False,prediction,"UMAP, Manhattan",5.0,linear,,0.1061074552770347
+bmt,137,20,False,prediction,"UMAP, Manhattan",10.0,forest,,0.0797591135495204
+bmt,137,20,False,prediction,"UMAP, Manhattan",10.0,linear,,0.0604329348613231
+bmt,137,20,False,prediction,t-SNE,2.0,forest,,0.1467900598247485
+bmt,137,20,False,prediction,t-SNE,2.0,linear,,-0.0244686720664641
+bmt,137,20,False,prediction,t-SNE,5.0,forest,,0.182098228104251
+bmt,137,20,False,prediction,t-SNE,5.0,linear,,0.1598651937028303
+bmt,137,20,False,prediction,t-SNE,10.0,forest,,0.1340916163924078
+bmt,137,20,False,prediction,t-SNE,10.0,linear,,0.0409363772257184
+bmt,137,20,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.0604278291305299
+bmt,137,20,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.0084834053907459
+bmt,137,20,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.0538438347313426
+bmt,137,20,False,prediction,"t-SNE, Manhattan",5.0,linear,,-0.0349316044228319
+bmt,137,20,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.0747780114735344
+bmt,137,20,False,prediction,"t-SNE, Manhattan",10.0,linear,,-0.1309899839888506
+OCC1950,281,30,False,prediction,KSE,2.0,forest,,0.0241911709215375
+OCC1950,281,30,False,prediction,KSE,2.0,linear,,-0.0092694964284857
+OCC1950,281,30,False,prediction,KSE,5.0,forest,,0.025968148608138
+OCC1950,281,30,False,prediction,KSE,5.0,linear,,-0.009274158134356
+OCC1950,281,30,False,prediction,KSE,10.0,forest,,0.0194737735812915
+OCC1950,281,30,False,prediction,KSE,10.0,linear,,-0.0095551474979354
+OCC1950,281,30,False,prediction,MDS,2.0,forest,,0.0391378640657864
+OCC1950,281,30,False,prediction,MDS,2.0,linear,,0.9857899315052634
+OCC1950,281,30,False,prediction,MDS,5.0,forest,,0.0484446650025634
+OCC1950,281,30,False,prediction,MDS,5.0,linear,,0.962750567041321
+OCC1950,281,30,False,prediction,MDS,10.0,forest,,0.0350930265877071
+OCC1950,281,30,False,prediction,MDS,10.0,linear,,0.9629182090430952
+OCC1950,281,30,False,prediction,No reduction,30.0,forest,,0.1161617761079153
+OCC1950,281,30,False,prediction,No reduction,30.0,linear,,0.9995166012129346
+OCC1950,281,30,False,prediction,PCA,2.0,forest,,0.1136898286324342
+OCC1950,281,30,False,prediction,PCA,2.0,linear,,0.9460199741052582
+OCC1950,281,30,False,prediction,PCA,5.0,forest,,0.0686228008690531
+OCC1950,281,30,False,prediction,PCA,5.0,linear,,0.991497071841276
+OCC1950,281,30,False,prediction,PCA,10.0,forest,,0.0608895005426699
+OCC1950,281,30,False,prediction,PCA,10.0,linear,,0.9971846918740276
+OCC1950,281,30,False,prediction,PLACE,2.0,forest,,0.0586727135628784
+OCC1950,281,30,False,prediction,PLACE,2.0,linear,,-0.0123264298648378
+OCC1950,281,30,False,prediction,PLACE,5.0,forest,,0.0297549882419201
+OCC1950,281,30,False,prediction,PLACE,5.0,linear,,-0.5436794929099631
+OCC1950,281,30,False,prediction,PLACE,10.0,forest,,0.0175994592509745
+OCC1950,281,30,False,prediction,PLACE,10.0,linear,,-0.3738990891141404
+OCC1950,281,30,False,prediction,UMAP,2.0,forest,,0.106116882621844
+OCC1950,281,30,False,prediction,UMAP,2.0,linear,,0.0373727347527028
+OCC1950,281,30,False,prediction,UMAP,5.0,forest,,0.0651417806063463
+OCC1950,281,30,False,prediction,UMAP,5.0,linear,,0.0537070189671273
+OCC1950,281,30,False,prediction,UMAP,10.0,forest,,0.0734361379349767
+OCC1950,281,30,False,prediction,UMAP,10.0,linear,,0.0194603146488095
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",2.0,forest,,0.0419411260156919
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",2.0,linear,,0.026301664618519
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",5.0,forest,,0.0556625460651749
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",5.0,linear,,0.0354818374878111
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",10.0,forest,,0.0822916208791025
+OCC1950,281,30,False,prediction,"UMAP, Manhattan",10.0,linear,,0.0396896953295247
+OCC1950,281,30,False,prediction,t-SNE,2.0,forest,,0.0816079957836447
+OCC1950,281,30,False,prediction,t-SNE,2.0,linear,,0.0245330229168421
+OCC1950,281,30,False,prediction,t-SNE,5.0,forest,,0.0909084468240209
+OCC1950,281,30,False,prediction,t-SNE,5.0,linear,,0.020136433231839
+OCC1950,281,30,False,prediction,t-SNE,10.0,forest,,0.1034072981758474
+OCC1950,281,30,False,prediction,t-SNE,10.0,linear,,0.015467878197777
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",2.0,forest,,0.0982311722262468
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",2.0,linear,,0.0249244544305821
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.0981667196140558
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",5.0,linear,,0.0161563844980637
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",10.0,forest,,0.1112631932705521
+OCC1950,281,30,False,prediction,"t-SNE, Manhattan",10.0,linear,,0.0192131545499079
+blood_storage,316,16,False,prediction,KSE,2.0,forest,,-0.054577548890294
+blood_storage,316,16,False,prediction,KSE,2.0,linear,,-0.0133008750783582
+blood_storage,316,16,False,prediction,KSE,5.0,forest,,-0.0395011363818819
+blood_storage,316,16,False,prediction,KSE,5.0,linear,,-0.0238789141496595
+blood_storage,316,16,False,prediction,KSE,10.0,forest,,0.0270658861535044
+blood_storage,316,16,False,prediction,KSE,10.0,linear,,0.0585983257638553
+blood_storage,316,16,False,prediction,MDS,2.0,forest,,-0.0724635872491788
+blood_storage,316,16,False,prediction,MDS,2.0,linear,,-0.0166399203376
+blood_storage,316,16,False,prediction,MDS,5.0,forest,,0.027191535231515
+blood_storage,316,16,False,prediction,MDS,5.0,linear,,0.0143951840137265
+blood_storage,316,16,False,prediction,MDS,10.0,forest,,-0.0019918303795478
+blood_storage,316,16,False,prediction,MDS,10.0,linear,,-0.0116585791847446
+blood_storage,316,16,False,prediction,No reduction,16.0,forest,,0.056867954895174
+blood_storage,316,16,False,prediction,No reduction,16.0,linear,,0.0079243968099348
+blood_storage,316,16,False,prediction,PCA,2.0,forest,,-0.0493535330219515
+blood_storage,316,16,False,prediction,PCA,2.0,linear,,-0.0100368877049739
+blood_storage,316,16,False,prediction,PCA,5.0,forest,,0.0586905112494229
+blood_storage,316,16,False,prediction,PCA,5.0,linear,,0.0099588707841687
+blood_storage,316,16,False,prediction,PCA,10.0,forest,,0.0521261606683909
+blood_storage,316,16,False,prediction,PCA,10.0,linear,,-0.0028992650599852
+blood_storage,316,16,False,prediction,PLACE,2.0,forest,,-0.1617233479628367
+blood_storage,316,16,False,prediction,PLACE,2.0,linear,,-0.0100297940058237
+blood_storage,316,16,False,prediction,PLACE,5.0,forest,,0.0645524068978865
+blood_storage,316,16,False,prediction,PLACE,5.0,linear,,0.0969657003072429
+blood_storage,316,16,False,prediction,PLACE,10.0,forest,,0.0797022977592795
+blood_storage,316,16,False,prediction,PLACE,10.0,linear,,0.1001315534399976
+blood_storage,316,16,False,prediction,UMAP,2.0,forest,,-0.0389526070613566
+blood_storage,316,16,False,prediction,UMAP,2.0,linear,,-0.0098326056558076
+blood_storage,316,16,False,prediction,UMAP,5.0,forest,,0.0225612328625204
+blood_storage,316,16,False,prediction,UMAP,5.0,linear,,0.0283762133765398
+blood_storage,316,16,False,prediction,UMAP,10.0,forest,,-0.0018732881638616
+blood_storage,316,16,False,prediction,UMAP,10.0,linear,,-0.0386347665850584
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",2.0,forest,,-0.0571246062938099
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",2.0,linear,,-0.012237620556013
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",5.0,forest,,-0.0549854961833915
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",5.0,linear,,-0.0181554184223892
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",10.0,forest,,-0.0899464867755871
+blood_storage,316,16,False,prediction,"UMAP, Manhattan",10.0,linear,,-0.0475499842990563
+blood_storage,316,16,False,prediction,t-SNE,2.0,forest,,-0.0052543318340244
+blood_storage,316,16,False,prediction,t-SNE,2.0,linear,,-0.0255031877646313
+blood_storage,316,16,False,prediction,t-SNE,5.0,forest,,-0.0111636248136488
+blood_storage,316,16,False,prediction,t-SNE,5.0,linear,,-0.0333176569691755
+blood_storage,316,16,False,prediction,t-SNE,10.0,forest,,0.0048749341151729
+blood_storage,316,16,False,prediction,t-SNE,10.0,linear,,-0.0436165145037999
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",2.0,forest,,-0.0435571997052666
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",2.0,linear,,-0.0197374105560788
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",5.0,forest,,0.0270305856392975
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",5.0,linear,,0.015898714533868
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",10.0,forest,,-0.035759754053646
+blood_storage,316,16,False,prediction,"t-SNE, Manhattan",10.0,linear,,-0.023865373827454

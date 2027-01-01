@@ -1,0 +1,6 @@
+300 100 t-SNE 0.7 s   UMAP 0.3 s   (processor time, one core)
+900 100 t-SNE 3.2 s   UMAP 0.9 s   (processor time, one core)
+1000 1000 t-SNE 4.0 s   UMAP 1.1 s   (processor time, one core)
+2000 100 t-SNE 7.7 s   UMAP 2.2 s   (processor time, one core)
+5000 100 t-SNE 23.9 s   UMAP 42.2 s   (processor time, one core)
+10000 100 t-SNE 57.6 s   UMAP 12.9 s   (processor time, one core)

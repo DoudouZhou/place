@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use PLACE, please cite the paper.
+title: "PLACE: a foundation model for dimension reduction"
+type: software
+license: MIT
+authors:
+  - family-names: Zhou
+    given-names: Doudou
+    affiliation: Department of Statistics and Data Science, National University of Singapore
+    email: ddzhou@nus.edu.sg
+repository-code: https://github.com/DoudouZhou/place
+preferred-citation:
+  type: article
+  title: Dimension Reduction When the Type of Signal Is Unknown
+  authors:
+    - family-names: Zhou
+      given-names: Doudou
+  journal: arXiv preprint arXiv:2612.48748
+  year: 2026

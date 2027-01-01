@@ -1,0 +1,509 @@
+kind,i,name,source,n,p,method,input,kept,same,auc
+R,0,draw 1,engine,200,500,t-SNE,50 components,0.9555276528643705,0.583,0.7008
+R,0,draw 1,engine,200,500,UMAP,50 components,0.9555276528643705,0.552,0.63805
+R,0,draw 1,engine,200,500,t-SNE,all variables,0.9555276528643705,0.5925,0.7234499999999999
+R,0,draw 1,engine,200,500,UMAP,all variables,0.9555276528643705,0.5845,0.70525
+R,1,draw 2,engine,200,500,t-SNE,50 components,0.9444877596287491,0.6015,0.7326
+R,1,draw 2,engine,200,500,UMAP,50 components,0.9444877596287491,0.557,0.6445000000000001
+R,1,draw 2,engine,200,500,t-SNE,all variables,0.9444877596287491,0.5995,0.7366
+R,1,draw 2,engine,200,500,UMAP,all variables,0.9444877596287491,0.598,0.7271
+R,2,draw 3,engine,200,500,t-SNE,50 components,0.9486658590030135,0.5265,0.5871500000000001
+R,2,draw 3,engine,200,500,UMAP,50 components,0.9486658590030135,0.5325,0.60025
+R,2,draw 3,engine,200,500,t-SNE,all variables,0.9486658590030135,0.5355,0.6092500000000001
+R,2,draw 3,engine,200,500,UMAP,all variables,0.9486658590030135,0.5365,0.6254500000000001
+R,3,draw 4,engine,200,500,t-SNE,50 components,0.9468360005948342,0.505,0.52205
+R,3,draw 4,engine,200,500,UMAP,50 components,0.9468360005948342,0.513,0.53945
+R,3,draw 4,engine,200,500,t-SNE,all variables,0.9468360005948342,0.52,0.5589999999999999
+R,3,draw 4,engine,200,500,UMAP,all variables,0.9468360005948342,0.515,0.5639000000000001
+R,4,draw 5,engine,200,500,t-SNE,50 components,0.9484643754297188,0.5525,0.6662
+R,4,draw 5,engine,200,500,UMAP,50 components,0.9484643754297188,0.5235,0.5699
+R,4,draw 5,engine,200,500,t-SNE,all variables,0.9484643754297188,0.52,0.5594
+R,4,draw 5,engine,200,500,UMAP,all variables,0.9484643754297188,0.5305,0.5861000000000001
+R,5,chainsaw vs clock_tick,sounds,80,256,t-SNE,50 components,0.9879940200607049,0.7375,0.92125
+R,5,chainsaw vs clock_tick,sounds,80,256,UMAP,50 components,0.9879940200607049,0.52375,0.5728125
+R,5,chainsaw vs clock_tick,sounds,80,256,t-SNE,all variables,0.9879940200607049,0.76875,0.9590625
+R,5,chainsaw vs clock_tick,sounds,80,256,UMAP,all variables,0.9879940200607049,0.49875,0.4834375
+R,6,chainsaw vs crackling_fire,sounds,80,256,t-SNE,50 components,0.9896650244583309,0.80625,0.951875
+R,6,chainsaw vs crackling_fire,sounds,80,256,UMAP,50 components,0.9896650244583309,0.56625,0.6603125000000001
+R,6,chainsaw vs crackling_fire,sounds,80,256,t-SNE,all variables,0.9896650244583309,0.8025,0.9615625
+R,6,chainsaw vs crackling_fire,sounds,80,256,UMAP,all variables,0.9896650244583309,0.56875,0.6321875
+R,7,chainsaw vs crying_baby,sounds,80,256,t-SNE,50 components,0.9391390874690572,0.5675,0.7190625
+R,7,chainsaw vs crying_baby,sounds,80,256,UMAP,50 components,0.9391390874690572,0.5475,0.6465624999999999
+R,7,chainsaw vs crying_baby,sounds,80,256,t-SNE,all variables,0.9391390874690572,0.6025,0.7575000000000001
+R,7,chainsaw vs crying_baby,sounds,80,256,UMAP,all variables,0.9391390874690572,0.58125,0.7090625
+R,8,chainsaw vs dog,sounds,80,256,t-SNE,50 components,0.9626519023632468,0.6125,0.771875
+R,8,chainsaw vs dog,sounds,80,256,UMAP,50 components,0.9626519023632468,0.59125,0.728125
+R,8,chainsaw vs dog,sounds,80,256,t-SNE,all variables,0.9626519023632468,0.60125,0.764375
+R,8,chainsaw vs dog,sounds,80,256,UMAP,all variables,0.9626519023632468,0.57875,0.6834375
+R,9,chainsaw vs helicopter,sounds,80,256,t-SNE,50 components,0.9783799539272209,0.51875,0.540625
+R,9,chainsaw vs helicopter,sounds,80,256,UMAP,50 components,0.9783799539272209,0.56375,0.6565624999999999
+R,9,chainsaw vs helicopter,sounds,80,256,t-SNE,all variables,0.9783799539272209,0.505,0.5231250000000001
+R,9,chainsaw vs helicopter,sounds,80,256,UMAP,all variables,0.9783799539272209,0.615,0.7525
+R,10,chainsaw vs rain,sounds,80,256,t-SNE,50 components,0.9707277910075675,0.6725,0.843125
+R,10,chainsaw vs rain,sounds,80,256,UMAP,50 components,0.9707277910075675,0.49625,0.5103125
+R,10,chainsaw vs rain,sounds,80,256,t-SNE,all variables,0.9707277910075675,0.6975,0.8524999999999999
+R,10,chainsaw vs rain,sounds,80,256,UMAP,all variables,0.9707277910075675,0.52875,0.6165624999999999
+R,11,chainsaw vs rooster,sounds,80,256,t-SNE,50 components,0.9550757185692749,0.5825,0.6993750000000001
+R,11,chainsaw vs rooster,sounds,80,256,UMAP,50 components,0.9550757185692749,0.58375,0.716875
+R,11,chainsaw vs rooster,sounds,80,256,t-SNE,all variables,0.9550757185692749,0.5425,0.6384375
+R,11,chainsaw vs rooster,sounds,80,256,UMAP,all variables,0.9550757185692749,0.58625,0.7178125
+R,12,chainsaw vs sea_waves,sounds,80,256,t-SNE,50 components,0.9471741647871326,0.57625,0.6890624999999999
+R,12,chainsaw vs sea_waves,sounds,80,256,UMAP,50 components,0.9471741647871326,0.5075,0.5231250000000001
+R,12,chainsaw vs sea_waves,sounds,80,256,t-SNE,all variables,0.9471741647871326,0.57,0.6734375
+R,12,chainsaw vs sea_waves,sounds,80,256,UMAP,all variables,0.9471741647871326,0.5075,0.5187499999999999
+R,13,chainsaw vs sneezing,sounds,80,256,t-SNE,50 components,0.9579405994815083,0.54875,0.6696875
+R,13,chainsaw vs sneezing,sounds,80,256,UMAP,50 components,0.9579405994815083,0.57,0.6953125
+R,13,chainsaw vs sneezing,sounds,80,256,t-SNE,all variables,0.9579405994815083,0.5025,0.5071875
+R,13,chainsaw vs sneezing,sounds,80,256,UMAP,all variables,0.9579405994815083,0.59625,0.7509375
+R,14,clock_tick vs crackling_fire,sounds,80,256,t-SNE,50 components,0.9930525685770183,0.5825,0.6903124999999999
+R,14,clock_tick vs crackling_fire,sounds,80,256,UMAP,50 components,0.9930525685770183,0.56625,0.67
+R,14,clock_tick vs crackling_fire,sounds,80,256,t-SNE,all variables,0.9930525685770183,0.57,0.683125
+R,14,clock_tick vs crackling_fire,sounds,80,256,UMAP,all variables,0.9930525685770183,0.605,0.7306250000000001
+R,15,clock_tick vs crying_baby,sounds,80,256,t-SNE,50 components,0.9915521463286044,0.72375,0.8631249999999999
+R,15,clock_tick vs crying_baby,sounds,80,256,UMAP,50 components,0.9915521463286044,0.47875,0.4325
+R,15,clock_tick vs crying_baby,sounds,80,256,t-SNE,all variables,0.9915521463286044,0.7375,0.8999999999999999
+R,15,clock_tick vs crying_baby,sounds,80,256,UMAP,all variables,0.9915521463286044,0.49625,0.485625
+R,16,clock_tick vs dog,sounds,80,256,t-SNE,50 components,0.9958803419536745,0.73625,0.8971875
+R,16,clock_tick vs dog,sounds,80,256,UMAP,50 components,0.9958803419536745,0.4975,0.494375
+R,16,clock_tick vs dog,sounds,80,256,t-SNE,all variables,0.9958803419536745,0.75375,0.9340625
+R,16,clock_tick vs dog,sounds,80,256,UMAP,all variables,0.9958803419536745,0.5225,0.575625
+R,17,clock_tick vs helicopter,sounds,80,256,t-SNE,50 components,0.9936467307157013,0.76625,0.93875
+R,17,clock_tick vs helicopter,sounds,80,256,UMAP,50 components,0.9936467307157013,0.625,0.7634375
+R,17,clock_tick vs helicopter,sounds,80,256,t-SNE,all variables,0.9936467307157013,0.74875,0.9278125
+R,17,clock_tick vs helicopter,sounds,80,256,UMAP,all variables,0.9936467307157013,0.65625,0.8159375
+R,18,clock_tick vs rain,sounds,80,256,t-SNE,50 components,0.9828842697936189,0.635,0.7165625
+R,18,clock_tick vs rain,sounds,80,256,UMAP,50 components,0.9828842697936189,0.48625,0.4496875
+R,18,clock_tick vs rain,sounds,80,256,t-SNE,all variables,0.9828842697936189,0.60125,0.7109375
+R,18,clock_tick vs rain,sounds,80,256,UMAP,all variables,0.9828842697936189,0.5625,0.6846874999999999
+R,19,clock_tick vs rooster,sounds,80,256,t-SNE,50 components,0.995240647216524,0.67625,0.7971874999999999
+R,19,clock_tick vs rooster,sounds,80,256,UMAP,50 components,0.995240647216524,0.55375,0.6590625
+R,19,clock_tick vs rooster,sounds,80,256,t-SNE,all variables,0.995240647216524,0.68875,0.8665625
+R,19,clock_tick vs rooster,sounds,80,256,UMAP,all variables,0.995240647216524,0.5475,0.6265625
+R,20,clock_tick vs sea_waves,sounds,80,256,t-SNE,50 components,0.9831018758072518,0.7625,0.9087500000000001
+R,20,clock_tick vs sea_waves,sounds,80,256,UMAP,50 components,0.9831018758072518,0.47375,0.3934375
+R,20,clock_tick vs sea_waves,sounds,80,256,t-SNE,all variables,0.9831018758072518,0.75625,0.8796875000000001
+R,20,clock_tick vs sea_waves,sounds,80,256,UMAP,all variables,0.9831018758072518,0.53,0.5903125
+R,21,clock_tick vs sneezing,sounds,80,256,t-SNE,50 components,0.9943422485108673,0.73125,0.8946875
+R,21,clock_tick vs sneezing,sounds,80,256,UMAP,50 components,0.9943422485108673,0.5325,0.551875
+R,21,clock_tick vs sneezing,sounds,80,256,t-SNE,all variables,0.9943422485108673,0.73375,0.90125
+R,21,clock_tick vs sneezing,sounds,80,256,UMAP,all variables,0.9943422485108673,0.55125,0.6290625
+R,22,crackling_fire vs crying_baby,sounds,80,256,t-SNE,50 components,0.990018081768931,0.87375,0.9840625000000001
+R,22,crackling_fire vs crying_baby,sounds,80,256,UMAP,50 components,0.990018081768931,0.54125,0.5709375
+R,22,crackling_fire vs crying_baby,sounds,80,256,t-SNE,all variables,0.990018081768931,0.86625,0.9753125
+R,22,crackling_fire vs crying_baby,sounds,80,256,UMAP,all variables,0.990018081768931,0.625,0.7534375
+R,23,crackling_fire vs dog,sounds,80,256,t-SNE,50 components,0.9934128388582752,0.83875,0.983125
+R,23,crackling_fire vs dog,sounds,80,256,UMAP,50 components,0.9934128388582752,0.57375,0.6753125
+R,23,crackling_fire vs dog,sounds,80,256,t-SNE,all variables,0.9934128388582752,0.785,0.9393750000000001
+R,23,crackling_fire vs dog,sounds,80,256,UMAP,all variables,0.9934128388582752,0.6125,0.7346875
+R,24,crackling_fire vs helicopter,sounds,80,256,t-SNE,50 components,0.9972137691284223,0.7225,0.8765625
+R,24,crackling_fire vs helicopter,sounds,80,256,UMAP,50 components,0.9972137691284223,0.55,0.6771874999999999
+R,24,crackling_fire vs helicopter,sounds,80,256,t-SNE,all variables,0.9972137691284223,0.73,0.9065625
+R,24,crackling_fire vs helicopter,sounds,80,256,UMAP,all variables,0.9972137691284223,0.56,0.6746875000000001
+R,25,crackling_fire vs rain,sounds,80,256,t-SNE,50 components,0.9914629254391158,0.60625,0.74
+R,25,crackling_fire vs rain,sounds,80,256,UMAP,50 components,0.9914629254391158,0.48375,0.4534375
+R,25,crackling_fire vs rain,sounds,80,256,t-SNE,all variables,0.9914629254391158,0.645,0.7871875
+R,25,crackling_fire vs rain,sounds,80,256,UMAP,all variables,0.9914629254391158,0.51375,0.5309375000000001
+R,26,crackling_fire vs rooster,sounds,80,256,t-SNE,50 components,0.9940459630581142,0.79375,0.923125
+R,26,crackling_fire vs rooster,sounds,80,256,UMAP,50 components,0.9940459630581142,0.63125,0.8171875
+R,26,crackling_fire vs rooster,sounds,80,256,t-SNE,all variables,0.9940459630581142,0.79125,0.92125
+R,26,crackling_fire vs rooster,sounds,80,256,UMAP,all variables,0.9940459630581142,0.69,0.8440625
+R,27,crackling_fire vs sea_waves,sounds,80,256,t-SNE,50 components,0.9863677697363376,0.82625,0.9528125
+R,27,crackling_fire vs sea_waves,sounds,80,256,UMAP,50 components,0.9863677697363376,0.53,0.6059374999999999
+R,27,crackling_fire vs sea_waves,sounds,80,256,t-SNE,all variables,0.9863677697363376,0.84125,0.959375
+R,27,crackling_fire vs sea_waves,sounds,80,256,UMAP,all variables,0.9863677697363376,0.59,0.7221875
+R,28,crackling_fire vs sneezing,sounds,80,256,t-SNE,50 components,0.9932798943916913,0.6925,0.8278125000000001
+R,28,crackling_fire vs sneezing,sounds,80,256,UMAP,50 components,0.9932798943916913,0.55625,0.678125
+R,28,crackling_fire vs sneezing,sounds,80,256,t-SNE,all variables,0.9932798943916913,0.79875,0.92
+R,28,crackling_fire vs sneezing,sounds,80,256,UMAP,all variables,0.9932798943916913,0.5825,0.6959375
+R,29,crying_baby vs dog,sounds,80,256,t-SNE,50 components,0.9505816122402388,0.55125,0.650625
+R,29,crying_baby vs dog,sounds,80,256,UMAP,50 components,0.9505816122402388,0.50375,0.503125
+R,29,crying_baby vs dog,sounds,80,256,t-SNE,all variables,0.9505816122402388,0.5,0.499375
+R,29,crying_baby vs dog,sounds,80,256,UMAP,all variables,0.9505816122402388,0.51375,0.553125
+R,30,crying_baby vs helicopter,sounds,80,256,t-SNE,50 components,0.963444225671924,0.615,0.7725
+R,30,crying_baby vs helicopter,sounds,80,256,UMAP,50 components,0.963444225671924,0.605,0.743125
+R,30,crying_baby vs helicopter,sounds,80,256,t-SNE,all variables,0.963444225671924,0.63625,0.8271875000000001
+R,30,crying_baby vs helicopter,sounds,80,256,UMAP,all variables,0.963444225671924,0.6425,0.791875
+R,31,crying_baby vs rain,sounds,80,256,t-SNE,50 components,0.9702832218887824,0.76125,0.931875
+R,31,crying_baby vs rain,sounds,80,256,UMAP,50 components,0.9702832218887824,0.505,0.5246875
+R,31,crying_baby vs rain,sounds,80,256,t-SNE,all variables,0.9702832218887824,0.78625,0.968125
+R,31,crying_baby vs rain,sounds,80,256,UMAP,all variables,0.9702832218887824,0.5275,0.589375
+R,32,crying_baby vs rooster,sounds,80,256,t-SNE,50 components,0.9490025770196177,0.52625,0.583125
+R,32,crying_baby vs rooster,sounds,80,256,UMAP,50 components,0.9490025770196177,0.56125,0.7003125
+R,32,crying_baby vs rooster,sounds,80,256,t-SNE,all variables,0.9490025770196177,0.4925,0.4709375
+R,32,crying_baby vs rooster,sounds,80,256,UMAP,all variables,0.9490025770196177,0.615,0.761875
+R,33,crying_baby vs sea_waves,sounds,80,256,t-SNE,50 components,0.931994390689734,0.59,0.7040625
+R,33,crying_baby vs sea_waves,sounds,80,256,UMAP,50 components,0.931994390689734,0.495,0.48468750000000005
+R,33,crying_baby vs sea_waves,sounds,80,256,t-SNE,all variables,0.931994390689734,0.58625,0.720625
+R,33,crying_baby vs sea_waves,sounds,80,256,UMAP,all variables,0.931994390689734,0.5225,0.5700000000000001
+R,34,crying_baby vs sneezing,sounds,80,256,t-SNE,50 components,0.9375664710004203,0.515,0.5503125
+R,34,crying_baby vs sneezing,sounds,80,256,UMAP,50 components,0.9375664710004203,0.5175,0.5646875
+R,34,crying_baby vs sneezing,sounds,80,256,t-SNE,all variables,0.9375664710004203,0.52125,0.5931249999999999
+R,34,crying_baby vs sneezing,sounds,80,256,UMAP,all variables,0.9375664710004203,0.61125,0.768125
+R,35,dog vs helicopter,sounds,80,256,t-SNE,50 components,0.9782493571946116,0.685,0.8646874999999999
+R,35,dog vs helicopter,sounds,80,256,UMAP,50 components,0.9782493571946116,0.67625,0.8334374999999999
+R,35,dog vs helicopter,sounds,80,256,t-SNE,all variables,0.9782493571946116,0.71875,0.8909375
+R,35,dog vs helicopter,sounds,80,256,UMAP,all variables,0.9782493571946116,0.6825,0.821875
+R,36,dog vs rain,sounds,80,256,t-SNE,50 components,0.983172349619697,0.74375,0.8975000000000001
+R,36,dog vs rain,sounds,80,256,UMAP,50 components,0.983172349619697,0.51125,0.5493750000000001
+R,36,dog vs rain,sounds,80,256,t-SNE,all variables,0.983172349619697,0.76375,0.920625
+R,36,dog vs rain,sounds,80,256,UMAP,all variables,0.983172349619697,0.49875,0.4809375
+R,37,dog vs rooster,sounds,80,256,t-SNE,50 components,0.9611812346023875,0.4875,0.4525
+R,37,dog vs rooster,sounds,80,256,UMAP,50 components,0.9611812346023875,0.56625,0.6721875
+R,37,dog vs rooster,sounds,80,256,t-SNE,all variables,0.9611812346023875,0.53125,0.6275
+R,37,dog vs rooster,sounds,80,256,UMAP,all variables,0.9611812346023875,0.60875,0.75125
+R,38,dog vs sea_waves,sounds,80,256,t-SNE,50 components,0.9662548116301645,0.6575,0.875
+R,38,dog vs sea_waves,sounds,80,256,UMAP,50 components,0.9662548116301645,0.51375,0.5428124999999999
+R,38,dog vs sea_waves,sounds,80,256,t-SNE,all variables,0.9662548116301645,0.695,0.9103125000000001
+R,38,dog vs sea_waves,sounds,80,256,UMAP,all variables,0.9662548116301645,0.5175,0.565
+R,39,dog vs sneezing,sounds,80,256,t-SNE,50 components,0.9591406427944144,0.5,0.5184375
+R,39,dog vs sneezing,sounds,80,256,UMAP,50 components,0.9591406427944144,0.50625,0.5378125
+R,39,dog vs sneezing,sounds,80,256,t-SNE,all variables,0.9591406427944144,0.515,0.551875
+R,39,dog vs sneezing,sounds,80,256,UMAP,all variables,0.9591406427944144,0.49625,0.4575
+R,40,helicopter vs rain,sounds,80,256,t-SNE,50 components,0.9867184589920717,0.675,0.8368749999999999
+R,40,helicopter vs rain,sounds,80,256,UMAP,50 components,0.9867184589920717,0.49875,0.515625
+R,40,helicopter vs rain,sounds,80,256,t-SNE,all variables,0.9867184589920717,0.68125,0.8415625
+R,40,helicopter vs rain,sounds,80,256,UMAP,all variables,0.9867184589920717,0.48375,0.385
+R,41,helicopter vs rooster,sounds,80,256,t-SNE,50 components,0.973322230694165,0.69375,0.91
+R,41,helicopter vs rooster,sounds,80,256,UMAP,50 components,0.973322230694165,0.60875,0.7306250000000001
+R,41,helicopter vs rooster,sounds,80,256,t-SNE,all variables,0.973322230694165,0.585,0.7234375000000001
+R,41,helicopter vs rooster,sounds,80,256,UMAP,all variables,0.973322230694165,0.58125,0.7362500000000001
+R,42,helicopter vs sea_waves,sounds,80,256,t-SNE,50 components,0.9744900153395545,0.62,0.8025
+R,42,helicopter vs sea_waves,sounds,80,256,UMAP,50 components,0.9744900153395545,0.56875,0.6715625000000001
+R,42,helicopter vs sea_waves,sounds,80,256,t-SNE,all variables,0.9744900153395545,0.53375,0.5959375
+R,42,helicopter vs sea_waves,sounds,80,256,UMAP,all variables,0.9744900153395545,0.57375,0.693125
+R,43,helicopter vs sneezing,sounds,80,256,t-SNE,50 components,0.9767770871940569,0.62375,0.7843749999999999
+R,43,helicopter vs sneezing,sounds,80,256,UMAP,50 components,0.9767770871940569,0.57375,0.7059375000000001
+R,43,helicopter vs sneezing,sounds,80,256,t-SNE,all variables,0.9767770871940569,0.62125,0.7984374999999999
+R,43,helicopter vs sneezing,sounds,80,256,UMAP,all variables,0.9767770871940569,0.64125,0.8346874999999999
+R,44,rain vs rooster,sounds,80,256,t-SNE,50 components,0.9802712855502069,0.65875,0.823125
+R,44,rain vs rooster,sounds,80,256,UMAP,50 components,0.9802712855502069,0.52875,0.6084375
+R,44,rain vs rooster,sounds,80,256,t-SNE,all variables,0.9802712855502069,0.68625,0.8615625
+R,44,rain vs rooster,sounds,80,256,UMAP,all variables,0.9802712855502069,0.5075,0.5434375
+R,45,rain vs sea_waves,sounds,80,256,t-SNE,50 components,0.9610450559385164,0.67125,0.7896875
+R,45,rain vs sea_waves,sounds,80,256,UMAP,50 components,0.9610450559385164,0.52125,0.5778125000000001
+R,45,rain vs sea_waves,sounds,80,256,t-SNE,all variables,0.9610450559385164,0.69,0.8362499999999999
+R,45,rain vs sea_waves,sounds,80,256,UMAP,all variables,0.9610450559385164,0.505,0.51
+R,46,rain vs sneezing,sounds,80,256,t-SNE,50 components,0.9804220875476307,0.62875,0.7931250000000001
+R,46,rain vs sneezing,sounds,80,256,UMAP,50 components,0.9804220875476307,0.51,0.5353125
+R,46,rain vs sneezing,sounds,80,256,t-SNE,all variables,0.9804220875476307,0.6175,0.76625
+R,46,rain vs sneezing,sounds,80,256,UMAP,all variables,0.9804220875476307,0.52125,0.5740625
+R,47,rooster vs sea_waves,sounds,80,256,t-SNE,50 components,0.9518377723979325,0.595,0.804375
+R,47,rooster vs sea_waves,sounds,80,256,UMAP,50 components,0.9518377723979325,0.54375,0.6315625
+R,47,rooster vs sea_waves,sounds,80,256,t-SNE,all variables,0.9518377723979325,0.62125,0.80625
+R,47,rooster vs sea_waves,sounds,80,256,UMAP,all variables,0.9518377723979325,0.5375,0.623125
+R,48,rooster vs sneezing,sounds,80,256,t-SNE,50 components,0.9527426542587262,0.49125,0.474375
+R,48,rooster vs sneezing,sounds,80,256,UMAP,50 components,0.9527426542587262,0.52375,0.5975
+R,48,rooster vs sneezing,sounds,80,256,t-SNE,all variables,0.9527426542587262,0.47625,0.37906249999999997
+R,48,rooster vs sneezing,sounds,80,256,UMAP,all variables,0.9527426542587262,0.51625,0.55875
+R,49,sea_waves vs sneezing,sounds,80,256,t-SNE,50 components,0.9569739751194442,0.5525,0.6825
+R,49,sea_waves vs sneezing,sounds,80,256,UMAP,50 components,0.9569739751194442,0.51875,0.55125
+R,49,sea_waves vs sneezing,sounds,80,256,t-SNE,all variables,0.9569739751194442,0.575,0.7221875
+R,49,sea_waves vs sneezing,sounds,80,256,UMAP,all variables,0.9569739751194442,0.5425,0.63125
+R,50,speaker 12 vs speaker 31,speakers,200,256,t-SNE,50 components,0.9427291398795541,0.642,0.81505
+R,50,speaker 12 vs speaker 31,speakers,200,256,UMAP,50 components,0.9427291398795541,0.6665,0.8389
+R,50,speaker 12 vs speaker 31,speakers,200,256,t-SNE,all variables,0.9427291398795541,0.6305,0.7918
+R,50,speaker 12 vs speaker 31,speakers,200,256,UMAP,all variables,0.9427291398795541,0.6475,0.8066
+R,51,speaker 12 vs speaker 32,speakers,200,256,t-SNE,50 components,0.941635333111052,0.7655,0.9179
+R,51,speaker 12 vs speaker 32,speakers,200,256,UMAP,50 components,0.941635333111052,0.7405,0.8897
+R,51,speaker 12 vs speaker 32,speakers,200,256,t-SNE,all variables,0.941635333111052,0.7755,0.94075
+R,51,speaker 12 vs speaker 32,speakers,200,256,UMAP,all variables,0.941635333111052,0.701,0.8609
+R,52,speaker 12 vs speaker 47,speakers,200,256,t-SNE,50 components,0.9396694030563303,0.7695,0.91605
+R,52,speaker 12 vs speaker 47,speakers,200,256,UMAP,50 components,0.9396694030563303,0.8005,0.93865
+R,52,speaker 12 vs speaker 47,speakers,200,256,t-SNE,all variables,0.9396694030563303,0.8005,0.93535
+R,52,speaker 12 vs speaker 47,speakers,200,256,UMAP,all variables,0.9396694030563303,0.83,0.96045
+R,53,speaker 12 vs speaker 48,speakers,200,256,t-SNE,50 components,0.9463404305195536,0.576,0.69855
+R,53,speaker 12 vs speaker 48,speakers,200,256,UMAP,50 components,0.9463404305195536,0.6355,0.81375
+R,53,speaker 12 vs speaker 48,speakers,200,256,t-SNE,all variables,0.9463404305195536,0.6655,0.8206
+R,53,speaker 12 vs speaker 48,speakers,200,256,UMAP,all variables,0.9463404305195536,0.6185,0.77175
+R,54,speaker 12 vs speaker 57,speakers,200,256,t-SNE,50 components,0.9694760234905812,0.61,0.73605
+R,54,speaker 12 vs speaker 57,speakers,200,256,UMAP,50 components,0.9694760234905812,0.548,0.6390499999999999
+R,54,speaker 12 vs speaker 57,speakers,200,256,t-SNE,all variables,0.9694760234905812,0.59,0.7081
+R,54,speaker 12 vs speaker 57,speakers,200,256,UMAP,all variables,0.9694760234905812,0.5445,0.6171
+R,55,speaker 31 vs speaker 32,speakers,200,256,t-SNE,50 components,0.9692453180759535,0.6255,0.77615
+R,55,speaker 31 vs speaker 32,speakers,200,256,UMAP,50 components,0.9692453180759535,0.5615,0.6613
+R,55,speaker 31 vs speaker 32,speakers,200,256,t-SNE,all variables,0.9692453180759535,0.565,0.67345
+R,55,speaker 31 vs speaker 32,speakers,200,256,UMAP,all variables,0.9692453180759535,0.563,0.66195
+R,56,speaker 31 vs speaker 47,speakers,200,256,t-SNE,50 components,0.9677249789416703,0.719,0.9009
+R,56,speaker 31 vs speaker 47,speakers,200,256,UMAP,50 components,0.9677249789416703,0.7305,0.90085
+R,56,speaker 31 vs speaker 47,speakers,200,256,t-SNE,all variables,0.9677249789416703,0.725,0.87295
+R,56,speaker 31 vs speaker 47,speakers,200,256,UMAP,all variables,0.9677249789416703,0.7075,0.8635
+R,57,speaker 31 vs speaker 48,speakers,200,256,t-SNE,50 components,0.9690615168351255,0.52,0.5638
+R,57,speaker 31 vs speaker 48,speakers,200,256,UMAP,50 components,0.9690615168351255,0.5505,0.63755
+R,57,speaker 31 vs speaker 48,speakers,200,256,t-SNE,all variables,0.9690615168351255,0.529,0.5942500000000001
+R,57,speaker 31 vs speaker 48,speakers,200,256,UMAP,all variables,0.9690615168351255,0.5295,0.59155
+R,58,speaker 31 vs speaker 57,speakers,200,256,t-SNE,50 components,0.9778804325073591,0.6505,0.8226
+R,58,speaker 31 vs speaker 57,speakers,200,256,UMAP,50 components,0.9778804325073591,0.5125,0.52785
+R,58,speaker 31 vs speaker 57,speakers,200,256,t-SNE,all variables,0.9778804325073591,0.6685,0.8251
+R,58,speaker 31 vs speaker 57,speakers,200,256,UMAP,all variables,0.9778804325073591,0.5145,0.5612
+R,59,speaker 32 vs speaker 47,speakers,200,256,t-SNE,50 components,0.967997736419312,0.7825,0.90625
+R,59,speaker 32 vs speaker 47,speakers,200,256,UMAP,50 components,0.967997736419312,0.8325,0.9432
+R,59,speaker 32 vs speaker 47,speakers,200,256,t-SNE,all variables,0.967997736419312,0.7805,0.90375
+R,59,speaker 32 vs speaker 47,speakers,200,256,UMAP,all variables,0.967997736419312,0.829,0.9519
+R,60,speaker 32 vs speaker 48,speakers,200,256,t-SNE,50 components,0.9738472853586204,0.6045,0.7597
+R,60,speaker 32 vs speaker 48,speakers,200,256,UMAP,50 components,0.9738472853586204,0.5795,0.67635
+R,60,speaker 32 vs speaker 48,speakers,200,256,t-SNE,all variables,0.9738472853586204,0.621,0.7626999999999999
+R,60,speaker 32 vs speaker 48,speakers,200,256,UMAP,all variables,0.9738472853586204,0.5805,0.6954
+R,61,speaker 32 vs speaker 57,speakers,200,256,t-SNE,50 components,0.9795686331554571,0.7055,0.85615
+R,61,speaker 32 vs speaker 57,speakers,200,256,UMAP,50 components,0.9795686331554571,0.5705,0.7017
+R,61,speaker 32 vs speaker 57,speakers,200,256,t-SNE,all variables,0.9795686331554571,0.6775,0.8168
+R,61,speaker 32 vs speaker 57,speakers,200,256,UMAP,all variables,0.9795686331554571,0.5815,0.71265
+R,62,speaker 47 vs speaker 48,speakers,200,256,t-SNE,50 components,0.9716150869156935,0.6525,0.81805
+R,62,speaker 47 vs speaker 48,speakers,200,256,UMAP,50 components,0.9716150869156935,0.633,0.78755
+R,62,speaker 47 vs speaker 48,speakers,200,256,t-SNE,all variables,0.9716150869156935,0.686,0.8500000000000001
+R,62,speaker 47 vs speaker 48,speakers,200,256,UMAP,all variables,0.9716150869156935,0.6615,0.8207
+R,63,speaker 47 vs speaker 57,speakers,200,256,t-SNE,50 components,0.979295960282248,0.7615,0.9050999999999999
+R,63,speaker 47 vs speaker 57,speakers,200,256,UMAP,50 components,0.979295960282248,0.8465,0.9416500000000001
+R,63,speaker 47 vs speaker 57,speakers,200,256,t-SNE,all variables,0.979295960282248,0.8195,0.94635
+R,63,speaker 47 vs speaker 57,speakers,200,256,UMAP,all variables,0.979295960282248,0.829,0.9279000000000001
+R,64,speaker 48 vs speaker 57,speakers,200,256,t-SNE,50 components,0.9827917571852025,0.658,0.81055
+R,64,speaker 48 vs speaker 57,speakers,200,256,UMAP,50 components,0.9827917571852025,0.514,0.5485
+R,64,speaker 48 vs speaker 57,speakers,200,256,t-SNE,all variables,0.9827917571852025,0.631,0.7702500000000001
+R,64,speaker 48 vs speaker 57,speakers,200,256,UMAP,all variables,0.9827917571852025,0.522,0.5512
+R,65,InnerRaceFault_vload_1 vs baseline,machine,200,256,t-SNE,50 components,0.8281008484764487,0.7205,0.90395
+R,65,InnerRaceFault_vload_1 vs baseline,machine,200,256,UMAP,50 components,0.8281008484764487,0.569,0.6556000000000001
+R,65,InnerRaceFault_vload_1 vs baseline,machine,200,256,t-SNE,all variables,0.8281008484764487,0.6035,0.76875
+R,65,InnerRaceFault_vload_1 vs baseline,machine,200,256,UMAP,all variables,0.8281008484764487,0.6105,0.7446499999999999
+R,66,InnerRaceFault_vload_2 vs baseline,machine,200,256,t-SNE,50 components,0.8438231428415981,0.6595,0.8396
+R,66,InnerRaceFault_vload_2 vs baseline,machine,200,256,UMAP,50 components,0.8438231428415981,0.561,0.67105
+R,66,InnerRaceFault_vload_2 vs baseline,machine,200,256,t-SNE,all variables,0.8438231428415981,0.7125,0.89665
+R,66,InnerRaceFault_vload_2 vs baseline,machine,200,256,UMAP,all variables,0.8438231428415981,0.6065,0.7509
+R,67,InnerRaceFault_vload_3 vs baseline,machine,200,256,t-SNE,50 components,0.8596252162244433,0.72,0.90385
+R,67,InnerRaceFault_vload_3 vs baseline,machine,200,256,UMAP,50 components,0.8596252162244433,0.616,0.7506
+R,67,InnerRaceFault_vload_3 vs baseline,machine,200,256,t-SNE,all variables,0.8596252162244433,0.698,0.87695
+R,67,InnerRaceFault_vload_3 vs baseline,machine,200,256,UMAP,all variables,0.8596252162244433,0.6685,0.83365
+R,68,InnerRaceFault_vload_4 vs baseline,machine,200,256,t-SNE,50 components,0.8368510517345471,0.6565,0.8205
+R,68,InnerRaceFault_vload_4 vs baseline,machine,200,256,UMAP,50 components,0.8368510517345471,0.563,0.65165
+R,68,InnerRaceFault_vload_4 vs baseline,machine,200,256,t-SNE,all variables,0.8368510517345471,0.6325,0.79735
+R,68,InnerRaceFault_vload_4 vs baseline,machine,200,256,UMAP,all variables,0.8368510517345471,0.6145,0.75555
+R,69,InnerRaceFault_vload_5 vs baseline,machine,200,256,t-SNE,50 components,0.8990762430101301,0.615,0.77085
+R,69,InnerRaceFault_vload_5 vs baseline,machine,200,256,UMAP,50 components,0.8990762430101301,0.5455,0.6103
+R,69,InnerRaceFault_vload_5 vs baseline,machine,200,256,t-SNE,all variables,0.8990762430101301,0.649,0.8081
+R,69,InnerRaceFault_vload_5 vs baseline,machine,200,256,UMAP,all variables,0.8990762430101301,0.614,0.7485
+R,70,InnerRaceFault_vload_6 vs baseline,machine,200,256,t-SNE,50 components,0.868624832727721,0.663,0.8530500000000001
+R,70,InnerRaceFault_vload_6 vs baseline,machine,200,256,UMAP,50 components,0.868624832727721,0.5265,0.5659000000000001
+R,70,InnerRaceFault_vload_6 vs baseline,machine,200,256,t-SNE,all variables,0.868624832727721,0.6785,0.8569
+R,70,InnerRaceFault_vload_6 vs baseline,machine,200,256,UMAP,all variables,0.868624832727721,0.627,0.7740999999999999
+R,71,InnerRaceFault_vload_7 vs baseline,machine,200,256,t-SNE,50 components,0.8648650751853505,0.7135,0.8938
+R,71,InnerRaceFault_vload_7 vs baseline,machine,200,256,UMAP,50 components,0.8648650751853505,0.6165,0.7593
+R,71,InnerRaceFault_vload_7 vs baseline,machine,200,256,t-SNE,all variables,0.8648650751853505,0.715,0.898
+R,71,InnerRaceFault_vload_7 vs baseline,machine,200,256,UMAP,all variables,0.8648650751853505,0.706,0.86485
+R,72,OuterRaceFault_1 vs baseline,machine,200,256,t-SNE,50 components,0.6643745203272524,0.693,0.8452999999999999
+R,72,OuterRaceFault_1 vs baseline,machine,200,256,UMAP,50 components,0.6643745203272524,0.485,0.44680000000000003
+R,72,OuterRaceFault_1 vs baseline,machine,200,256,t-SNE,all variables,0.6643745203272524,0.7415,0.8955
+R,72,OuterRaceFault_1 vs baseline,machine,200,256,UMAP,all variables,0.6643745203272524,0.49,0.4474
+R,73,OuterRaceFault_2 vs baseline,machine,200,256,t-SNE,50 components,0.682475076205934,0.733,0.91015
+R,73,OuterRaceFault_2 vs baseline,machine,200,256,UMAP,50 components,0.682475076205934,0.591,0.7312
+R,73,OuterRaceFault_2 vs baseline,machine,200,256,t-SNE,all variables,0.682475076205934,0.7095,0.8742
+R,73,OuterRaceFault_2 vs baseline,machine,200,256,UMAP,all variables,0.682475076205934,0.558,0.6547000000000001
+R,74,OuterRaceFault_3 vs baseline,machine,200,256,t-SNE,50 components,0.688755416206215,0.601,0.7704000000000001
+R,74,OuterRaceFault_3 vs baseline,machine,200,256,UMAP,50 components,0.688755416206215,0.5575,0.6596500000000001
+R,74,OuterRaceFault_3 vs baseline,machine,200,256,t-SNE,all variables,0.688755416206215,0.572,0.6926500000000001
+R,74,OuterRaceFault_3 vs baseline,machine,200,256,UMAP,all variables,0.688755416206215,0.558,0.6646
+R,75,OuterRaceFault_vload_1 vs baseline,machine,200,256,t-SNE,50 components,0.6976049910171924,0.644,0.787
+R,75,OuterRaceFault_vload_1 vs baseline,machine,200,256,UMAP,50 components,0.6976049910171924,0.538,0.6184499999999999
+R,75,OuterRaceFault_vload_1 vs baseline,machine,200,256,t-SNE,all variables,0.6976049910171924,0.6405,0.7822
+R,75,OuterRaceFault_vload_1 vs baseline,machine,200,256,UMAP,all variables,0.6976049910171924,0.556,0.67275
+R,76,OuterRaceFault_vload_2 vs baseline,machine,200,256,t-SNE,50 components,0.6974300646719385,0.6335,0.79935
+R,76,OuterRaceFault_vload_2 vs baseline,machine,200,256,UMAP,50 components,0.6974300646719385,0.5345,0.59075
+R,76,OuterRaceFault_vload_2 vs baseline,machine,200,256,t-SNE,all variables,0.6974300646719385,0.62,0.77275
+R,76,OuterRaceFault_vload_2 vs baseline,machine,200,256,UMAP,all variables,0.6974300646719385,0.547,0.6495500000000001
+R,77,OuterRaceFault_vload_3 vs baseline,machine,200,256,t-SNE,50 components,0.6749685876394049,0.538,0.62065
+R,77,OuterRaceFault_vload_3 vs baseline,machine,200,256,UMAP,50 components,0.6749685876394049,0.524,0.5859
+R,77,OuterRaceFault_vload_3 vs baseline,machine,200,256,t-SNE,all variables,0.6749685876394049,0.573,0.704
+R,77,OuterRaceFault_vload_3 vs baseline,machine,200,256,UMAP,all variables,0.6749685876394049,0.5555,0.6476999999999999
+R,78,OuterRaceFault_vload_4 vs baseline,machine,200,256,t-SNE,50 components,0.6794720970630891,0.605,0.7372
+R,78,OuterRaceFault_vload_4 vs baseline,machine,200,256,UMAP,50 components,0.6794720970630891,0.596,0.7421500000000001
+R,78,OuterRaceFault_vload_4 vs baseline,machine,200,256,t-SNE,all variables,0.6794720970630891,0.6385,0.8123
+R,78,OuterRaceFault_vload_4 vs baseline,machine,200,256,UMAP,all variables,0.6794720970630891,0.622,0.7619
+R,79,OuterRaceFault_vload_5 vs baseline,machine,200,256,t-SNE,50 components,0.7075144815996189,0.5615,0.6618999999999999
+R,79,OuterRaceFault_vload_5 vs baseline,machine,200,256,UMAP,50 components,0.7075144815996189,0.4975,0.4675
+R,79,OuterRaceFault_vload_5 vs baseline,machine,200,256,t-SNE,all variables,0.7075144815996189,0.614,0.77825
+R,79,OuterRaceFault_vload_5 vs baseline,machine,200,256,UMAP,all variables,0.7075144815996189,0.5575,0.6503000000000001
+R,80,OuterRaceFault_vload_6 vs baseline,machine,200,256,t-SNE,50 components,0.6855699053294169,0.57,0.6697
+R,80,OuterRaceFault_vload_6 vs baseline,machine,200,256,UMAP,50 components,0.6855699053294169,0.5225,0.5765
+R,80,OuterRaceFault_vload_6 vs baseline,machine,200,256,t-SNE,all variables,0.6855699053294169,0.596,0.7309
+R,80,OuterRaceFault_vload_6 vs baseline,machine,200,256,UMAP,all variables,0.6855699053294169,0.5635,0.65355
+R,81,OuterRaceFault_vload_7 vs baseline,machine,200,256,t-SNE,50 components,0.8062000712201618,0.6325,0.78915
+R,81,OuterRaceFault_vload_7 vs baseline,machine,200,256,UMAP,50 components,0.8062000712201618,0.5385,0.5884
+R,81,OuterRaceFault_vload_7 vs baseline,machine,200,256,t-SNE,all variables,0.8062000712201618,0.697,0.8811
+R,81,OuterRaceFault_vload_7 vs baseline,machine,200,256,UMAP,all variables,0.8062000712201618,0.508,0.51515
+R,82,person 1 vs person 2,"brain, person",200,704,t-SNE,50 components,0.9540407702651169,0.589,0.6777500000000001
+R,82,person 1 vs person 2,"brain, person",200,704,UMAP,50 components,0.9540407702651169,0.545,0.59495
+R,82,person 1 vs person 2,"brain, person",200,704,t-SNE,all variables,0.9540407702651169,0.5775,0.67865
+R,82,person 1 vs person 2,"brain, person",200,704,UMAP,all variables,0.9540407702651169,0.5075,0.51075
+R,83,person 1 vs person 3,"brain, person",200,704,t-SNE,50 components,0.9521038178571598,0.5875,0.72165
+R,83,person 1 vs person 3,"brain, person",200,704,UMAP,50 components,0.9521038178571598,0.607,0.73585
+R,83,person 1 vs person 3,"brain, person",200,704,t-SNE,all variables,0.9521038178571598,0.5745,0.6756
+R,83,person 1 vs person 3,"brain, person",200,704,UMAP,all variables,0.9521038178571598,0.5905,0.70365
+R,84,person 1 vs person 4,"brain, person",200,704,t-SNE,50 components,0.949895278418988,0.5845,0.6940999999999999
+R,84,person 1 vs person 4,"brain, person",200,704,UMAP,50 components,0.949895278418988,0.5625,0.67135
+R,84,person 1 vs person 4,"brain, person",200,704,t-SNE,all variables,0.949895278418988,0.5705,0.68215
+R,84,person 1 vs person 4,"brain, person",200,704,UMAP,all variables,0.949895278418988,0.5635,0.6667
+R,85,person 1 vs person 5,"brain, person",200,704,t-SNE,50 components,0.9630255624065148,0.5285,0.59325
+R,85,person 1 vs person 5,"brain, person",200,704,UMAP,50 components,0.9630255624065148,0.492,0.45805
+R,85,person 1 vs person 5,"brain, person",200,704,t-SNE,all variables,0.9630255624065148,0.54,0.6212
+R,85,person 1 vs person 5,"brain, person",200,704,UMAP,all variables,0.9630255624065148,0.5155,0.5625
+R,86,person 1 vs person 6,"brain, person",200,704,t-SNE,50 components,0.9452180853891992,0.5645,0.6834
+R,86,person 1 vs person 6,"brain, person",200,704,UMAP,50 components,0.9452180853891992,0.54,0.6099
+R,86,person 1 vs person 6,"brain, person",200,704,t-SNE,all variables,0.9452180853891992,0.5535,0.6637500000000001
+R,86,person 1 vs person 6,"brain, person",200,704,UMAP,all variables,0.9452180853891992,0.5095,0.517
+R,87,person 1 vs person 7,"brain, person",200,704,t-SNE,50 components,0.9506454714423443,0.539,0.6052000000000001
+R,87,person 1 vs person 7,"brain, person",200,704,UMAP,50 components,0.9506454714423443,0.535,0.5942000000000001
+R,87,person 1 vs person 7,"brain, person",200,704,t-SNE,all variables,0.9506454714423443,0.5415,0.6187
+R,87,person 1 vs person 7,"brain, person",200,704,UMAP,all variables,0.9506454714423443,0.538,0.58575
+R,88,person 1 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9505452448093316,0.596,0.7354499999999999
+R,88,person 1 vs person 8,"brain, person",200,704,UMAP,50 components,0.9505452448093316,0.522,0.5619
+R,88,person 1 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9505452448093316,0.603,0.74515
+R,88,person 1 vs person 8,"brain, person",200,704,UMAP,all variables,0.9505452448093316,0.5325,0.58455
+R,89,person 1 vs person 9,"brain, person",200,704,t-SNE,50 components,0.953005361014657,0.719,0.8947
+R,89,person 1 vs person 9,"brain, person",200,704,UMAP,50 components,0.953005361014657,0.5725,0.6769999999999999
+R,89,person 1 vs person 9,"brain, person",200,704,t-SNE,all variables,0.953005361014657,0.7025,0.8915500000000001
+R,89,person 1 vs person 9,"brain, person",200,704,UMAP,all variables,0.953005361014657,0.5725,0.68705
+R,90,person 2 vs person 3,"brain, person",200,704,t-SNE,50 components,0.9535524823986703,0.536,0.5939
+R,90,person 2 vs person 3,"brain, person",200,704,UMAP,50 components,0.9535524823986703,0.5035,0.5226500000000001
+R,90,person 2 vs person 3,"brain, person",200,704,t-SNE,all variables,0.9535524823986703,0.5675,0.6717500000000001
+R,90,person 2 vs person 3,"brain, person",200,704,UMAP,all variables,0.9535524823986703,0.498,0.49544999999999995
+R,91,person 2 vs person 4,"brain, person",200,704,t-SNE,50 components,0.951111691190439,0.5375,0.62285
+R,91,person 2 vs person 4,"brain, person",200,704,UMAP,50 components,0.951111691190439,0.536,0.6091
+R,91,person 2 vs person 4,"brain, person",200,704,t-SNE,all variables,0.951111691190439,0.5415,0.6103999999999999
+R,91,person 2 vs person 4,"brain, person",200,704,UMAP,all variables,0.951111691190439,0.54,0.61675
+R,92,person 2 vs person 5,"brain, person",200,704,t-SNE,50 components,0.9669430333683192,0.614,0.7538
+R,92,person 2 vs person 5,"brain, person",200,704,UMAP,50 components,0.9669430333683192,0.609,0.73915
+R,92,person 2 vs person 5,"brain, person",200,704,t-SNE,all variables,0.9669430333683192,0.602,0.7253499999999999
+R,92,person 2 vs person 5,"brain, person",200,704,UMAP,all variables,0.9669430333683192,0.632,0.7869499999999999
+R,93,person 2 vs person 6,"brain, person",200,704,t-SNE,50 components,0.948972968470352,0.623,0.7737499999999999
+R,93,person 2 vs person 6,"brain, person",200,704,UMAP,50 components,0.948972968470352,0.534,0.60945
+R,93,person 2 vs person 6,"brain, person",200,704,t-SNE,all variables,0.948972968470352,0.619,0.751
+R,93,person 2 vs person 6,"brain, person",200,704,UMAP,all variables,0.948972968470352,0.517,0.5651999999999999
+R,94,person 2 vs person 7,"brain, person",200,704,t-SNE,50 components,0.952555591680721,0.5725,0.6816
+R,94,person 2 vs person 7,"brain, person",200,704,UMAP,50 components,0.952555591680721,0.555,0.63825
+R,94,person 2 vs person 7,"brain, person",200,704,t-SNE,all variables,0.952555591680721,0.5465,0.62495
+R,94,person 2 vs person 7,"brain, person",200,704,UMAP,all variables,0.952555591680721,0.563,0.6567
+R,95,person 2 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9544557522291924,0.641,0.79475
+R,95,person 2 vs person 8,"brain, person",200,704,UMAP,50 components,0.9544557522291924,0.5185,0.55545
+R,95,person 2 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9544557522291924,0.634,0.7937
+R,95,person 2 vs person 8,"brain, person",200,704,UMAP,all variables,0.9544557522291924,0.517,0.5346
+R,96,person 2 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9568299338892079,0.7465,0.9106000000000001
+R,96,person 2 vs person 9,"brain, person",200,704,UMAP,50 components,0.9568299338892079,0.5505,0.6409
+R,96,person 2 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9568299338892079,0.7325,0.89715
+R,96,person 2 vs person 9,"brain, person",200,704,UMAP,all variables,0.9568299338892079,0.524,0.5656
+R,97,person 3 vs person 4,"brain, person",200,704,t-SNE,50 components,0.9492000216890325,0.596,0.7232000000000001
+R,97,person 3 vs person 4,"brain, person",200,704,UMAP,50 components,0.9492000216890325,0.6105,0.7379
+R,97,person 3 vs person 4,"brain, person",200,704,t-SNE,all variables,0.9492000216890325,0.5705,0.6745
+R,97,person 3 vs person 4,"brain, person",200,704,UMAP,all variables,0.9492000216890325,0.6205,0.7598
+R,98,person 3 vs person 5,"brain, person",200,704,t-SNE,50 components,0.9636575515969686,0.5595,0.65535
+R,98,person 3 vs person 5,"brain, person",200,704,UMAP,50 components,0.9636575515969686,0.5705,0.67145
+R,98,person 3 vs person 5,"brain, person",200,704,t-SNE,all variables,0.9636575515969686,0.5735,0.6636500000000001
+R,98,person 3 vs person 5,"brain, person",200,704,UMAP,all variables,0.9636575515969686,0.5725,0.6739
+R,99,person 3 vs person 6,"brain, person",200,704,t-SNE,50 components,0.9461332794508553,0.6465,0.7837
+R,99,person 3 vs person 6,"brain, person",200,704,UMAP,50 components,0.9461332794508553,0.5945,0.7100500000000001
+R,99,person 3 vs person 6,"brain, person",200,704,t-SNE,all variables,0.9461332794508553,0.675,0.8202
+R,99,person 3 vs person 6,"brain, person",200,704,UMAP,all variables,0.9461332794508553,0.583,0.7048
+R,100,person 3 vs person 7,"brain, person",200,704,t-SNE,50 components,0.9504736225433658,0.5725,0.6656
+R,100,person 3 vs person 7,"brain, person",200,704,UMAP,50 components,0.9504736225433658,0.6,0.7174999999999999
+R,100,person 3 vs person 7,"brain, person",200,704,t-SNE,all variables,0.9504736225433658,0.6015,0.7103
+R,100,person 3 vs person 7,"brain, person",200,704,UMAP,all variables,0.9504736225433658,0.5785,0.6819500000000001
+R,101,person 3 vs person 8,"brain, person",200,704,t-SNE,50 components,0.952114634763283,0.667,0.83305
+R,101,person 3 vs person 8,"brain, person",200,704,UMAP,50 components,0.952114634763283,0.5565,0.6618999999999999
+R,101,person 3 vs person 8,"brain, person",200,704,t-SNE,all variables,0.952114634763283,0.6215,0.76835
+R,101,person 3 vs person 8,"brain, person",200,704,UMAP,all variables,0.952114634763283,0.5285,0.5961000000000001
+R,102,person 3 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9533758972738356,0.7685,0.92305
+R,102,person 3 vs person 9,"brain, person",200,704,UMAP,50 components,0.9533758972738356,0.6405,0.7806000000000001
+R,102,person 3 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9533758972738356,0.745,0.8952000000000001
+R,102,person 3 vs person 9,"brain, person",200,704,UMAP,all variables,0.9533758972738356,0.6295,0.78845
+R,103,person 4 vs person 5,"brain, person",200,704,t-SNE,50 components,0.9614392499797693,0.565,0.67855
+R,103,person 4 vs person 5,"brain, person",200,704,UMAP,50 components,0.9614392499797693,0.564,0.65975
+R,103,person 4 vs person 5,"brain, person",200,704,t-SNE,all variables,0.9614392499797693,0.5695,0.67455
+R,103,person 4 vs person 5,"brain, person",200,704,UMAP,all variables,0.9614392499797693,0.564,0.674
+R,104,person 4 vs person 6,"brain, person",200,704,t-SNE,50 components,0.9446446806230641,0.631,0.77025
+R,104,person 4 vs person 6,"brain, person",200,704,UMAP,50 components,0.9446446806230641,0.52,0.5493
+R,104,person 4 vs person 6,"brain, person",200,704,t-SNE,all variables,0.9446446806230641,0.6305,0.7731
+R,104,person 4 vs person 6,"brain, person",200,704,UMAP,all variables,0.9446446806230641,0.5235,0.5972500000000001
+R,105,person 4 vs person 7,"brain, person",200,704,t-SNE,50 components,0.9475208522175477,0.5115,0.53645
+R,105,person 4 vs person 7,"brain, person",200,704,UMAP,50 components,0.9475208522175477,0.5035,0.5106999999999999
+R,105,person 4 vs person 7,"brain, person",200,704,t-SNE,all variables,0.9475208522175477,0.503,0.52595
+R,105,person 4 vs person 7,"brain, person",200,704,UMAP,all variables,0.9475208522175477,0.4995,0.5031
+R,106,person 4 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9492132912031978,0.6115,0.7556
+R,106,person 4 vs person 8,"brain, person",200,704,UMAP,50 components,0.9492132912031978,0.5045,0.5193
+R,106,person 4 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9492132912031978,0.6175,0.7657499999999999
+R,106,person 4 vs person 8,"brain, person",200,704,UMAP,all variables,0.9492132912031978,0.4955,0.47795
+R,107,person 4 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9520813276134176,0.6855,0.8393999999999999
+R,107,person 4 vs person 9,"brain, person",200,704,UMAP,50 components,0.9520813276134176,0.524,0.5840500000000001
+R,107,person 4 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9520813276134176,0.702,0.8674000000000001
+R,107,person 4 vs person 9,"brain, person",200,704,UMAP,all variables,0.9520813276134176,0.54,0.63475
+R,108,person 5 vs person 6,"brain, person",200,704,t-SNE,50 components,0.9565815738880217,0.616,0.7537
+R,108,person 5 vs person 6,"brain, person",200,704,UMAP,50 components,0.9565815738880217,0.566,0.67295
+R,108,person 5 vs person 6,"brain, person",200,704,t-SNE,all variables,0.9565815738880217,0.6365,0.787
+R,108,person 5 vs person 6,"brain, person",200,704,UMAP,all variables,0.9565815738880217,0.551,0.64325
+R,109,person 5 vs person 7,"brain, person",200,704,t-SNE,50 components,0.9630654247700701,0.5215,0.55455
+R,109,person 5 vs person 7,"brain, person",200,704,UMAP,50 components,0.9630654247700701,0.5515,0.65035
+R,109,person 5 vs person 7,"brain, person",200,704,t-SNE,all variables,0.9630654247700701,0.532,0.5883
+R,109,person 5 vs person 7,"brain, person",200,704,UMAP,all variables,0.9630654247700701,0.55,0.6525
+R,110,person 5 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9599553400391109,0.5995,0.7362000000000001
+R,110,person 5 vs person 8,"brain, person",200,704,UMAP,50 components,0.9599553400391109,0.5095,0.5367
+R,110,person 5 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9599553400391109,0.615,0.76335
+R,110,person 5 vs person 8,"brain, person",200,704,UMAP,all variables,0.9599553400391109,0.497,0.4928
+R,111,person 5 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9615867719082337,0.679,0.84535
+R,111,person 5 vs person 9,"brain, person",200,704,UMAP,50 components,0.9615867719082337,0.5145,0.54955
+R,111,person 5 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9615867719082337,0.673,0.8286
+R,111,person 5 vs person 9,"brain, person",200,704,UMAP,all variables,0.9615867719082337,0.5175,0.5527
+R,112,person 6 vs person 7,"brain, person",200,704,t-SNE,50 components,0.9443203261581277,0.573,0.6889500000000001
+R,112,person 6 vs person 7,"brain, person",200,704,UMAP,50 components,0.9443203261581277,0.492,0.46854999999999997
+R,112,person 6 vs person 7,"brain, person",200,704,t-SNE,all variables,0.9443203261581277,0.59,0.72625
+R,112,person 6 vs person 7,"brain, person",200,704,UMAP,all variables,0.9443203261581277,0.5065,0.53215
+R,113,person 6 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9427697156893227,0.62,0.74025
+R,113,person 6 vs person 8,"brain, person",200,704,UMAP,50 components,0.9427697156893227,0.601,0.71035
+R,113,person 6 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9427697156893227,0.619,0.7342000000000001
+R,113,person 6 vs person 8,"brain, person",200,704,UMAP,all variables,0.9427697156893227,0.6,0.69885
+R,114,person 6 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9458575694401152,0.6595,0.81135
+R,114,person 6 vs person 9,"brain, person",200,704,UMAP,50 components,0.9458575694401152,0.619,0.75725
+R,114,person 6 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9458575694401152,0.647,0.793
+R,114,person 6 vs person 9,"brain, person",200,704,UMAP,all variables,0.9458575694401152,0.6185,0.73965
+R,115,person 7 vs person 8,"brain, person",200,704,t-SNE,50 components,0.9498411363400785,0.5875,0.7120500000000001
+R,115,person 7 vs person 8,"brain, person",200,704,UMAP,50 components,0.9498411363400785,0.5265,0.5554
+R,115,person 7 vs person 8,"brain, person",200,704,t-SNE,all variables,0.9498411363400785,0.608,0.74705
+R,115,person 7 vs person 8,"brain, person",200,704,UMAP,all variables,0.9498411363400785,0.533,0.57035
+R,116,person 7 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9537734712307042,0.684,0.8535
+R,116,person 7 vs person 9,"brain, person",200,704,UMAP,50 components,0.9537734712307042,0.525,0.59015
+R,116,person 7 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9537734712307042,0.679,0.84825
+R,116,person 7 vs person 9,"brain, person",200,704,UMAP,all variables,0.9537734712307042,0.5355,0.6066
+R,117,person 8 vs person 9,"brain, person",200,704,t-SNE,50 components,0.9493399757493012,0.5925,0.72475
+R,117,person 8 vs person 9,"brain, person",200,704,UMAP,50 components,0.9493399757493012,0.55,0.6454
+R,117,person 8 vs person 9,"brain, person",200,704,t-SNE,all variables,0.9493399757493012,0.5625,0.67085
+R,117,person 8 vs person 9,"brain, person",200,704,UMAP,all variables,0.9493399757493012,0.5765,0.7048500000000001
+R,118,person 1: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9617914196045432,0.50625,0.5222800925925926
+R,118,person 1: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9617914196045432,0.5006944444444444,0.49151234567901236
+R,118,person 1: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9617914196045432,0.5131944444444444,0.5493827160493827
+R,118,person 1: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9617914196045432,0.5097222222222222,0.5354938271604939
+R,119,person 2: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9633435666110102,0.5291666666666667,0.5876736111111112
+R,119,person 2: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9633435666110102,0.5180555555555556,0.5542052469135803
+R,119,person 2: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9633435666110102,0.5465277777777777,0.6151620370370371
+R,119,person 2: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9633435666110102,0.5291666666666667,0.5837191358024691
+R,120,person 3: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9621489828483764,0.5069444444444444,0.513695987654321
+R,120,person 3: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9621489828483764,0.49583333333333335,0.48832947530864196
+R,120,person 3: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9621489828483764,0.5201388888888889,0.5656828703703703
+R,120,person 3: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9621489828483764,0.5055555555555555,0.5254629629629629
+R,121,person 4: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9569386312274483,0.49930555555555556,0.48032407407407407
+R,121,person 4: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9569386312274483,0.5055555555555555,0.5300925925925926
+R,121,person 4: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9569386312274483,0.48055555555555557,0.41705246913580246
+R,121,person 4: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9569386312274483,0.48125,0.4321952160493827
+R,122,person 5: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9750744069080148,0.4826388888888889,0.42939814814814814
+R,122,person 5: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9750744069080148,0.49027777777777776,0.47646604938271603
+R,122,person 5: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9750744069080148,0.4909722222222222,0.4704861111111111
+R,122,person 5: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9750744069080148,0.4951388888888889,0.4983603395061728
+R,123,person 6: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9518361566476955,0.5215277777777778,0.5636574074074074
+R,123,person 6: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9518361566476955,0.5361111111111111,0.6132330246913581
+R,123,person 6: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9518361566476955,0.5375,0.6054205246913581
+R,123,person 6: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9518361566476955,0.5298611111111111,0.5913387345679012
+R,124,person 7: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9585649403847937,0.49444444444444446,0.4714506172839506
+R,124,person 7: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9585649403847937,0.5097222222222222,0.5287422839506173
+R,124,person 7: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9585649403847937,0.5090277777777777,0.5296103395061729
+R,124,person 7: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9585649403847937,0.4909722222222222,0.47038966049382713
+R,125,person 8: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9594861069705627,0.48819444444444443,0.45302854938271603
+R,125,person 8: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9594861069705627,0.48194444444444445,0.4145447530864198
+R,125,person 8: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9594861069705627,0.4965277777777778,0.4672067901234568
+R,125,person 8: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9594861069705627,0.48125,0.4158950617283951
+R,126,person 9: left vs right hand,"brain, hand",144,704,t-SNE,50 components,0.9614420143032287,0.5534722222222223,0.6331018518518519
+R,126,person 9: left vs right hand,"brain, hand",144,704,UMAP,50 components,0.9614420143032287,0.5326388888888889,0.5978009259259259
+R,126,person 9: left vs right hand,"brain, hand",144,704,t-SNE,all variables,0.9614420143032287,0.55625,0.6498842592592593
+R,126,person 9: left vs right hand,"brain, hand",144,704,UMAP,all variables,0.9614420143032287,0.5388888888888889,0.6095679012345679

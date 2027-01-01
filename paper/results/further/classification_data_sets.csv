@@ -1,0 +1,163 @@
+name,n,p,method,same
+adult,500,14,"PLACE, visualization",0.762
+adult,500,14,UMAP,0.7288
+adult,500,14,t-SNE,0.7276
+analcatdata_authorship,500,70,"PLACE, visualization",0.9932
+analcatdata_authorship,500,70,UMAP,0.9898
+analcatdata_authorship,500,70,t-SNE,0.9906
+analcatdata_cyyoung8092,97,10,"PLACE, visualization",0.6948453608247422
+analcatdata_cyyoung8092,97,10,UMAP,0.6659793814432989
+analcatdata_cyyoung8092,97,10,t-SNE,0.688659793814433
+analcatdata_cyyoung9302,92,10,"PLACE, visualization",0.7989130434782609
+analcatdata_cyyoung9302,92,10,UMAP,0.7804347826086957
+analcatdata_cyyoung9302,92,10,t-SNE,0.7902173913043479
+appendicitis,106,7,"PLACE, visualization",0.779245283018868
+appendicitis,106,7,UMAP,0.7933962264150943
+appendicitis,106,7,t-SNE,0.7933962264150943
+auto_insurance_symboling,193,24,"PLACE, visualization",0.4176165803108808
+auto_insurance_symboling,193,24,UMAP,0.4383419689119171
+auto_insurance_symboling,193,24,t-SNE,0.4347150259067358
+biomed,209,8,"PLACE, visualization",0.8602870813397129
+biomed,209,8,UMAP,0.7665071770334928
+biomed,209,8,t-SNE,0.7813397129186603
+breast_cancer_wisconsin_diagnostic,500,30,"PLACE, visualization",0.923
+breast_cancer_wisconsin_diagnostic,500,30,UMAP,0.9288
+breast_cancer_wisconsin_diagnostic,500,30,t-SNE,0.9322
+bupa,341,5,"PLACE, visualization",0.5263929618768328
+bupa,341,5,UMAP,0.5472140762463343
+bupa,341,5,t-SNE,0.5340175953079179
+cars,392,8,"PLACE, visualization",0.6857142857142857
+cars,392,8,UMAP,0.6913265306122449
+cars,392,8,t-SNE,0.7107142857142857
+churn,500,20,"PLACE, visualization",0.7848
+churn,500,20,UMAP,0.7938
+churn,500,20,t-SNE,0.7998
+clean1,476,168,"PLACE, visualization",0.8149159663865546
+clean1,476,168,UMAP,0.8207983193277311
+clean1,476,168,t-SNE,0.8176470588235294
+clean2,500,168,"PLACE, visualization",0.8806
+clean2,500,168,UMAP,0.868
+clean2,500,168,t-SNE,0.8804
+cloud,108,7,"PLACE, visualization",0.2425925925925925
+cloud,108,7,UMAP,0.2416666666666666
+cloud,108,7,t-SNE,0.2398148148148148
+collins,485,22,"PLACE, visualization",0.4729896907216495
+collins,485,22,UMAP,0.4187628865979381
+collins,485,22,t-SNE,0.4342268041237113
+ecoli,327,6,"PLACE, visualization",0.8235474006116208
+ecoli,327,6,UMAP,0.8168195718654434
+ecoli,327,6,t-SNE,0.8207951070336391
+glass2,162,9,"PLACE, visualization",0.7308641975308642
+glass2,162,9,UMAP,0.7407407407407407
+glass2,162,9,t-SNE,0.7320987654320987
+ionosphere,350,33,"PLACE, visualization",0.9085714285714286
+ionosphere,350,33,UMAP,0.786
+ionosphere,350,33,t-SNE,0.8408571428571429
+iris,147,4,"PLACE, visualization",0.9244897959183672
+iris,147,4,UMAP,0.9312925170068028
+iris,147,4,t-SNE,0.9326530612244898
+kddcup,500,32,"PLACE, visualization",0.949
+kddcup,500,32,UMAP,0.94
+kddcup,500,32,t-SNE,0.9482
+letter,500,16,"PLACE, visualization",0.3582
+letter,500,16,UMAP,0.3384
+letter,500,16,t-SNE,0.3512
+magic,500,10,"PLACE, visualization",0.681
+magic,500,10,UMAP,0.6704
+magic,500,10,t-SNE,0.6812
+mfeat_factors,500,216,"PLACE, visualization",0.9002
+mfeat_factors,500,216,UMAP,0.8992
+mfeat_factors,500,216,t-SNE,0.897
+mfeat_fourier,500,76,"PLACE, visualization",0.6336
+mfeat_fourier,500,76,UMAP,0.6152
+mfeat_fourier,500,76,t-SNE,0.618
+mfeat_karhunen,500,64,"PLACE, visualization",0.8632
+mfeat_karhunen,500,64,UMAP,0.87
+mfeat_karhunen,500,64,t-SNE,0.815
+mfeat_zernike,500,47,"PLACE, visualization",0.7216
+mfeat_zernike,500,47,UMAP,0.6976
+mfeat_zernike,500,47,t-SNE,0.677
+mnist,500,595,"PLACE, visualization",0.6806
+mnist,500,595,UMAP,0.558
+mnist,500,595,t-SNE,0.563
+movement_libras,330,90,"PLACE, visualization",0.5306060606060606
+movement_libras,330,90,UMAP,0.5296969696969697
+movement_libras,330,90,t-SNE,0.5445454545454546
+new_thyroid,215,5,"PLACE, visualization",0.947906976744186
+new_thyroid,215,5,UMAP,0.8981395348837209
+new_thyroid,215,5,t-SNE,0.9083720930232558
+optdigits,500,59,"PLACE, visualization",0.914
+optdigits,500,59,UMAP,0.8994
+optdigits,500,59,t-SNE,0.899
+page_blocks,500,10,"PLACE, visualization",0.9434
+page_blocks,500,10,UMAP,0.904
+page_blocks,500,10,t-SNE,0.9112
+pendigits,500,16,"PLACE, visualization",0.894
+pendigits,500,16,UMAP,0.8754
+pendigits,500,16,t-SNE,0.8942
+penguins,333,7,"PLACE, visualization",0.9867867867867868
+penguins,333,7,UMAP,0.99009009009009
+penguins,333,7,t-SNE,0.987987987987988
+phoneme,500,5,"PLACE, visualization",0.7522
+phoneme,500,5,UMAP,0.751
+phoneme,500,5,t-SNE,0.759
+poker,500,10,"PLACE, visualization",0.4202
+poker,500,10,UMAP,0.421
+poker,500,10,t-SNE,0.4196
+prnn_crabs,200,7,"PLACE, visualization",0.7135
+prnn_crabs,200,7,UMAP,0.7335
+prnn_crabs,200,7,t-SNE,0.7325
+profb,500,9,"PLACE, visualization",0.5698
+profb,500,9,UMAP,0.5642
+profb,500,9,t-SNE,0.5746
+saheart,462,9,"PLACE, visualization",0.6145021645021645
+saheart,462,9,UMAP,0.6287878787878788
+saheart,462,9,t-SNE,0.6238095238095238
+satimage,500,36,"PLACE, visualization",0.7936
+satimage,500,36,UMAP,0.785
+satimage,500,36,t-SNE,0.7928
+schizo,340,14,"PLACE, visualization",0.4611764705882353
+schizo,340,14,UMAP,0.4414705882352941
+schizo,340,14,t-SNE,0.4476470588235294
+segmentation,500,18,"PLACE, visualization",0.8472
+segmentation,500,18,UMAP,0.806
+segmentation,500,18,t-SNE,0.8102
+shuttle,500,9,"PLACE, visualization",0.8622
+shuttle,500,9,UMAP,0.9486
+shuttle,500,9,t-SNE,0.948
+sleep,500,13,"PLACE, visualization",0.5216
+sleep,500,13,UMAP,0.559
+sleep,500,13,t-SNE,0.561
+sonar,208,60,"PLACE, visualization",0.7201923076923077
+sonar,208,60,UMAP,0.69375
+sonar,208,60,t-SNE,0.7129807692307693
+spambase,500,57,"PLACE, visualization",0.9068
+spambase,500,57,UMAP,0.8282
+spambase,500,57,t-SNE,0.8378
+spectf,267,44,"PLACE, visualization",0.7123595505617978
+spectf,267,44,UMAP,0.7303370786516854
+spectf,267,44,t-SNE,0.7337078651685394
+texture,500,40,"PLACE, visualization",0.8098
+texture,500,40,UMAP,0.8032
+texture,500,40,t-SNE,0.807
+tokyo1,500,41,"PLACE, visualization",0.9054
+tokyo1,500,41,UMAP,0.879
+tokyo1,500,41,t-SNE,0.8948
+vehicle,500,18,"PLACE, visualization",0.5906
+vehicle,500,18,UMAP,0.5616
+vehicle,500,18,t-SNE,0.5724
+vowel,500,13,"PLACE, visualization",0.4488
+vowel,500,13,UMAP,0.4158
+vowel,500,13,t-SNE,0.432
+wine_quality_red,500,11,"PLACE, visualization",0.4784
+wine_quality_red,500,11,UMAP,0.4814
+wine_quality_red,500,11,t-SNE,0.4812
+wine_quality_white,500,11,"PLACE, visualization",0.398
+wine_quality_white,500,11,UMAP,0.3858
+wine_quality_white,500,11,t-SNE,0.4014
+wine_recognition,178,13,"PLACE, visualization",0.9410112359550562
+wine_recognition,178,13,UMAP,0.9123595505617976
+wine_recognition,178,13,t-SNE,0.945505617977528
+yeast,500,8,"PLACE, visualization",0.4392
+yeast,500,8,UMAP,0.471
+yeast,500,8,t-SNE,0.4594

@@ -1,0 +1,189 @@
+% written by table_real_data.py; do not edit by hand
+\defres{pred.rows}{PCA & 0.420 & $+0.037$ (0.012) & 0.597 & $+0.013$ (0.007)\\
+MDS, Manhattan distance & 0.418 & $+0.039$ (0.012) & 0.597 & $+0.013$ (0.010)\\
+t-SNE, Euclidean distance & 0.254 & $+0.203$ (0.030) & 0.544 & $+0.066$ (0.026)\\
+t-SNE, Manhattan distance & 0.287 & $+0.169$ (0.029) & 0.553 & $+0.057$ (0.024)\\
+UMAP, Euclidean distance & 0.302 & $+0.155$ (0.027) & 0.579 & $+0.031$ (0.013)\\
+UMAP, Manhattan distance & 0.347 & $+0.110$ (0.025) & 0.575 & $+0.036$ (0.015)\\
+Kernel-spectral embedding & 0.392 & $+0.065$ (0.017) & 0.584 & $+0.026$ (0.006)\\
+PLACE & \textbf{0.457} &  & \textbf{0.610} & \\
+\midrule
+Oracle (infeasible) & 0.449 & $+0.008$ (0.011) & 0.617 & $-0.007$ (0.006)\\
+No reduction & 0.524 & $-0.067$ (0.008) & 0.621 & $-0.010$ (0.018)\\}
+\defres{pred.nc}{16}
+\defres{pred.ncl}{11}
+\defres{pred.c.pca}{0.42}
+\defres{pred.c.mds}{0.42}
+\defres{pred.c.tsne}{0.25}
+\defres{pred.c.umap}{0.30}
+\defres{pred.c.kse}{0.39}
+\defres{pred.c.place}{0.46}
+\defres{pred.c.oracle}{0.45}
+\defres{pred.c.none}{0.52}
+\defres{pred.c.gain}{0.037}
+\defres{pred.c.gainse}{0.012}
+\defres{pred.k.pca}{0.60}
+\defres{pred.k.mds}{0.60}
+\defres{pred.k.tsne}{0.54}
+\defres{pred.k.umap}{0.58}
+\defres{pred.k.kse}{0.58}
+\defres{pred.k.place}{0.61}
+\defres{pred.k.oracle}{0.62}
+\defres{pred.k.none}{0.62}
+\defres{pred.k.gain}{0.013}
+\defres{pred.k.gainse}{0.007}
+\defres{pred.wins}{18}
+\defres{pred.short.place}{0.03}
+\defres{pred.short.other}{0.12}
+\defres{pred.list}{addiction, mood & 453 & 33 & \cellcolor{gray!12}0.20 & \cellcolor{gray!12}0.18 & \cellcolor{gray!26}0.09 & \cellcolor{gray!26}0.12 & \cellcolor{gray!26}0.11 & \cellcolor{gray!26}0.12 & 0.23 & \textbf{0.32} & 0.31 & 0.45\\
+baseball players & 353 & 45 & 0.57 & 0.60 & \cellcolor{gray!26}0.43 & \cellcolor{gray!12}0.52 & \cellcolor{gray!26}0.41 & 0.59 & 0.58 & \textbf{0.63} & 0.60 & 0.67\\
+baseball salaries & 263 & 19 & 0.53 & \textbf{0.58} & \cellcolor{gray!26}0.36 & \cellcolor{gray!12}0.47 & \cellcolor{gray!12}0.41 & 0.54 & \textbf{0.58} & 0.56 & 0.62 & 0.59\\
+basketball wages & 269 & 20 & 0.42 & 0.44 & \cellcolor{gray!26}0.24 & \cellcolor{gray!12}0.32 & \cellcolor{gray!26}0.24 & \cellcolor{gray!12}0.35 & 0.41 & \textbf{0.49} & 0.44 & 0.51\\
+cars, 1993 & 93 & 33 & 0.65 & 0.64 & \cellcolor{red!25}0.29 & \cellcolor{red!25}0.35 & 0.58 & 0.60 & 0.63 & \textbf{0.66} & 0.65 & 0.74\\
+cars, 2021 & 418 & 53 & \cellcolor{gray!12}0.62 & \cellcolor{gray!12}0.61 & \cellcolor{red!25}0.32 & \cellcolor{red!25}0.42 & \cellcolor{red!25}0.36 & \cellcolor{gray!26}0.44 & \cellcolor{gray!12}0.58 & \textbf{0.72} & 0.68 & 0.76\\
+counties & 437 & 27 & \cellcolor{gray!12}0.54 & \cellcolor{gray!12}0.55 & \cellcolor{red!25}0.33 & \cellcolor{gray!26}0.43 & \cellcolor{red!25}0.35 & \cellcolor{red!25}0.33 & \cellcolor{gray!26}0.42 & \textbf{0.66} & 0.55 & 0.77\\
+course evaluations & 453 & 22 & 0.14 & 0.14 & 0.10 & 0.10 & 0.14 & \textbf{0.18} & 0.14 & 0.15 & 0.18 & 0.22\\
+homes near a trail & 104 & 19 & 0.47 & 0.44 & \cellcolor{red!25}0.18 & \cellcolor{red!25}0.16 & \cellcolor{gray!12}0.35 & \cellcolor{gray!12}0.33 & 0.42 & \textbf{0.51} & 0.47 & 0.57\\
+house prices & 600 & 207 & \textbf{0.78} & 0.77 & \cellcolor{gray!12}0.59 & \cellcolor{gray!26}0.56 & \cellcolor{gray!12}0.62 & \cellcolor{gray!12}0.65 & \cellcolor{gray!12}0.66 & \textbf{0.78} & 0.78 & 0.85\\
+law schools & 148 & 19 & \textbf{0.78} & 0.77 & \cellcolor{gray!26}0.54 & \cellcolor{red!25}0.41 & \cellcolor{gray!12}0.65 & 0.69 & 0.73 & \textbf{0.78} & 0.78 & 0.89\\
+liver disease & 418 & 16 & \textbf{0.43} & 0.41 & \cellcolor{gray!12}0.30 & \cellcolor{gray!12}0.28 & \cellcolor{gray!12}0.28 & \cellcolor{gray!12}0.32 & \cellcolor{gray!12}0.33 & \textbf{0.43} & 0.43 & 0.49\\
+mental tests, age & 301 & 27 & \textbf{0.08} & \textbf{0.08} & 0.02 & 0.04 & 0.05 & 0.04 & \textbf{0.08} & 0.07 & 0.08 & 0.11\\
+sleep & 600 & 28 & \textbf{0.03} & 0.02 & 0.01 & 0.00 & 0.00 & 0.00 & \textbf{0.03} & 0.01 & 0.05 & 0.08\\
+songs & 300 & 18 & 0.04 & 0.05 & 0.04 & 0.08 & 0.05 & 0.06 & 0.05 & \textbf{0.09} & 0.14 & 0.19\\
+wages & 526 & 22 & 0.42 & 0.40 & \cellcolor{gray!26}0.22 & \cellcolor{gray!12}0.32 & \cellcolor{gray!26}0.22 & \cellcolor{gray!12}0.30 & 0.40 & \textbf{0.44} & 0.42 & 0.49\\
+\midrule
+animal traces & 110 & 27 & 0.64 & \cellcolor{gray!12}0.58 & \cellcolor{red!25}0.38 & \cellcolor{gray!26}0.40 & \cellcolor{gray!12}0.55 & \cellcolor{gray!12}0.51 & 0.63 & \textbf{0.68} & 0.64 & 0.60\\
+customers A & 600 & 40 & 0.69 & 0.68 & \cellcolor{gray!12}0.59 & \cellcolor{gray!12}0.61 & 0.67 & 0.66 & 0.68 & \textbf{0.71} & 0.71 & 0.71\\
+customers B & 600 & 20 & \textbf{0.54} & 0.52 & 0.52 & 0.51 & 0.53 & 0.51 & 0.50 & \textbf{0.54} & 0.57 & 0.57\\
+emails & 600 & 20 & 0.59 & 0.58 & 0.57 & 0.58 & \textbf{0.60} & 0.58 & 0.58 & 0.59 & 0.60 & 0.52\\
+intensive care & 200 & 23 & \textbf{0.63} & 0.61 & 0.55 & 0.54 & 0.57 & 0.55 & 0.55 & 0.61 & 0.63 & 0.58\\
+loan decisions & 600 & 55 & 0.53 & \textbf{0.54} & 0.51 & 0.52 & \textbf{0.54} & 0.52 & 0.51 & 0.53 & 0.54 & 0.61\\
+mental tests, school & 301 & 27 & 0.71 & \textbf{0.77} & 0.71 & 0.73 & 0.70 & 0.73 & 0.72 & 0.76 & 0.77 & 0.89\\
+news & 149 & 25 & 0.63 & 0.63 & 0.60 & 0.65 & 0.65 & \textbf{0.67} & 0.63 & 0.64 & 0.67 & 0.64\\
+personality items & 600 & 25 & \textbf{0.56} & 0.55 & 0.54 & 0.54 & 0.53 & 0.53 & 0.55 & 0.55 & 0.56 & 0.57\\
+staff leaving & 600 & 68 & 0.53 & \textbf{0.55} & 0.51 & 0.51 & 0.52 & 0.52 & 0.51 & \textbf{0.55} & 0.55 & 0.53\\
+stroke & 126 & 28 & 0.52 & \textbf{0.55} & 0.50 & 0.49 & 0.52 & 0.54 & \textbf{0.55} & \textbf{0.55} & 0.55 & 0.61\\}
+\defres{first.rows}{PCA & 0.376 & $+0.013$ (0.010) & 0.630 & $+0.011$ (0.006)\\
+MDS, Manhattan distance & 0.327 & $+0.061$ (0.030) & 0.643 & $-0.002$ (0.007)\\
+t-SNE, Euclidean distance & 0.275 & $+0.114$ (0.027) & 0.628 & $+0.013$ (0.011)\\
+t-SNE, Manhattan distance & 0.274 & $+0.115$ (0.031) & 0.653 & $-0.012$ (0.035)\\
+UMAP, Euclidean distance & 0.290 & $+0.099$ (0.033) & 0.650 & $-0.009$ (0.016)\\
+UMAP, Manhattan distance & 0.298 & $+0.091$ (0.038) & \textbf{0.669} & $-0.028$ (0.020)\\
+Kernel-spectral embedding & 0.315 & $+0.074$ (0.035) & 0.633 & $+0.008$ (0.007)\\
+PLACE & \textbf{0.389} &  & 0.641 & \\
+\midrule
+Oracle (infeasible) & 0.394 & $-0.005$ (0.006) & 0.694 & $-0.053$ (0.028)\\
+No reduction & 0.467 & $-0.078$ (0.016) & 0.717 & $-0.076$ (0.025)\\}
+\defres{first.nc}{14}
+\defres{first.ncl}{6}
+\defres{first.c.pca}{0.38}
+\defres{first.c.mds}{0.33}
+\defres{first.c.tsne}{0.28}
+\defres{first.c.umap}{0.29}
+\defres{first.c.kse}{0.31}
+\defres{first.c.place}{0.39}
+\defres{first.c.oracle}{0.39}
+\defres{first.c.none}{0.47}
+\defres{first.c.gain}{0.013}
+\defres{first.c.gainse}{0.010}
+\defres{first.k.pca}{0.63}
+\defres{first.k.mds}{0.64}
+\defres{first.k.tsne}{0.63}
+\defres{first.k.umap}{0.65}
+\defres{first.k.kse}{0.63}
+\defres{first.k.place}{0.64}
+\defres{first.k.oracle}{0.69}
+\defres{first.k.none}{0.72}
+\defres{first.k.gain}{0.011}
+\defres{first.k.gainse}{0.006}
+\defres{first.wins}{13}
+\defres{first.short.place}{0.18}
+\defres{first.short.other}{0.20}
+\defres{first.list}{blood proteins, amyloid & 333 & 126 & \textbf{0.07} & 0.06 & 0.03 & 0.03 & 0.03 & 0.02 & 0.04 & 0.06 & 0.07 & 0.19\\
+blood proteins, tau & 333 & 126 & 0.49 & \textbf{0.50} & \cellcolor{gray!12}0.37 & 0.41 & 0.46 & 0.48 & 0.49 & 0.49 & 0.50 & 0.63\\
+body measurements, age & 507 & 21 & 0.18 & 0.15 & 0.14 & 0.12 & 0.11 & 0.12 & 0.15 & \textbf{0.20} & 0.23 & 0.30\\
+body measurements, height & 507 & 21 & \textbf{0.57} & \textbf{0.57} & 0.54 & 0.55 & 0.56 & 0.56 & 0.56 & \textbf{0.57} & 0.57 & 0.64\\
+body measurements, weight & 507 & 21 & \textbf{0.92} & \textbf{0.92} & 0.89 & 0.90 & \textbf{0.92} & \textbf{0.92} & 0.87 & \textbf{0.92} & 0.92 & 0.95\\
+chemical process & 176 & 57 & 0.34 & 0.36 & 0.31 & \cellcolor{gray!12}0.25 & 0.32 & \textbf{0.37} & 0.36 & 0.34 & 0.37 & 0.28\\
+elderly, heart and brain, cognition & 600 & 23 & 0.10 & 0.09 & 0.08 & \cellcolor{gray!12}0.03 & 0.06 & 0.09 & \textbf{0.13} & \textbf{0.13} & 0.13 & 0.19\\
+elderly, heart and brain, lung function & 600 & 23 & 0.32 & 0.33 & \cellcolor{gray!12}0.25 & 0.26 & 0.26 & 0.31 & 0.32 & \textbf{0.35} & 0.33 & 0.42\\
+health survey & 600 & 49 & 0.05 & 0.05 & 0.00 & 0.01 & 0.01 & 0.01 & 0.05 & \textbf{0.07} & 0.07 & 0.10\\
+lettuce markers & 89 & 300 & 0.10 & 0.10 & \cellcolor{gray!12}0.01 & \cellcolor{gray!12}0.00 & 0.06 & 0.07 & 0.11 & \textbf{0.15} & 0.13 & 0.25\\
+meat spectra, fat & 193 & 100 & \textbf{0.65} & \cellcolor{red!25}0.29 & \cellcolor{red!25}0.31 & \cellcolor{red!25}0.26 & \cellcolor{red!25}0.27 & \cellcolor{red!25}0.24 & \cellcolor{red!25}0.25 & 0.64 & 0.65 & 0.75\\
+meat spectra, protein & 193 & 100 & \textbf{0.59} & \cellcolor{red!25}0.25 & \cellcolor{red!25}0.21 & \cellcolor{red!25}0.18 & \cellcolor{red!25}0.14 & \cellcolor{red!25}0.10 & \cellcolor{red!25}0.17 & 0.53 & 0.59 & 0.67\\
+molecules, permeability & 162 & 1069 & \cellcolor{gray!12}0.12 & 0.15 & \cellcolor{gray!12}0.06 & \cellcolor{gray!12}0.08 & 0.15 & 0.15 & 0.17 & \textbf{0.23} & 0.20 & 0.39\\
+train stations & 600 & 48 & 0.74 & 0.74 & \cellcolor{gray!12}0.64 & 0.74 & 0.71 & 0.74 & 0.73 & \textbf{0.75} & 0.74 & 0.78\\
+\midrule
+blood proteins & 333 & 126 & \textbf{0.60} & 0.59 & 0.56 & 0.56 & 0.57 & 0.56 & \textbf{0.60} & \textbf{0.60} & 0.60 & 0.66\\
+cell images & 600 & 56 & 0.75 & 0.76 & 0.75 & 0.77 & 0.77 & \textbf{0.80} & 0.76 & 0.77 & 0.80 & 0.80\\
+leaves & 600 & 49 & \cellcolor{gray!26}0.54 & \cellcolor{gray!12}0.60 & \cellcolor{gray!12}0.60 & \textbf{0.75} & \cellcolor{gray!12}0.57 & 0.66 & \cellcolor{gray!12}0.56 & \cellcolor{gray!12}0.57 & 0.75 & 0.75\\
+molecules, liver injury & 281 & 370 & 0.37 & 0.36 & 0.37 & 0.35 & \textbf{0.38} & 0.37 & 0.37 & 0.37 & 0.38 & 0.39\\
+tissues & 179 & 500 & 0.86 & 0.86 & \cellcolor{gray!12}0.85 & 0.89 & \textbf{0.95} & \textbf{0.95} & 0.87 & 0.87 & 0.95 & 1.00\\
+voice, Parkinson & 252 & 716 & 0.66 & \textbf{0.68} & 0.64 & 0.60 & 0.66 & 0.67 & 0.63 & 0.67 & 0.68 & 0.70\\}
+\defres{sigreal.rows}{Engine & 5 & \textbf{0.71} & 0.70 & \cellcolor{gray!12}0.54 & \cellcolor{gray!12}0.61 & 0.62 & \cellcolor{gray!12}0.60 & 0.64 & \cellcolor{gray!12}0.53 & \cellcolor{gray!12}0.59 & 0.63 & 0.71\\
+Bearings & 17 & \cellcolor{red!25}0.65 & \textbf{0.96} & \cellcolor{gray!26}0.75 & \cellcolor{gray!12}0.79 & \cellcolor{gray!12}0.82 & \cellcolor{red!25}0.63 & \cellcolor{gray!26}0.71 & \cellcolor{red!25}0.66 & 0.88 & 0.95 & 0.88\\
+Brain, persons & 36 & 0.76 & \textbf{0.77} & \cellcolor{gray!12}0.61 & 0.74 & 0.74 & \cellcolor{gray!12}0.62 & \cellcolor{gray!12}0.61 & \cellcolor{gray!12}0.60 & 0.72 & \cellcolor{gray!12}0.67 & 0.77\\
+Brain, hands & 9 & 0.53 & 0.53 & 0.53 & \textbf{0.55} & 0.51 & 0.52 & 0.54 & 0.50 & 0.52 & 0.50 & 0.55\\
+Speakers & 15 & 0.84 & 0.86 & \cellcolor{gray!12}0.76 & 0.82 & 0.83 & \cellcolor{gray!12}0.76 & 0.79 & \cellcolor{gray!12}0.70 & \textbf{0.87} & 0.83 & 0.89\\
+Sounds & 45 & \cellcolor{gray!12}0.72 & \textbf{0.82} & 0.74 & 0.79 & 0.80 & \cellcolor{gray!26}0.61 & \cellcolor{gray!26}0.62 & \cellcolor{gray!12}0.71 & 0.81 & 0.81 & 0.82\\
+\midrule
+All & 127 & 0.73 & \textbf{0.81} & \cellcolor{gray!12}0.68 & 0.75 & 0.76 & \cellcolor{gray!12}0.63 & \cellcolor{gray!12}0.64 & \cellcolor{gray!12}0.65 & 0.77 & 0.76 & 0.80\\}
+\defres{sigreal.all.pca}{0.73}
+\defres{sigreal.all.place}{0.81}
+\defres{sigreal.all.mds}{0.68}
+\defres{sigreal.all.tsne}{0.75}
+\defres{sigreal.all.tsne1}{0.76}
+\defres{sigreal.all.umap}{0.63}
+\defres{sigreal.all.umap1}{0.64}
+\defres{sigreal.all.kse}{0.65}
+\defres{sigreal.all.meta}{0.77}
+\defres{sigreal.all.placev}{0.76}
+\defres{sigreal.gain.meta}{$+0.034$ (0.006)}
+\defres{sigreal.gain.pca}{$+0.080$ (0.011)}
+\defres{sigreal.gain.tsne}{$+0.009$ (0.009)}
+\defres{sigreal.rec.brainhand}{0.98}
+\defres{sigreal.rec.brainperson}{0.97}
+\defres{sigreal.rec.engine}{0.98}
+\defres{sigreal.rec.machine}{0.70}
+\defres{sigreal.rec.sounds}{0.75}
+\defres{sigreal.rec.speakers}{0.87}
+\defres{sigreal.sug.brainhand}{0.53}
+\defres{sigreal.sug.brainperson}{0.77}
+\defres{sigreal.sug.engine}{0.70}
+\defres{sigreal.sug.machine}{0.96}
+\defres{sigreal.sug.sounds}{0.82}
+\defres{sigreal.sug.speakers}{0.84}
+\defres{public.rows}{Digits & 2000 & 633 & 0.80 & 0.86 & \cellcolor{red!25}0.38 & 0.82 & 0.82 & 0.81 & 0.82 & \cellcolor{red!25}0.36 & \cellcolor{gray!12}0.77 & \textbf{0.87} & 0.87\\
+Clothes & 2000 & 783 & \textbf{0.69} & 0.67 & \cellcolor{gray!26}0.44 & 0.67 & 0.67 & 0.66 & 0.65 & \cellcolor{gray!26}0.45 & 0.64 & 0.68 & 0.69\\
+Objects & 1440 & 1024 & 0.93 & 0.95 & \cellcolor{red!25}0.63 & 0.91 & 0.92 & 0.88 & 0.87 & \cellcolor{red!25}0.63 & 0.89 & \textbf{0.96} & 1.00\\
+Faces & 400 & 1024 & 0.49 & 0.47 & \cellcolor{red!25}0.19 & \textbf{0.54} & 0.50 & 0.51 & 0.52 & \cellcolor{red!25}0.18 & \cellcolor{gray!12}0.43 & 0.51 & 0.59\\
+Books & 590 & 8266 & \cellcolor{red!25}0.50 & \textbf{0.82} & \cellcolor{red!25}0.44 & \cellcolor{gray!26}0.57 & \cellcolor{red!25}0.37 & \cellcolor{gray!26}0.55 & \cellcolor{gray!26}0.55 & \cellcolor{red!25}0.46 & \cellcolor{gray!26}0.58 & 0.81 & 0.87\\
+Cell cycle & 288 & 2000 & 0.76 & \textbf{0.82} & \cellcolor{gray!26}0.59 & \cellcolor{gray!12}0.71 & \cellcolor{gray!26}0.62 & \cellcolor{gray!12}0.63 & \cellcolor{red!25}0.52 & \cellcolor{gray!26}0.57 & \cellcolor{gray!12}0.72 & 0.81 & 0.80\\
+Stem cells & 421 & 500 & 0.91 & 0.91 & \cellcolor{gray!12}0.83 & 0.93 & 0.93 & \textbf{0.94} & \textbf{0.94} & 0.85 & 0.93 & 0.93 & 0.94\\}
+\defres{public.all.pca}{0.73}
+\defres{public.all.place}{0.79}
+\defres{public.all.mds}{0.50}
+\defres{public.all.tsne}{0.74}
+\defres{public.all.tsne1}{0.69}
+\defres{public.all.umap}{0.71}
+\defres{public.all.umap1}{0.69}
+\defres{public.all.kse}{0.50}
+\defres{public.all.meta}{0.71}
+\defres{public.all.placev}{0.79}
+\defres{public.gain.meta}{$+0.079$ (0.032)}
+\defres{public.gain.pca}{$+0.061$ (0.046)}
+\defres{public.gain.tsne}{$+0.056$ (0.034)}
+\defres{public.rec.COIL20}{0.94}
+\defres{public.rec.ORL}{0.96}
+\defres{public.rec.cellcycle}{0.68}
+\defres{public.rec.digits}{0.85}
+\defres{public.rec.fashion}{0.88}
+\defres{public.rec.texts}{0.71}
+\defres{public.rec.timecourse}{0.94}
+\defres{public.sug.COIL20}{0.94}
+\defres{public.sug.ORL}{0.51}
+\defres{public.sug.cellcycle}{0.83}
+\defres{public.sug.digits}{0.86}
+\defres{public.sug.fashion}{0.69}
+\defres{public.sug.texts}{0.82}
+\defres{public.sug.timecourse}{0.92}

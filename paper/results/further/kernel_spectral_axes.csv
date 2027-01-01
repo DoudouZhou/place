@@ -1,0 +1,1822 @@
+task,name,p,method,v
+M,"Linear, little noise",100,1 and 2,0.33299999999999996
+M,"Linear, little noise",100,2 and 3,0.477
+M,"Linear, little noise",100,1 to 3,0.5457500000000001
+M,"Linear, little noise",100,1 and 2,0.8342500000000002
+M,"Linear, little noise",100,2 and 3,0.83
+M,"Linear, little noise",100,1 to 3,0.8370000000000001
+M,"Linear, little noise",100,1 and 2,0.514
+M,"Linear, little noise",100,2 and 3,0.728
+M,"Linear, little noise",100,1 to 3,0.8117500000000001
+M,"Linear, little noise",100,1 and 2,0.50925
+M,"Linear, little noise",100,2 and 3,0.6890000000000001
+M,"Linear, little noise",100,1 to 3,0.8444999999999999
+M,"Linear, little noise",100,1 and 2,0.51575
+M,"Linear, little noise",100,2 and 3,0.6907499999999999
+M,"Linear, little noise",100,1 to 3,0.867
+M,"Linear, little noise",100,1 and 2,0.6864999999999999
+M,"Linear, little noise",100,2 and 3,0.7739999999999999
+M,"Linear, little noise",100,1 to 3,0.7594999999999998
+M,"Linear, little noise",100,1 and 2,0.6635
+M,"Linear, little noise",100,2 and 3,0.7845
+M,"Linear, little noise",100,1 to 3,0.84325
+M,"Linear, little noise",100,1 and 2,0.3875
+M,"Linear, little noise",100,2 and 3,0.4965
+M,"Linear, little noise",100,1 to 3,0.5640000000000001
+M,"Linear, little noise",100,1 and 2,0.9019999999999999
+M,"Linear, little noise",100,2 and 3,0.8944999999999999
+M,"Linear, little noise",100,1 to 3,0.9047499999999999
+M,"Linear, little noise",100,1 and 2,0.40425
+M,"Linear, little noise",100,2 and 3,0.5185
+M,"Linear, little noise",100,1 to 3,0.5790000000000001
+M,"Linear, much noise",100,1 and 2,0.24075
+M,"Linear, much noise",100,2 and 3,0.40525
+M,"Linear, much noise",100,1 to 3,0.36325
+M,"Linear, much noise",100,1 and 2,0.45799999999999996
+M,"Linear, much noise",100,2 and 3,0.48924999999999996
+M,"Linear, much noise",100,1 to 3,0.45649999999999996
+M,"Linear, much noise",100,1 and 2,0.489
+M,"Linear, much noise",100,2 and 3,0.534
+M,"Linear, much noise",100,1 to 3,0.493
+M,"Linear, much noise",100,1 and 2,0.348
+M,"Linear, much noise",100,2 and 3,0.34724999999999995
+M,"Linear, much noise",100,1 to 3,0.33775
+M,"Linear, much noise",100,1 and 2,0.35150000000000003
+M,"Linear, much noise",100,2 and 3,0.35450000000000004
+M,"Linear, much noise",100,1 to 3,0.34149999999999997
+M,"Linear, much noise",100,1 and 2,0.3175
+M,"Linear, much noise",100,2 and 3,0.498
+M,"Linear, much noise",100,1 to 3,0.45549999999999996
+M,"Linear, much noise",100,1 and 2,0.302
+M,"Linear, much noise",100,2 and 3,0.52225
+M,"Linear, much noise",100,1 to 3,0.4355
+M,"Linear, much noise",100,1 and 2,0.3715
+M,"Linear, much noise",100,2 and 3,0.5205
+M,"Linear, much noise",100,1 to 3,0.503
+M,"Linear, much noise",100,1 and 2,0.25525
+M,"Linear, much noise",100,2 and 3,0.466
+M,"Linear, much noise",100,1 to 3,0.38425
+M,"Linear, much noise",100,1 and 2,0.45349999999999996
+M,"Linear, much noise",100,2 and 3,0.46299999999999997
+M,"Linear, much noise",100,1 to 3,0.4545
+M,Few informative variables,100,1 and 2,0.20975000000000002
+M,Few informative variables,100,2 and 3,0.20975000000000002
+M,Few informative variables,100,1 to 3,0.20024999999999998
+M,Few informative variables,100,1 and 2,0.1985
+M,Few informative variables,100,2 and 3,0.25475000000000003
+M,Few informative variables,100,1 to 3,0.22725
+M,Few informative variables,100,1 and 2,0.23800000000000002
+M,Few informative variables,100,2 and 3,0.2585
+M,Few informative variables,100,1 to 3,0.2245
+M,Few informative variables,100,1 and 2,0.21125
+M,Few informative variables,100,2 and 3,0.30774999999999997
+M,Few informative variables,100,1 to 3,0.24125
+M,Few informative variables,100,1 and 2,0.21799999999999997
+M,Few informative variables,100,2 and 3,0.251
+M,Few informative variables,100,1 to 3,0.21700000000000003
+M,Few informative variables,100,1 and 2,0.26175
+M,Few informative variables,100,2 and 3,0.303
+M,Few informative variables,100,1 to 3,0.23775
+M,Few informative variables,100,1 and 2,0.25375
+M,Few informative variables,100,2 and 3,0.28275
+M,Few informative variables,100,1 to 3,0.24475000000000002
+M,Few informative variables,100,1 and 2,0.27425
+M,Few informative variables,100,2 and 3,0.31925000000000003
+M,Few informative variables,100,1 to 3,0.24150000000000002
+M,Few informative variables,100,1 and 2,0.2045
+M,Few informative variables,100,2 and 3,0.31425
+M,Few informative variables,100,1 to 3,0.22024999999999997
+M,Few informative variables,100,1 and 2,0.2305
+M,Few informative variables,100,2 and 3,0.25299999999999995
+M,Few informative variables,100,1 to 3,0.21650000000000003
+M,Local responses,100,1 and 2,0.46649999999999997
+M,Local responses,100,2 and 3,0.7555
+M,Local responses,100,1 to 3,0.7040000000000001
+M,Local responses,100,1 and 2,0.1425
+M,Local responses,100,2 and 3,0.18625
+M,Local responses,100,1 to 3,0.16475
+M,Local responses,100,1 and 2,0.21174999999999997
+M,Local responses,100,2 and 3,0.38
+M,Local responses,100,1 to 3,0.28075
+M,Local responses,100,1 and 2,0.14875
+M,Local responses,100,2 and 3,0.19425
+M,Local responses,100,1 to 3,0.16075
+M,Local responses,100,1 and 2,0.58575
+M,Local responses,100,2 and 3,0.8280000000000001
+M,Local responses,100,1 to 3,0.7747499999999999
+M,Local responses,100,1 and 2,0.57975
+M,Local responses,100,2 and 3,0.795
+M,Local responses,100,1 to 3,0.7520000000000002
+M,Local responses,100,1 and 2,0.2175
+M,Local responses,100,2 and 3,0.35525
+M,Local responses,100,1 to 3,0.28825
+M,Local responses,100,1 and 2,0.48924999999999996
+M,Local responses,100,2 and 3,0.7142499999999998
+M,Local responses,100,1 to 3,0.679
+M,Local responses,100,1 and 2,0.5525
+M,Local responses,100,2 and 3,0.672
+M,Local responses,100,1 to 3,0.71175
+M,Local responses,100,1 and 2,0.8832499999999999
+M,Local responses,100,2 and 3,0.9215000000000001
+M,Local responses,100,1 to 3,0.9307499999999999
+M,Rapidly varying responses,100,1 and 2,0.27449999999999997
+M,Rapidly varying responses,100,2 and 3,0.479
+M,Rapidly varying responses,100,1 to 3,0.4565000000000001
+M,Rapidly varying responses,100,1 and 2,0.1625
+M,Rapidly varying responses,100,2 and 3,0.26375
+M,Rapidly varying responses,100,1 to 3,0.20375
+M,Rapidly varying responses,100,1 and 2,0.5415
+M,Rapidly varying responses,100,2 and 3,0.7819999999999999
+M,Rapidly varying responses,100,1 to 3,0.7565000000000001
+M,Rapidly varying responses,100,1 and 2,0.207
+M,Rapidly varying responses,100,2 and 3,0.30125
+M,Rapidly varying responses,100,1 to 3,0.2685
+M,Rapidly varying responses,100,1 and 2,0.475
+M,Rapidly varying responses,100,2 and 3,0.65675
+M,Rapidly varying responses,100,1 to 3,0.6409999999999999
+M,Rapidly varying responses,100,1 and 2,0.6195
+M,Rapidly varying responses,100,2 and 3,0.7915000000000001
+M,Rapidly varying responses,100,1 to 3,0.79125
+M,Rapidly varying responses,100,1 and 2,0.4472499999999999
+M,Rapidly varying responses,100,2 and 3,0.6395000000000001
+M,Rapidly varying responses,100,1 to 3,0.5892499999999999
+M,Rapidly varying responses,100,1 and 2,0.382
+M,Rapidly varying responses,100,2 and 3,0.60125
+M,Rapidly varying responses,100,1 to 3,0.526
+M,Rapidly varying responses,100,1 and 2,0.36450000000000005
+M,Rapidly varying responses,100,2 and 3,0.6082500000000001
+M,Rapidly varying responses,100,1 to 3,0.5615
+M,Rapidly varying responses,100,1 and 2,0.5942500000000001
+M,Rapidly varying responses,100,2 and 3,0.84775
+M,Rapidly varying responses,100,1 to 3,0.821
+M,Rotating object,100,1 and 2,0.41525
+M,Rotating object,100,2 and 3,0.6785
+M,Rotating object,100,1 to 3,0.623
+M,Rotating object,100,1 and 2,0.29224999999999995
+M,Rotating object,100,2 and 3,0.49875
+M,Rotating object,100,1 to 3,0.45475
+M,Rotating object,100,1 and 2,0.3677500000000001
+M,Rotating object,100,2 and 3,0.5045000000000001
+M,Rotating object,100,1 to 3,0.46875
+M,Rotating object,100,1 and 2,0.37775000000000003
+M,Rotating object,100,2 and 3,0.6659999999999999
+M,Rotating object,100,1 to 3,0.664
+M,Rotating object,100,1 and 2,0.381
+M,Rotating object,100,2 and 3,0.574
+M,Rotating object,100,1 to 3,0.5735000000000001
+M,Rotating object,100,1 and 2,0.289
+M,Rotating object,100,2 and 3,0.5365
+M,Rotating object,100,1 to 3,0.46475
+M,Rotating object,100,1 and 2,0.23575
+M,Rotating object,100,2 and 3,0.51375
+M,Rotating object,100,1 to 3,0.46799999999999997
+M,Rotating object,100,1 and 2,0.34975
+M,Rotating object,100,2 and 3,0.539
+M,Rotating object,100,1 to 3,0.516
+M,Rotating object,100,1 and 2,0.4475
+M,Rotating object,100,2 and 3,0.5329999999999999
+M,Rotating object,100,1 to 3,0.512
+M,Rotating object,100,1 and 2,0.457
+M,Rotating object,100,2 and 3,0.6447499999999999
+M,Rotating object,100,1 to 3,0.65
+M,Random walk,100,1 and 2,0.6747500000000001
+M,Random walk,100,2 and 3,0.792
+M,Random walk,100,1 to 3,0.7867500000000001
+M,Random walk,100,1 and 2,0.55725
+M,Random walk,100,2 and 3,0.7475
+M,Random walk,100,1 to 3,0.748
+M,Random walk,100,1 and 2,0.5395
+M,Random walk,100,2 and 3,0.58575
+M,Random walk,100,1 to 3,0.6134999999999999
+M,Random walk,100,1 and 2,0.6190000000000001
+M,Random walk,100,2 and 3,0.777
+M,Random walk,100,1 to 3,0.8234999999999999
+M,Random walk,100,1 and 2,0.3845
+M,Random walk,100,2 and 3,0.619
+M,Random walk,100,1 to 3,0.598
+M,Random walk,100,1 and 2,0.6357499999999999
+M,Random walk,100,2 and 3,0.82125
+M,Random walk,100,1 to 3,0.78
+M,Random walk,100,1 and 2,0.6905
+M,Random walk,100,2 and 3,0.72175
+M,Random walk,100,1 to 3,0.7114999999999999
+M,Random walk,100,1 and 2,0.41100000000000003
+M,Random walk,100,2 and 3,0.5842499999999999
+M,Random walk,100,1 to 3,0.519
+M,Random walk,100,1 and 2,0.4775
+M,Random walk,100,2 and 3,0.6255
+M,Random walk,100,1 to 3,0.6295000000000001
+M,Random walk,100,1 and 2,0.551
+M,Random walk,100,2 and 3,0.7120000000000001
+M,Random walk,100,1 to 3,0.6247499999999999
+M,Rare groups,100,1 and 2,0.33775
+M,Rare groups,100,2 and 3,0.48349999999999993
+M,Rare groups,100,1 to 3,0.4925
+M,Rare groups,100,1 and 2,0.40975
+M,Rare groups,100,2 and 3,0.5695
+M,Rare groups,100,1 to 3,0.57875
+M,Rare groups,100,1 and 2,0.319
+M,Rare groups,100,2 and 3,0.4635
+M,Rare groups,100,1 to 3,0.40325000000000005
+M,Rare groups,100,1 and 2,0.27125
+M,Rare groups,100,2 and 3,0.42
+M,Rare groups,100,1 to 3,0.34224999999999994
+M,Rare groups,100,1 and 2,0.40375
+M,Rare groups,100,2 and 3,0.6039999999999999
+M,Rare groups,100,1 to 3,0.6132500000000001
+M,Rare groups,100,1 and 2,0.374
+M,Rare groups,100,2 and 3,0.575
+M,Rare groups,100,1 to 3,0.57725
+M,Rare groups,100,1 and 2,0.32025
+M,Rare groups,100,2 and 3,0.5315
+M,Rare groups,100,1 to 3,0.47475
+M,Rare groups,100,1 and 2,0.28775
+M,Rare groups,100,2 and 3,0.41300000000000003
+M,Rare groups,100,1 to 3,0.35450000000000004
+M,Rare groups,100,1 and 2,0.289
+M,Rare groups,100,2 and 3,0.47075
+M,Rare groups,100,1 to 3,0.41225
+M,Rare groups,100,1 and 2,0.353
+M,Rare groups,100,2 and 3,0.5609999999999999
+M,Rare groups,100,1 to 3,0.45825000000000005
+M,Causal dependence among variables,100,1 and 2,0.38125
+M,Causal dependence among variables,100,2 and 3,0.452
+M,Causal dependence among variables,100,1 to 3,0.4397499999999999
+M,Causal dependence among variables,100,1 and 2,0.30525
+M,Causal dependence among variables,100,2 and 3,0.39625
+M,Causal dependence among variables,100,1 to 3,0.43225
+M,Causal dependence among variables,100,1 and 2,0.40025000000000005
+M,Causal dependence among variables,100,2 and 3,0.5277499999999999
+M,Causal dependence among variables,100,1 to 3,0.52
+M,Causal dependence among variables,100,1 and 2,0.29625
+M,Causal dependence among variables,100,2 and 3,0.42
+M,Causal dependence among variables,100,1 to 3,0.40975000000000006
+M,Causal dependence among variables,100,1 and 2,0.36174999999999996
+M,Causal dependence among variables,100,2 and 3,0.5539999999999999
+M,Causal dependence among variables,100,1 to 3,0.59375
+M,Causal dependence among variables,100,1 and 2,0.457
+M,Causal dependence among variables,100,2 and 3,0.5217499999999999
+M,Causal dependence among variables,100,1 to 3,0.5215
+M,Causal dependence among variables,100,1 and 2,0.36225
+M,Causal dependence among variables,100,2 and 3,0.41975
+M,Causal dependence among variables,100,1 to 3,0.41175000000000006
+M,Causal dependence among variables,100,1 and 2,0.2925
+M,Causal dependence among variables,100,2 and 3,0.456
+M,Causal dependence among variables,100,1 to 3,0.41775000000000007
+M,Causal dependence among variables,100,1 and 2,0.3555
+M,Causal dependence among variables,100,2 and 3,0.48750000000000004
+M,Causal dependence among variables,100,1 to 3,0.503
+M,Causal dependence among variables,100,1 and 2,0.2605
+M,Causal dependence among variables,100,2 and 3,0.40399999999999997
+M,Causal dependence among variables,100,1 to 3,0.364
+M,Noise shared by groups of variables,100,1 and 2,0.2695
+M,Noise shared by groups of variables,100,2 and 3,0.39150000000000007
+M,Noise shared by groups of variables,100,1 to 3,0.37325
+M,Noise shared by groups of variables,100,1 and 2,0.24025
+M,Noise shared by groups of variables,100,2 and 3,0.36950000000000005
+M,Noise shared by groups of variables,100,1 to 3,0.32775
+M,Noise shared by groups of variables,100,1 and 2,0.31699999999999995
+M,Noise shared by groups of variables,100,2 and 3,0.4590000000000001
+M,Noise shared by groups of variables,100,1 to 3,0.47075
+M,Noise shared by groups of variables,100,1 and 2,0.34900000000000003
+M,Noise shared by groups of variables,100,2 and 3,0.39474999999999993
+M,Noise shared by groups of variables,100,1 to 3,0.3945
+M,Noise shared by groups of variables,100,1 and 2,0.33225
+M,Noise shared by groups of variables,100,2 and 3,0.5177499999999999
+M,Noise shared by groups of variables,100,1 to 3,0.49450000000000005
+M,Noise shared by groups of variables,100,1 and 2,0.318
+M,Noise shared by groups of variables,100,2 and 3,0.46474999999999994
+M,Noise shared by groups of variables,100,1 to 3,0.45599999999999996
+M,Noise shared by groups of variables,100,1 and 2,0.22975
+M,Noise shared by groups of variables,100,2 and 3,0.3625
+M,Noise shared by groups of variables,100,1 to 3,0.31675000000000003
+M,Noise shared by groups of variables,100,1 and 2,0.24074999999999996
+M,Noise shared by groups of variables,100,2 and 3,0.36825
+M,Noise shared by groups of variables,100,1 to 3,0.3285
+M,Noise shared by groups of variables,100,1 and 2,0.27275
+M,Noise shared by groups of variables,100,2 and 3,0.43825000000000003
+M,Noise shared by groups of variables,100,1 to 3,0.39549999999999996
+M,Noise shared by groups of variables,100,1 and 2,0.34600000000000003
+M,Noise shared by groups of variables,100,2 and 3,0.4395
+M,Noise shared by groups of variables,100,1 to 3,0.42375
+M,Outliers,100,1 and 2,0.17375
+M,Outliers,100,2 and 3,0.397
+M,Outliers,100,1 to 3,0.1985
+M,Outliers,100,1 and 2,0.15725
+M,Outliers,100,2 and 3,0.40125
+M,Outliers,100,1 to 3,0.20175
+M,Outliers,100,1 and 2,0.259
+M,Outliers,100,2 and 3,0.45400000000000007
+M,Outliers,100,1 to 3,0.33049999999999996
+M,Outliers,100,1 and 2,0.25275000000000003
+M,Outliers,100,2 and 3,0.5945
+M,Outliers,100,1 to 3,0.32325000000000004
+M,Outliers,100,1 and 2,0.24674999999999997
+M,Outliers,100,2 and 3,0.5995
+M,Outliers,100,1 to 3,0.33625
+M,Outliers,100,1 and 2,0.23200000000000004
+M,Outliers,100,2 and 3,0.40399999999999997
+M,Outliers,100,1 to 3,0.23425000000000004
+M,Outliers,100,1 and 2,0.18100000000000002
+M,Outliers,100,2 and 3,0.397
+M,Outliers,100,1 to 3,0.22174999999999997
+M,Outliers,100,1 and 2,0.2475
+M,Outliers,100,2 and 3,0.49575
+M,Outliers,100,1 to 3,0.33974999999999994
+M,Outliers,100,1 and 2,0.209
+M,Outliers,100,2 and 3,0.41150000000000003
+M,Outliers,100,1 to 3,0.24925
+M,Outliers,100,1 and 2,0.17350000000000002
+M,Outliers,100,2 and 3,0.39425
+M,Outliers,100,1 to 3,0.21825
+M,Heavy-tailed noise,100,1 and 2,0.25875
+M,Heavy-tailed noise,100,2 and 3,0.45225000000000004
+M,Heavy-tailed noise,100,1 to 3,0.4
+M,Heavy-tailed noise,100,1 and 2,0.32575
+M,Heavy-tailed noise,100,2 and 3,0.32175
+M,Heavy-tailed noise,100,1 to 3,0.32925
+M,Heavy-tailed noise,100,1 and 2,0.2475
+M,Heavy-tailed noise,100,2 and 3,0.45549999999999996
+M,Heavy-tailed noise,100,1 to 3,0.365
+M,Heavy-tailed noise,100,1 and 2,0.39025
+M,Heavy-tailed noise,100,2 and 3,0.47450000000000003
+M,Heavy-tailed noise,100,1 to 3,0.39625
+M,Heavy-tailed noise,100,1 and 2,0.29125
+M,Heavy-tailed noise,100,2 and 3,0.3702500000000001
+M,Heavy-tailed noise,100,1 to 3,0.2925
+M,Heavy-tailed noise,100,1 and 2,0.29350000000000004
+M,Heavy-tailed noise,100,2 and 3,0.57325
+M,Heavy-tailed noise,100,1 to 3,0.49050000000000005
+M,Heavy-tailed noise,100,1 and 2,0.27275
+M,Heavy-tailed noise,100,2 and 3,0.467
+M,Heavy-tailed noise,100,1 to 3,0.3534999999999999
+M,Heavy-tailed noise,100,1 and 2,0.26075000000000004
+M,Heavy-tailed noise,100,2 and 3,0.391
+M,Heavy-tailed noise,100,1 to 3,0.26425
+M,Heavy-tailed noise,100,1 and 2,0.21875
+M,Heavy-tailed noise,100,2 and 3,0.41775000000000007
+M,Heavy-tailed noise,100,1 to 3,0.31975000000000003
+M,Heavy-tailed noise,100,1 and 2,0.29350000000000004
+M,Heavy-tailed noise,100,2 and 3,0.28125
+M,Heavy-tailed noise,100,1 to 3,0.295
+M,Categorical variables,100,1 and 2,0.29750000000000004
+M,Categorical variables,100,2 and 3,0.5732499999999999
+M,Categorical variables,100,1 to 3,0.47625
+M,Categorical variables,100,1 and 2,0.26125000000000004
+M,Categorical variables,100,2 and 3,0.5660000000000001
+M,Categorical variables,100,1 to 3,0.44175
+M,Categorical variables,100,1 and 2,0.28074999999999994
+M,Categorical variables,100,2 and 3,0.5595
+M,Categorical variables,100,1 to 3,0.48900000000000005
+M,Categorical variables,100,1 and 2,0.267
+M,Categorical variables,100,2 and 3,0.5765
+M,Categorical variables,100,1 to 3,0.44099999999999995
+M,Categorical variables,100,1 and 2,0.29825
+M,Categorical variables,100,2 and 3,0.34525000000000006
+M,Categorical variables,100,1 to 3,0.30475
+M,Categorical variables,100,1 and 2,0.32099999999999995
+M,Categorical variables,100,2 and 3,0.4325
+M,Categorical variables,100,1 to 3,0.3765
+M,Categorical variables,100,1 and 2,0.29525
+M,Categorical variables,100,2 and 3,0.6080000000000001
+M,Categorical variables,100,1 to 3,0.49450000000000005
+M,Categorical variables,100,1 and 2,0.26775000000000004
+M,Categorical variables,100,2 and 3,0.3935
+M,Categorical variables,100,1 to 3,0.3505
+M,Categorical variables,100,1 and 2,0.29575
+M,Categorical variables,100,2 and 3,0.57975
+M,Categorical variables,100,1 to 3,0.47075
+M,Categorical variables,100,1 and 2,0.344
+M,Categorical variables,100,2 and 3,0.4675
+M,Categorical variables,100,1 to 3,0.42475
+M,Compositional data,100,1 and 2,0.35275000000000006
+M,Compositional data,100,2 and 3,0.64775
+M,Compositional data,100,1 to 3,0.47950000000000004
+M,Compositional data,100,1 and 2,0.39824999999999994
+M,Compositional data,100,2 and 3,0.6659999999999999
+M,Compositional data,100,1 to 3,0.519
+M,Compositional data,100,1 and 2,0.44
+M,Compositional data,100,2 and 3,0.64425
+M,Compositional data,100,1 to 3,0.5645
+M,Compositional data,100,1 and 2,0.42099999999999993
+M,Compositional data,100,2 and 3,0.6425
+M,Compositional data,100,1 to 3,0.5885
+M,Compositional data,100,1 and 2,0.46875
+M,Compositional data,100,2 and 3,0.691
+M,Compositional data,100,1 to 3,0.6015
+M,Compositional data,100,1 and 2,0.36475
+M,Compositional data,100,2 and 3,0.69375
+M,Compositional data,100,1 to 3,0.6102500000000001
+M,Compositional data,100,1 and 2,0.5295000000000001
+M,Compositional data,100,2 and 3,0.6915
+M,Compositional data,100,1 to 3,0.62375
+M,Compositional data,100,1 and 2,0.39899999999999997
+M,Compositional data,100,2 and 3,0.6355
+M,Compositional data,100,1 to 3,0.58225
+M,Compositional data,100,1 and 2,0.3575
+M,Compositional data,100,2 and 3,0.63775
+M,Compositional data,100,1 to 3,0.55125
+M,Compositional data,100,1 and 2,0.4800000000000001
+M,Compositional data,100,2 and 3,0.7425
+M,Compositional data,100,1 to 3,0.7390000000000001
+M,Products of factors,100,1 and 2,0.28600000000000003
+M,Products of factors,100,2 and 3,0.3875
+M,Products of factors,100,1 to 3,0.36174999999999996
+M,Products of factors,100,1 and 2,0.29575
+M,Products of factors,100,2 and 3,0.42625
+M,Products of factors,100,1 to 3,0.37425
+M,Products of factors,100,1 and 2,0.29699999999999993
+M,Products of factors,100,2 and 3,0.39799999999999996
+M,Products of factors,100,1 to 3,0.36824999999999997
+M,Products of factors,100,1 and 2,0.30874999999999997
+M,Products of factors,100,2 and 3,0.40575000000000006
+M,Products of factors,100,1 to 3,0.38075000000000003
+M,Products of factors,100,1 and 2,0.2825
+M,Products of factors,100,2 and 3,0.3865
+M,Products of factors,100,1 to 3,0.37900000000000006
+M,Products of factors,100,1 and 2,0.34850000000000003
+M,Products of factors,100,2 and 3,0.4365
+M,Products of factors,100,1 to 3,0.44475000000000003
+M,Products of factors,100,1 and 2,0.34075000000000005
+M,Products of factors,100,2 and 3,0.46425000000000005
+M,Products of factors,100,1 to 3,0.43
+M,Products of factors,100,1 and 2,0.33575000000000005
+M,Products of factors,100,2 and 3,0.446
+M,Products of factors,100,1 to 3,0.43875
+M,Products of factors,100,1 and 2,0.2915
+M,Products of factors,100,2 and 3,0.4
+M,Products of factors,100,1 to 3,0.36225
+M,Products of factors,100,1 and 2,0.28550000000000003
+M,Products of factors,100,2 and 3,0.41150000000000003
+M,Products of factors,100,1 to 3,0.36700000000000005
+M,Missing values,100,1 and 2,0.48674999999999996
+M,Missing values,100,2 and 3,0.56975
+M,Missing values,100,1 to 3,0.568
+M,Missing values,100,1 and 2,0.7107500000000002
+M,Missing values,100,2 and 3,0.7142499999999999
+M,Missing values,100,1 to 3,0.7122499999999999
+M,Missing values,100,1 and 2,0.70375
+M,Missing values,100,2 and 3,0.7042500000000002
+M,Missing values,100,1 to 3,0.70675
+M,Missing values,100,1 and 2,0.467
+M,Missing values,100,2 and 3,0.7015
+M,Missing values,100,1 to 3,0.6982499999999999
+M,Missing values,100,1 and 2,0.7290000000000001
+M,Missing values,100,2 and 3,0.7130000000000001
+M,Missing values,100,1 to 3,0.7325
+M,Missing values,100,1 and 2,0.5017499999999999
+M,Missing values,100,2 and 3,0.6944999999999999
+M,Missing values,100,1 to 3,0.7297500000000001
+M,Missing values,100,1 and 2,0.49174999999999996
+M,Missing values,100,2 and 3,0.6920000000000001
+M,Missing values,100,1 to 3,0.644
+M,Missing values,100,1 and 2,0.41924999999999996
+M,Missing values,100,2 and 3,0.5945
+M,Missing values,100,1 to 3,0.5527500000000001
+M,Missing values,100,1 and 2,0.6875
+M,Missing values,100,2 and 3,0.6955
+M,Missing values,100,1 to 3,0.6917500000000001
+M,Missing values,100,1 and 2,0.40049999999999997
+M,Missing values,100,2 and 3,0.6707499999999998
+M,Missing values,100,1 to 3,0.61
+M,Observation-specific scale,100,1 and 2,0.5595
+M,Observation-specific scale,100,2 and 3,0.55125
+M,Observation-specific scale,100,1 to 3,0.70125
+M,Observation-specific scale,100,1 and 2,0.618
+M,Observation-specific scale,100,2 and 3,0.6555
+M,Observation-specific scale,100,1 to 3,0.6877500000000001
+M,Observation-specific scale,100,1 and 2,0.4475
+M,Observation-specific scale,100,2 and 3,0.48924999999999996
+M,Observation-specific scale,100,1 to 3,0.557
+M,Observation-specific scale,100,1 and 2,0.7045
+M,Observation-specific scale,100,2 and 3,0.75625
+M,Observation-specific scale,100,1 to 3,0.7464999999999999
+M,Observation-specific scale,100,1 and 2,0.45175
+M,Observation-specific scale,100,2 and 3,0.51775
+M,Observation-specific scale,100,1 to 3,0.569
+M,Observation-specific scale,100,1 and 2,0.56775
+M,Observation-specific scale,100,2 and 3,0.6054999999999999
+M,Observation-specific scale,100,1 to 3,0.7169999999999999
+M,Observation-specific scale,100,1 and 2,0.6210000000000001
+M,Observation-specific scale,100,2 and 3,0.636
+M,Observation-specific scale,100,1 to 3,0.6715000000000001
+M,Observation-specific scale,100,1 and 2,0.41175000000000006
+M,Observation-specific scale,100,2 and 3,0.48450000000000004
+M,Observation-specific scale,100,1 to 3,0.6084999999999999
+M,Observation-specific scale,100,1 and 2,0.5545
+M,Observation-specific scale,100,2 and 3,0.53225
+M,Observation-specific scale,100,1 to 3,0.7107500000000002
+M,Observation-specific scale,100,1 and 2,0.3605
+M,Observation-specific scale,100,2 and 3,0.39625
+M,Observation-specific scale,100,1 to 3,0.49524999999999997
+M,Two scales,100,1 and 2,0.47600000000000003
+M,Two scales,100,2 and 3,0.4715
+M,Two scales,100,1 to 3,0.499
+M,Two scales,100,1 and 2,0.4255
+M,Two scales,100,2 and 3,0.40850000000000003
+M,Two scales,100,1 to 3,0.4265
+M,Two scales,100,1 and 2,0.335
+M,Two scales,100,2 and 3,0.48175000000000007
+M,Two scales,100,1 to 3,0.4535
+M,Two scales,100,1 and 2,0.35075
+M,Two scales,100,2 and 3,0.33949999999999997
+M,Two scales,100,1 to 3,0.35224999999999995
+M,Two scales,100,1 and 2,0.40275
+M,Two scales,100,2 and 3,0.4755
+M,Two scales,100,1 to 3,0.4375
+M,Two scales,100,1 and 2,0.31575000000000003
+M,Two scales,100,2 and 3,0.35724999999999996
+M,Two scales,100,1 to 3,0.34850000000000003
+M,Two scales,100,1 and 2,0.358
+M,Two scales,100,2 and 3,0.36724999999999997
+M,Two scales,100,1 to 3,0.37
+M,Two scales,100,1 and 2,0.37400000000000005
+M,Two scales,100,2 and 3,0.373
+M,Two scales,100,1 to 3,0.40025000000000005
+M,Two scales,100,1 and 2,0.3995
+M,Two scales,100,2 and 3,0.42225
+M,Two scales,100,1 to 3,0.42950000000000005
+M,Two scales,100,1 and 2,0.42225
+M,Two scales,100,2 and 3,0.42750000000000005
+M,Two scales,100,1 to 3,0.4285
+M,"Linear, little noise",500,1 and 2,0.93675
+M,"Linear, little noise",500,2 and 3,0.9274999999999999
+M,"Linear, little noise",500,1 to 3,0.93875
+M,"Linear, little noise",500,1 and 2,0.7397499999999999
+M,"Linear, little noise",500,2 and 3,0.841
+M,"Linear, little noise",500,1 to 3,0.82525
+M,"Linear, little noise",500,1 and 2,0.3385
+M,"Linear, little noise",500,2 and 3,0.517
+M,"Linear, little noise",500,1 to 3,0.56375
+M,"Linear, little noise",500,1 and 2,0.36125
+M,"Linear, little noise",500,2 and 3,0.48875
+M,"Linear, little noise",500,1 to 3,0.5489999999999999
+M,"Linear, little noise",500,1 and 2,0.6292500000000001
+M,"Linear, little noise",500,2 and 3,0.8030000000000002
+M,"Linear, little noise",500,1 to 3,0.86775
+M,"Linear, little noise",500,1 and 2,0.54
+M,"Linear, little noise",500,2 and 3,0.7290000000000001
+M,"Linear, little noise",500,1 to 3,0.8440000000000001
+M,"Linear, little noise",500,1 and 2,0.9144999999999999
+M,"Linear, little noise",500,2 and 3,0.92825
+M,"Linear, little noise",500,1 to 3,0.9315000000000001
+M,"Linear, little noise",500,1 and 2,0.37549999999999994
+M,"Linear, little noise",500,2 and 3,0.516
+M,"Linear, little noise",500,1 to 3,0.58325
+M,"Linear, little noise",500,1 and 2,0.5589999999999999
+M,"Linear, little noise",500,2 and 3,0.6855
+M,"Linear, little noise",500,1 to 3,0.713
+M,"Linear, little noise",500,1 and 2,0.518
+M,"Linear, little noise",500,2 and 3,0.7234999999999999
+M,"Linear, little noise",500,1 to 3,0.85575
+M,"Linear, much noise",500,1 and 2,0.45474999999999993
+M,"Linear, much noise",500,2 and 3,0.8107500000000001
+M,"Linear, much noise",500,1 to 3,0.75375
+M,"Linear, much noise",500,1 and 2,0.47025
+M,"Linear, much noise",500,2 and 3,0.7440000000000001
+M,"Linear, much noise",500,1 to 3,0.648
+M,"Linear, much noise",500,1 and 2,0.44349999999999995
+M,"Linear, much noise",500,2 and 3,0.7992500000000001
+M,"Linear, much noise",500,1 to 3,0.73225
+M,"Linear, much noise",500,1 and 2,0.32475000000000004
+M,"Linear, much noise",500,2 and 3,0.5555
+M,"Linear, much noise",500,1 to 3,0.51
+M,"Linear, much noise",500,1 and 2,0.59575
+M,"Linear, much noise",500,2 and 3,0.6485
+M,"Linear, much noise",500,1 to 3,0.5944999999999999
+M,"Linear, much noise",500,1 and 2,0.3195
+M,"Linear, much noise",500,2 and 3,0.51125
+M,"Linear, much noise",500,1 to 3,0.5115000000000001
+M,"Linear, much noise",500,1 and 2,0.6982499999999999
+M,"Linear, much noise",500,2 and 3,0.73925
+M,"Linear, much noise",500,1 to 3,0.701
+M,"Linear, much noise",500,1 and 2,0.417
+M,"Linear, much noise",500,2 and 3,0.5295000000000001
+M,"Linear, much noise",500,1 to 3,0.491
+M,"Linear, much noise",500,1 and 2,0.38675
+M,"Linear, much noise",500,2 and 3,0.7254999999999999
+M,"Linear, much noise",500,1 to 3,0.643
+M,"Linear, much noise",500,1 and 2,0.62075
+M,"Linear, much noise",500,2 and 3,0.6785000000000001
+M,"Linear, much noise",500,1 to 3,0.62575
+M,Few informative variables,500,1 and 2,0.3135
+M,Few informative variables,500,2 and 3,0.7325
+M,Few informative variables,500,1 to 3,0.5072500000000001
+M,Few informative variables,500,1 and 2,0.29450000000000004
+M,Few informative variables,500,2 and 3,0.6835
+M,Few informative variables,500,1 to 3,0.48350000000000004
+M,Few informative variables,500,1 and 2,0.28725
+M,Few informative variables,500,2 and 3,0.713
+M,Few informative variables,500,1 to 3,0.47775
+M,Few informative variables,500,1 and 2,0.29350000000000004
+M,Few informative variables,500,2 and 3,0.7184999999999999
+M,Few informative variables,500,1 to 3,0.48675
+M,Few informative variables,500,1 and 2,0.31325
+M,Few informative variables,500,2 and 3,0.718
+M,Few informative variables,500,1 to 3,0.49175
+M,Few informative variables,500,1 and 2,0.3105
+M,Few informative variables,500,2 and 3,0.6402499999999999
+M,Few informative variables,500,1 to 3,0.43424999999999997
+M,Few informative variables,500,1 and 2,0.31299999999999994
+M,Few informative variables,500,2 and 3,0.7080000000000001
+M,Few informative variables,500,1 to 3,0.485
+M,Few informative variables,500,1 and 2,0.32799999999999996
+M,Few informative variables,500,2 and 3,0.6644999999999999
+M,Few informative variables,500,1 to 3,0.46575000000000005
+M,Few informative variables,500,1 and 2,0.3145
+M,Few informative variables,500,2 and 3,0.70975
+M,Few informative variables,500,1 to 3,0.45699999999999996
+M,Few informative variables,500,1 and 2,0.29350000000000004
+M,Few informative variables,500,2 and 3,0.67125
+M,Few informative variables,500,1 to 3,0.46375
+M,Local responses,500,1 and 2,0.83375
+M,Local responses,500,2 and 3,0.9155000000000001
+M,Local responses,500,1 to 3,0.9109999999999999
+M,Local responses,500,1 and 2,0.91825
+M,Local responses,500,2 and 3,0.9454999999999998
+M,Local responses,500,1 to 3,0.9484999999999999
+M,Local responses,500,1 and 2,0.34175
+M,Local responses,500,2 and 3,0.58825
+M,Local responses,500,1 to 3,0.5427500000000001
+M,Local responses,500,1 and 2,0.70375
+M,Local responses,500,2 and 3,0.867
+M,Local responses,500,1 to 3,0.8279999999999998
+M,Local responses,500,1 and 2,0.37549999999999994
+M,Local responses,500,2 and 3,0.6275
+M,Local responses,500,1 to 3,0.589
+M,Local responses,500,1 and 2,0.52475
+M,Local responses,500,2 and 3,0.7064999999999999
+M,Local responses,500,1 to 3,0.8125
+M,Local responses,500,1 and 2,0.3665
+M,Local responses,500,2 and 3,0.62825
+M,Local responses,500,1 to 3,0.6015
+M,Local responses,500,1 and 2,0.32850000000000007
+M,Local responses,500,2 and 3,0.59325
+M,Local responses,500,1 to 3,0.57075
+M,Local responses,500,1 and 2,0.9002500000000001
+M,Local responses,500,2 and 3,0.9422499999999999
+M,Local responses,500,1 to 3,0.949
+M,Local responses,500,1 and 2,0.33274999999999993
+M,Local responses,500,2 and 3,0.5982500000000001
+M,Local responses,500,1 to 3,0.54775
+M,Rapidly varying responses,500,1 and 2,0.64875
+M,Rapidly varying responses,500,2 and 3,0.773
+M,Rapidly varying responses,500,1 to 3,0.78675
+M,Rapidly varying responses,500,1 and 2,0.75875
+M,Rapidly varying responses,500,2 and 3,0.77775
+M,Rapidly varying responses,500,1 to 3,0.8415
+M,Rapidly varying responses,500,1 and 2,0.6275
+M,Rapidly varying responses,500,2 and 3,0.8732499999999999
+M,Rapidly varying responses,500,1 to 3,0.86875
+M,Rapidly varying responses,500,1 and 2,0.57975
+M,Rapidly varying responses,500,2 and 3,0.73175
+M,Rapidly varying responses,500,1 to 3,0.7980000000000002
+M,Rapidly varying responses,500,1 and 2,0.50575
+M,Rapidly varying responses,500,2 and 3,0.7802500000000001
+M,Rapidly varying responses,500,1 to 3,0.73375
+M,Rapidly varying responses,500,1 and 2,0.27575000000000005
+M,Rapidly varying responses,500,2 and 3,0.46349999999999997
+M,Rapidly varying responses,500,1 to 3,0.41475
+M,Rapidly varying responses,500,1 and 2,0.44400000000000006
+M,Rapidly varying responses,500,2 and 3,0.6945
+M,Rapidly varying responses,500,1 to 3,0.6892500000000001
+M,Rapidly varying responses,500,1 and 2,0.32875
+M,Rapidly varying responses,500,2 and 3,0.5152500000000001
+M,Rapidly varying responses,500,1 to 3,0.4925
+M,Rapidly varying responses,500,1 and 2,0.5607500000000001
+M,Rapidly varying responses,500,2 and 3,0.77925
+M,Rapidly varying responses,500,1 to 3,0.7842499999999998
+M,Rapidly varying responses,500,1 and 2,0.2865
+M,Rapidly varying responses,500,2 and 3,0.4525
+M,Rapidly varying responses,500,1 to 3,0.45025000000000004
+M,Rotating object,500,1 and 2,0.50975
+M,Rotating object,500,2 and 3,0.6015
+M,Rotating object,500,1 to 3,0.59775
+M,Rotating object,500,1 and 2,0.42075
+M,Rotating object,500,2 and 3,0.5810000000000001
+M,Rotating object,500,1 to 3,0.59325
+M,Rotating object,500,1 and 2,0.45825000000000005
+M,Rotating object,500,2 and 3,0.6467500000000002
+M,Rotating object,500,1 to 3,0.66825
+M,Rotating object,500,1 and 2,0.4305
+M,Rotating object,500,2 and 3,0.613
+M,Rotating object,500,1 to 3,0.595
+M,Rotating object,500,1 and 2,0.42075
+M,Rotating object,500,2 and 3,0.53925
+M,Rotating object,500,1 to 3,0.55875
+M,Rotating object,500,1 and 2,0.40375
+M,Rotating object,500,2 and 3,0.6182500000000001
+M,Rotating object,500,1 to 3,0.60575
+M,Rotating object,500,1 and 2,0.33875
+M,Rotating object,500,2 and 3,0.52325
+M,Rotating object,500,1 to 3,0.49
+M,Rotating object,500,1 and 2,0.43325
+M,Rotating object,500,2 and 3,0.7425
+M,Rotating object,500,1 to 3,0.7120000000000001
+M,Rotating object,500,1 and 2,0.27225
+M,Rotating object,500,2 and 3,0.5727500000000001
+M,Rotating object,500,1 to 3,0.52125
+M,Rotating object,500,1 and 2,0.50875
+M,Rotating object,500,2 and 3,0.66925
+M,Rotating object,500,1 to 3,0.65125
+M,Random walk,500,1 and 2,0.88775
+M,Random walk,500,2 and 3,0.8885
+M,Random walk,500,1 to 3,0.8897499999999999
+M,Random walk,500,1 and 2,0.88625
+M,Random walk,500,2 and 3,0.8845000000000001
+M,Random walk,500,1 to 3,0.8945000000000001
+M,Random walk,500,1 and 2,0.76
+M,Random walk,500,2 and 3,0.8057500000000001
+M,Random walk,500,1 to 3,0.7652499999999999
+M,Random walk,500,1 and 2,0.5567500000000001
+M,Random walk,500,2 and 3,0.82875
+M,Random walk,500,1 to 3,0.8604999999999999
+M,Random walk,500,1 and 2,0.45799999999999996
+M,Random walk,500,2 and 3,0.53
+M,Random walk,500,1 to 3,0.58975
+M,Random walk,500,1 and 2,0.86425
+M,Random walk,500,2 and 3,0.87175
+M,Random walk,500,1 to 3,0.8697499999999999
+M,Random walk,500,1 and 2,0.8134999999999999
+M,Random walk,500,2 and 3,0.84225
+M,Random walk,500,1 to 3,0.8322499999999999
+M,Random walk,500,1 and 2,0.8747499999999999
+M,Random walk,500,2 and 3,0.9035
+M,Random walk,500,1 to 3,0.9005
+M,Random walk,500,1 and 2,0.63125
+M,Random walk,500,2 and 3,0.8297500000000001
+M,Random walk,500,1 to 3,0.8517500000000001
+M,Random walk,500,1 and 2,0.405
+M,Random walk,500,2 and 3,0.581
+M,Random walk,500,1 to 3,0.57325
+M,Rare groups,500,1 and 2,0.40675000000000006
+M,Rare groups,500,2 and 3,0.6052500000000001
+M,Rare groups,500,1 to 3,0.53825
+M,Rare groups,500,1 and 2,0.375
+M,Rare groups,500,2 and 3,0.5275000000000001
+M,Rare groups,500,1 to 3,0.5607500000000001
+M,Rare groups,500,1 and 2,0.4645
+M,Rare groups,500,2 and 3,0.65
+M,Rare groups,500,1 to 3,0.5832499999999999
+M,Rare groups,500,1 and 2,0.40149999999999997
+M,Rare groups,500,2 and 3,0.5954999999999999
+M,Rare groups,500,1 to 3,0.5820000000000001
+M,Rare groups,500,1 and 2,0.42625
+M,Rare groups,500,2 and 3,0.62825
+M,Rare groups,500,1 to 3,0.5555
+M,Rare groups,500,1 and 2,0.4365
+M,Rare groups,500,2 and 3,0.66625
+M,Rare groups,500,1 to 3,0.64375
+M,Rare groups,500,1 and 2,0.467
+M,Rare groups,500,2 and 3,0.6295000000000001
+M,Rare groups,500,1 to 3,0.62025
+M,Rare groups,500,1 and 2,0.4485
+M,Rare groups,500,2 and 3,0.685
+M,Rare groups,500,1 to 3,0.7120000000000001
+M,Rare groups,500,1 and 2,0.41200000000000003
+M,Rare groups,500,2 and 3,0.644
+M,Rare groups,500,1 to 3,0.6317499999999999
+M,Rare groups,500,1 and 2,0.38650000000000007
+M,Rare groups,500,2 and 3,0.5825
+M,Rare groups,500,1 to 3,0.59325
+M,Causal dependence among variables,500,1 and 2,0.5915
+M,Causal dependence among variables,500,2 and 3,0.6094999999999999
+M,Causal dependence among variables,500,1 to 3,0.6145
+M,Causal dependence among variables,500,1 and 2,0.518
+M,Causal dependence among variables,500,2 and 3,0.593
+M,Causal dependence among variables,500,1 to 3,0.58875
+M,Causal dependence among variables,500,1 and 2,0.53675
+M,Causal dependence among variables,500,2 and 3,0.57625
+M,Causal dependence among variables,500,1 to 3,0.56825
+M,Causal dependence among variables,500,1 and 2,0.29375
+M,Causal dependence among variables,500,2 and 3,0.48275
+M,Causal dependence among variables,500,1 to 3,0.48275000000000007
+M,Causal dependence among variables,500,1 and 2,0.33275
+M,Causal dependence among variables,500,2 and 3,0.47575
+M,Causal dependence among variables,500,1 to 3,0.5055
+M,Causal dependence among variables,500,1 and 2,0.42925
+M,Causal dependence among variables,500,2 and 3,0.6409999999999999
+M,Causal dependence among variables,500,1 to 3,0.69525
+M,Causal dependence among variables,500,1 and 2,0.373
+M,Causal dependence among variables,500,2 and 3,0.507
+M,Causal dependence among variables,500,1 to 3,0.5529999999999999
+M,Causal dependence among variables,500,1 and 2,0.42225
+M,Causal dependence among variables,500,2 and 3,0.56
+M,Causal dependence among variables,500,1 to 3,0.5635
+M,Causal dependence among variables,500,1 and 2,0.39525
+M,Causal dependence among variables,500,2 and 3,0.55025
+M,Causal dependence among variables,500,1 to 3,0.6035
+M,Causal dependence among variables,500,1 and 2,0.32875
+M,Causal dependence among variables,500,2 and 3,0.483
+M,Causal dependence among variables,500,1 to 3,0.51325
+M,Noise shared by groups of variables,500,1 and 2,0.44475000000000003
+M,Noise shared by groups of variables,500,2 and 3,0.60025
+M,Noise shared by groups of variables,500,1 to 3,0.6045
+M,Noise shared by groups of variables,500,1 and 2,0.442
+M,Noise shared by groups of variables,500,2 and 3,0.68125
+M,Noise shared by groups of variables,500,1 to 3,0.70125
+M,Noise shared by groups of variables,500,1 and 2,0.395
+M,Noise shared by groups of variables,500,2 and 3,0.56525
+M,Noise shared by groups of variables,500,1 to 3,0.564
+M,Noise shared by groups of variables,500,1 and 2,0.37650000000000006
+M,Noise shared by groups of variables,500,2 and 3,0.5984999999999999
+M,Noise shared by groups of variables,500,1 to 3,0.61125
+M,Noise shared by groups of variables,500,1 and 2,0.4105
+M,Noise shared by groups of variables,500,2 and 3,0.6467500000000002
+M,Noise shared by groups of variables,500,1 to 3,0.64275
+M,Noise shared by groups of variables,500,1 and 2,0.41600000000000004
+M,Noise shared by groups of variables,500,2 and 3,0.6439999999999999
+M,Noise shared by groups of variables,500,1 to 3,0.67175
+M,Noise shared by groups of variables,500,1 and 2,0.32050000000000006
+M,Noise shared by groups of variables,500,2 and 3,0.3895
+M,Noise shared by groups of variables,500,1 to 3,0.36349999999999993
+M,Noise shared by groups of variables,500,1 and 2,0.36475
+M,Noise shared by groups of variables,500,2 and 3,0.435
+M,Noise shared by groups of variables,500,1 to 3,0.41700000000000004
+M,Noise shared by groups of variables,500,1 and 2,0.40049999999999997
+M,Noise shared by groups of variables,500,2 and 3,0.6195
+M,Noise shared by groups of variables,500,1 to 3,0.627
+M,Noise shared by groups of variables,500,1 and 2,0.3175
+M,Noise shared by groups of variables,500,2 and 3,0.40875
+M,Noise shared by groups of variables,500,1 to 3,0.39150000000000007
+M,Outliers,500,1 and 2,0.2615
+M,Outliers,500,2 and 3,0.52975
+M,Outliers,500,1 to 3,0.342
+M,Outliers,500,1 and 2,0.1765
+M,Outliers,500,2 and 3,0.49975
+M,Outliers,500,1 to 3,0.22475
+M,Outliers,500,1 and 2,0.2445
+M,Outliers,500,2 and 3,0.3225
+M,Outliers,500,1 to 3,0.24425
+M,Outliers,500,1 and 2,0.27675
+M,Outliers,500,2 and 3,0.75125
+M,Outliers,500,1 to 3,0.3975
+M,Outliers,500,1 and 2,0.34
+M,Outliers,500,2 and 3,0.6115
+M,Outliers,500,1 to 3,0.34099999999999997
+M,Outliers,500,1 and 2,0.27925
+M,Outliers,500,2 and 3,0.7170000000000001
+M,Outliers,500,1 to 3,0.3715
+M,Outliers,500,1 and 2,0.25325
+M,Outliers,500,2 and 3,0.5017499999999999
+M,Outliers,500,1 to 3,0.35974999999999996
+M,Outliers,500,1 and 2,0.1685
+M,Outliers,500,2 and 3,0.5415000000000001
+M,Outliers,500,1 to 3,0.2195
+M,Outliers,500,1 and 2,0.45
+M,Outliers,500,2 and 3,0.645
+M,Outliers,500,1 to 3,0.4545
+M,Outliers,500,1 and 2,0.314
+M,Outliers,500,2 and 3,0.61725
+M,Outliers,500,1 to 3,0.31625000000000003
+M,Heavy-tailed noise,500,1 and 2,0.36774999999999997
+M,Heavy-tailed noise,500,2 and 3,0.75925
+M,Heavy-tailed noise,500,1 to 3,0.61025
+M,Heavy-tailed noise,500,1 and 2,0.214
+M,Heavy-tailed noise,500,2 and 3,0.48674999999999996
+M,Heavy-tailed noise,500,1 to 3,0.33549999999999996
+M,Heavy-tailed noise,500,1 and 2,0.44900000000000007
+M,Heavy-tailed noise,500,2 and 3,0.46425000000000005
+M,Heavy-tailed noise,500,1 to 3,0.46025
+M,Heavy-tailed noise,500,1 and 2,0.31525
+M,Heavy-tailed noise,500,2 and 3,0.5677500000000001
+M,Heavy-tailed noise,500,1 to 3,0.405
+M,Heavy-tailed noise,500,1 and 2,0.441
+M,Heavy-tailed noise,500,2 and 3,0.62375
+M,Heavy-tailed noise,500,1 to 3,0.45225000000000004
+M,Heavy-tailed noise,500,1 and 2,0.27899999999999997
+M,Heavy-tailed noise,500,2 and 3,0.6807499999999999
+M,Heavy-tailed noise,500,1 to 3,0.36424999999999996
+M,Heavy-tailed noise,500,1 and 2,0.19174999999999998
+M,Heavy-tailed noise,500,2 and 3,0.50725
+M,Heavy-tailed noise,500,1 to 3,0.27975
+M,Heavy-tailed noise,500,1 and 2,0.2175
+M,Heavy-tailed noise,500,2 and 3,0.5135000000000001
+M,Heavy-tailed noise,500,1 to 3,0.3235
+M,Heavy-tailed noise,500,1 and 2,0.33875
+M,Heavy-tailed noise,500,2 and 3,0.55375
+M,Heavy-tailed noise,500,1 to 3,0.34275
+M,Heavy-tailed noise,500,1 and 2,0.32125
+M,Heavy-tailed noise,500,2 and 3,0.348
+M,Heavy-tailed noise,500,1 to 3,0.3247499999999999
+M,Categorical variables,500,1 and 2,0.41450000000000004
+M,Categorical variables,500,2 and 3,0.653
+M,Categorical variables,500,1 to 3,0.5245000000000001
+M,Categorical variables,500,1 and 2,0.444
+M,Categorical variables,500,2 and 3,0.7465
+M,Categorical variables,500,1 to 3,0.6829999999999999
+M,Categorical variables,500,1 and 2,0.36524999999999996
+M,Categorical variables,500,2 and 3,0.5715
+M,Categorical variables,500,1 to 3,0.449
+M,Categorical variables,500,1 and 2,0.34450000000000003
+M,Categorical variables,500,2 and 3,0.7525
+M,Categorical variables,500,1 to 3,0.6772499999999999
+M,Categorical variables,500,1 and 2,0.36449999999999994
+M,Categorical variables,500,2 and 3,0.7404999999999999
+M,Categorical variables,500,1 to 3,0.6402500000000001
+M,Categorical variables,500,1 and 2,0.354
+M,Categorical variables,500,2 and 3,0.6515000000000001
+M,Categorical variables,500,1 to 3,0.512
+M,Categorical variables,500,1 and 2,0.38875
+M,Categorical variables,500,2 and 3,0.675
+M,Categorical variables,500,1 to 3,0.5617500000000001
+M,Categorical variables,500,1 and 2,0.342
+M,Categorical variables,500,2 and 3,0.7310000000000001
+M,Categorical variables,500,1 to 3,0.657
+M,Categorical variables,500,1 and 2,0.35700000000000004
+M,Categorical variables,500,2 and 3,0.7157499999999999
+M,Categorical variables,500,1 to 3,0.59375
+M,Categorical variables,500,1 and 2,0.36075
+M,Categorical variables,500,2 and 3,0.7597499999999999
+M,Categorical variables,500,1 to 3,0.7072499999999999
+M,Compositional data,500,1 and 2,0.4265
+M,Compositional data,500,2 and 3,0.6829999999999999
+M,Compositional data,500,1 to 3,0.6459999999999999
+M,Compositional data,500,1 and 2,0.527
+M,Compositional data,500,2 and 3,0.67325
+M,Compositional data,500,1 to 3,0.7817500000000002
+M,Compositional data,500,1 and 2,0.51125
+M,Compositional data,500,2 and 3,0.71525
+M,Compositional data,500,1 to 3,0.8072499999999999
+M,Compositional data,500,1 and 2,0.568
+M,Compositional data,500,2 and 3,0.70475
+M,Compositional data,500,1 to 3,0.84125
+M,Compositional data,500,1 and 2,0.63275
+M,Compositional data,500,2 and 3,0.7502500000000001
+M,Compositional data,500,1 to 3,0.845
+M,Compositional data,500,1 and 2,0.42674999999999996
+M,Compositional data,500,2 and 3,0.6757500000000001
+M,Compositional data,500,1 to 3,0.6735
+M,Compositional data,500,1 and 2,0.5002500000000001
+M,Compositional data,500,2 and 3,0.6892499999999999
+M,Compositional data,500,1 to 3,0.66975
+M,Compositional data,500,1 and 2,0.55275
+M,Compositional data,500,2 and 3,0.6664999999999999
+M,Compositional data,500,1 to 3,0.8654999999999999
+M,Compositional data,500,1 and 2,0.55475
+M,Compositional data,500,2 and 3,0.7175000000000001
+M,Compositional data,500,1 to 3,0.7944999999999999
+M,Compositional data,500,1 and 2,0.5475
+M,Compositional data,500,2 and 3,0.6592500000000001
+M,Compositional data,500,1 to 3,0.8415
+M,Products of factors,500,1 and 2,0.36724999999999997
+M,Products of factors,500,2 and 3,0.46
+M,Products of factors,500,1 to 3,0.455
+M,Products of factors,500,1 and 2,0.35900000000000004
+M,Products of factors,500,2 and 3,0.50725
+M,Products of factors,500,1 to 3,0.4925
+M,Products of factors,500,1 and 2,0.348
+M,Products of factors,500,2 and 3,0.44099999999999995
+M,Products of factors,500,1 to 3,0.45325000000000004
+M,Products of factors,500,1 and 2,0.33475
+M,Products of factors,500,2 and 3,0.46625
+M,Products of factors,500,1 to 3,0.45299999999999996
+M,Products of factors,500,1 and 2,0.30824999999999997
+M,Products of factors,500,2 and 3,0.48650000000000004
+M,Products of factors,500,1 to 3,0.4375
+M,Products of factors,500,1 and 2,0.315
+M,Products of factors,500,2 and 3,0.4495
+M,Products of factors,500,1 to 3,0.436
+M,Products of factors,500,1 and 2,0.307
+M,Products of factors,500,2 and 3,0.45025
+M,Products of factors,500,1 to 3,0.38525
+M,Products of factors,500,1 and 2,0.3685
+M,Products of factors,500,2 and 3,0.47125
+M,Products of factors,500,1 to 3,0.48424999999999996
+M,Products of factors,500,1 and 2,0.36524999999999996
+M,Products of factors,500,2 and 3,0.51375
+M,Products of factors,500,1 to 3,0.48575
+M,Products of factors,500,1 and 2,0.35600000000000004
+M,Products of factors,500,2 and 3,0.47724999999999995
+M,Products of factors,500,1 to 3,0.45925
+M,Missing values,500,1 and 2,0.8425
+M,Missing values,500,2 and 3,0.8355000000000001
+M,Missing values,500,1 to 3,0.8439999999999999
+M,Missing values,500,1 and 2,0.5005
+M,Missing values,500,2 and 3,0.7725
+M,Missing values,500,1 to 3,0.7742500000000001
+M,Missing values,500,1 and 2,0.8892500000000001
+M,Missing values,500,2 and 3,0.87275
+M,Missing values,500,1 to 3,0.8905
+M,Missing values,500,1 and 2,0.8325
+M,Missing values,500,2 and 3,0.809
+M,Missing values,500,1 to 3,0.8325
+M,Missing values,500,1 and 2,0.8917499999999999
+M,Missing values,500,2 and 3,0.8777499999999999
+M,Missing values,500,1 to 3,0.89275
+M,Missing values,500,1 and 2,0.5065000000000001
+M,Missing values,500,2 and 3,0.7502500000000001
+M,Missing values,500,1 to 3,0.7795000000000001
+M,Missing values,500,1 and 2,0.47674999999999995
+M,Missing values,500,2 and 3,0.7959999999999999
+M,Missing values,500,1 to 3,0.7685
+M,Missing values,500,1 and 2,0.67875
+M,Missing values,500,2 and 3,0.682
+M,Missing values,500,1 to 3,0.6855000000000001
+M,Missing values,500,1 and 2,0.6235
+M,Missing values,500,2 and 3,0.8042500000000001
+M,Missing values,500,1 to 3,0.775
+M,Missing values,500,1 and 2,0.33175
+M,Missing values,500,2 and 3,0.49625
+M,Missing values,500,1 to 3,0.516
+M,Observation-specific scale,500,1 and 2,0.64125
+M,Observation-specific scale,500,2 and 3,0.677
+M,Observation-specific scale,500,1 to 3,0.74775
+M,Observation-specific scale,500,1 and 2,0.7027500000000001
+M,Observation-specific scale,500,2 and 3,0.6267499999999999
+M,Observation-specific scale,500,1 to 3,0.70625
+M,Observation-specific scale,500,1 and 2,0.6545000000000001
+M,Observation-specific scale,500,2 and 3,0.5479999999999999
+M,Observation-specific scale,500,1 to 3,0.7355000000000002
+M,Observation-specific scale,500,1 and 2,0.573
+M,Observation-specific scale,500,2 and 3,0.688
+M,Observation-specific scale,500,1 to 3,0.7742500000000001
+M,Observation-specific scale,500,1 and 2,0.34175
+M,Observation-specific scale,500,2 and 3,0.40349999999999997
+M,Observation-specific scale,500,1 to 3,0.46950000000000003
+M,Observation-specific scale,500,1 and 2,0.52425
+M,Observation-specific scale,500,2 and 3,0.5545
+M,Observation-specific scale,500,1 to 3,0.5495
+M,Observation-specific scale,500,1 and 2,0.40875
+M,Observation-specific scale,500,2 and 3,0.539
+M,Observation-specific scale,500,1 to 3,0.6452500000000001
+M,Observation-specific scale,500,1 and 2,0.49324999999999997
+M,Observation-specific scale,500,2 and 3,0.54675
+M,Observation-specific scale,500,1 to 3,0.669
+M,Observation-specific scale,500,1 and 2,0.358
+M,Observation-specific scale,500,2 and 3,0.42150000000000004
+M,Observation-specific scale,500,1 to 3,0.46924999999999994
+M,Observation-specific scale,500,1 and 2,0.48575
+M,Observation-specific scale,500,2 and 3,0.47224999999999995
+M,Observation-specific scale,500,1 to 3,0.57025
+M,Two scales,500,1 and 2,0.5365
+M,Two scales,500,2 and 3,0.5605
+M,Two scales,500,1 to 3,0.57875
+M,Two scales,500,1 and 2,0.42225
+M,Two scales,500,2 and 3,0.4472499999999999
+M,Two scales,500,1 to 3,0.425
+M,Two scales,500,1 and 2,0.48100000000000004
+M,Two scales,500,2 and 3,0.58425
+M,Two scales,500,1 to 3,0.57025
+M,Two scales,500,1 and 2,0.54675
+M,Two scales,500,2 and 3,0.5557500000000001
+M,Two scales,500,1 to 3,0.55325
+M,Two scales,500,1 and 2,0.6125
+M,Two scales,500,2 and 3,0.5660000000000001
+M,Two scales,500,1 to 3,0.6257499999999999
+M,Two scales,500,1 and 2,0.37675
+M,Two scales,500,2 and 3,0.5515000000000001
+M,Two scales,500,1 to 3,0.50125
+M,Two scales,500,1 and 2,0.48524999999999996
+M,Two scales,500,2 and 3,0.58425
+M,Two scales,500,1 to 3,0.56875
+M,Two scales,500,1 and 2,0.48950000000000005
+M,Two scales,500,2 and 3,0.537
+M,Two scales,500,1 to 3,0.5577500000000001
+M,Two scales,500,1 and 2,0.402
+M,Two scales,500,2 and 3,0.4485
+M,Two scales,500,1 to 3,0.44975000000000004
+M,Two scales,500,1 and 2,0.56475
+M,Two scales,500,2 and 3,0.5905
+M,Two scales,500,1 to 3,0.61125
+F,mean 0.25,100,1 and 2,0.6667
+F,mean 0.25,100,2 and 3,0.6855
+F,mean 0.25,100,1 to 3,0.66075
+F,mean 0.25,100,1 and 2,0.6303500000000001
+F,mean 0.25,100,2 and 3,0.70285
+F,mean 0.25,100,1 to 3,0.69955
+F,mean 0.25,100,1 and 2,0.6564
+F,mean 0.25,100,2 and 3,0.7148
+F,mean 0.25,100,1 to 3,0.6491
+F,mean 0.25,100,1 and 2,0.7418
+F,mean 0.25,100,2 and 3,0.7553
+F,mean 0.25,100,1 to 3,0.77675
+F,mean 0.25,100,1 and 2,0.54145
+F,mean 0.25,100,2 and 3,0.5224500000000001
+F,mean 0.25,100,1 to 3,0.58615
+F,mean 0.25,100,1 and 2,0.58965
+F,mean 0.25,100,2 and 3,0.65735
+F,mean 0.25,100,1 to 3,0.5843499999999999
+F,mean 0.25,100,1 and 2,0.6020000000000001
+F,mean 0.25,100,2 and 3,0.6747
+F,mean 0.25,100,1 to 3,0.6548999999999999
+F,mean 0.25,100,1 and 2,0.5325
+F,mean 0.25,100,2 and 3,0.5714
+F,mean 0.25,100,1 to 3,0.5807
+F,mean 0.25,100,1 and 2,0.6859500000000001
+F,mean 0.25,100,2 and 3,0.6387499999999999
+F,mean 0.25,100,1 to 3,0.6987
+F,mean 0.25,100,1 and 2,0.6012500000000001
+F,mean 0.25,100,2 and 3,0.65715
+F,mean 0.25,100,1 to 3,0.6131000000000001
+F,variance 0.25,100,1 and 2,0.44075000000000003
+F,variance 0.25,100,2 and 3,0.42915
+F,variance 0.25,100,1 to 3,0.48350000000000004
+F,variance 0.25,100,1 and 2,0.5644
+F,variance 0.25,100,2 and 3,0.53025
+F,variance 0.25,100,1 to 3,0.50825
+F,variance 0.25,100,1 and 2,0.48860000000000003
+F,variance 0.25,100,2 and 3,0.63855
+F,variance 0.25,100,1 to 3,0.52675
+F,variance 0.25,100,1 and 2,0.42705
+F,variance 0.25,100,2 and 3,0.4064
+F,variance 0.25,100,1 to 3,0.42719999999999997
+F,variance 0.25,100,1 and 2,0.46730000000000005
+F,variance 0.25,100,2 and 3,0.39635
+F,variance 0.25,100,1 to 3,0.49965
+F,variance 0.25,100,1 and 2,0.5494
+F,variance 0.25,100,2 and 3,0.58165
+F,variance 0.25,100,1 to 3,0.55045
+F,variance 0.25,100,1 and 2,0.525
+F,variance 0.25,100,2 and 3,0.4611
+F,variance 0.25,100,1 to 3,0.51945
+F,variance 0.25,100,1 and 2,0.59295
+F,variance 0.25,100,2 and 3,0.43384999999999996
+F,variance 0.25,100,1 to 3,0.6182000000000001
+F,variance 0.25,100,1 and 2,0.56005
+F,variance 0.25,100,2 and 3,0.53405
+F,variance 0.25,100,1 to 3,0.56395
+F,variance 0.25,100,1 and 2,0.5590999999999999
+F,variance 0.25,100,2 and 3,0.4329
+F,variance 0.25,100,1 to 3,0.5141
+F,skewness 0.25,100,1 and 2,0.4885
+F,skewness 0.25,100,2 and 3,0.43579999999999997
+F,skewness 0.25,100,1 to 3,0.5147
+F,skewness 0.25,100,1 and 2,0.57685
+F,skewness 0.25,100,2 and 3,0.4104
+F,skewness 0.25,100,1 to 3,0.6185
+F,skewness 0.25,100,1 and 2,0.4729
+F,skewness 0.25,100,2 and 3,0.4182
+F,skewness 0.25,100,1 to 3,0.47985
+F,skewness 0.25,100,1 and 2,0.53215
+F,skewness 0.25,100,2 and 3,0.4526
+F,skewness 0.25,100,1 to 3,0.46635
+F,skewness 0.25,100,1 and 2,0.5029
+F,skewness 0.25,100,2 and 3,0.5716
+F,skewness 0.25,100,1 to 3,0.5158
+F,skewness 0.25,100,1 and 2,0.5084
+F,skewness 0.25,100,2 and 3,0.5178
+F,skewness 0.25,100,1 to 3,0.3986
+F,skewness 0.25,100,1 and 2,0.5393
+F,skewness 0.25,100,2 and 3,0.46105
+F,skewness 0.25,100,1 to 3,0.54315
+F,skewness 0.25,100,1 and 2,0.5075500000000001
+F,skewness 0.25,100,2 and 3,0.52585
+F,skewness 0.25,100,1 to 3,0.531
+F,skewness 0.25,100,1 and 2,0.58645
+F,skewness 0.25,100,2 and 3,0.6071
+F,skewness 0.25,100,1 to 3,0.6315500000000001
+F,skewness 0.25,100,1 and 2,0.59145
+F,skewness 0.25,100,2 and 3,0.43925
+F,skewness 0.25,100,1 to 3,0.5853
+F,dependence 0.25,100,1 and 2,0.5417500000000001
+F,dependence 0.25,100,2 and 3,0.5763999999999999
+F,dependence 0.25,100,1 to 3,0.53355
+F,dependence 0.25,100,1 and 2,0.51115
+F,dependence 0.25,100,2 and 3,0.5246000000000001
+F,dependence 0.25,100,1 to 3,0.5394
+F,dependence 0.25,100,1 and 2,0.5185
+F,dependence 0.25,100,2 and 3,0.563
+F,dependence 0.25,100,1 to 3,0.46835000000000004
+F,dependence 0.25,100,1 and 2,0.4834
+F,dependence 0.25,100,2 and 3,0.58845
+F,dependence 0.25,100,1 to 3,0.6328
+F,dependence 0.25,100,1 and 2,0.5048
+F,dependence 0.25,100,2 and 3,0.6491
+F,dependence 0.25,100,1 to 3,0.61725
+F,dependence 0.25,100,1 and 2,0.46950000000000003
+F,dependence 0.25,100,2 and 3,0.5447
+F,dependence 0.25,100,1 to 3,0.5159
+F,dependence 0.25,100,1 and 2,0.4662
+F,dependence 0.25,100,2 and 3,0.57095
+F,dependence 0.25,100,1 to 3,0.5711999999999999
+F,dependence 0.25,100,1 and 2,0.45925
+F,dependence 0.25,100,2 and 3,0.4461
+F,dependence 0.25,100,1 to 3,0.43775000000000003
+F,dependence 0.25,100,1 and 2,0.40085000000000004
+F,dependence 0.25,100,2 and 3,0.4803
+F,dependence 0.25,100,1 to 3,0.4302
+F,dependence 0.25,100,1 and 2,0.56755
+F,dependence 0.25,100,2 and 3,0.5186999999999999
+F,dependence 0.25,100,1 to 3,0.6043499999999999
+F,mean 0.5,100,1 and 2,0.7916
+F,mean 0.5,100,2 and 3,0.79715
+F,mean 0.5,100,1 to 3,0.7822
+F,mean 0.5,100,1 and 2,0.8635499999999999
+F,mean 0.5,100,2 and 3,0.8991499999999999
+F,mean 0.5,100,1 to 3,0.88005
+F,mean 0.5,100,1 and 2,0.84145
+F,mean 0.5,100,2 and 3,0.86175
+F,mean 0.5,100,1 to 3,0.8511
+F,mean 0.5,100,1 and 2,0.8519
+F,mean 0.5,100,2 and 3,0.8885500000000001
+F,mean 0.5,100,1 to 3,0.84565
+F,mean 0.5,100,1 and 2,0.82565
+F,mean 0.5,100,2 and 3,0.8233999999999999
+F,mean 0.5,100,1 to 3,0.8213
+F,mean 0.5,100,1 and 2,0.8352999999999999
+F,mean 0.5,100,2 and 3,0.8252499999999999
+F,mean 0.5,100,1 to 3,0.83995
+F,mean 0.5,100,1 and 2,0.9039
+F,mean 0.5,100,2 and 3,0.8927
+F,mean 0.5,100,1 to 3,0.8775499999999999
+F,mean 0.5,100,1 and 2,0.8799
+F,mean 0.5,100,2 and 3,0.8711
+F,mean 0.5,100,1 to 3,0.87245
+F,mean 0.5,100,1 and 2,0.7992499999999999
+F,mean 0.5,100,2 and 3,0.81615
+F,mean 0.5,100,1 to 3,0.80555
+F,mean 0.5,100,1 and 2,0.76115
+F,mean 0.5,100,2 and 3,0.8202
+F,mean 0.5,100,1 to 3,0.7745
+F,variance 0.5,100,1 and 2,0.44989999999999997
+F,variance 0.5,100,2 and 3,0.49755
+F,variance 0.5,100,1 to 3,0.4505
+F,variance 0.5,100,1 and 2,0.51395
+F,variance 0.5,100,2 and 3,0.53705
+F,variance 0.5,100,1 to 3,0.52725
+F,variance 0.5,100,1 and 2,0.51745
+F,variance 0.5,100,2 and 3,0.48260000000000003
+F,variance 0.5,100,1 to 3,0.47325
+F,variance 0.5,100,1 and 2,0.5109
+F,variance 0.5,100,2 and 3,0.4255
+F,variance 0.5,100,1 to 3,0.49265000000000003
+F,variance 0.5,100,1 and 2,0.5191
+F,variance 0.5,100,2 and 3,0.4834
+F,variance 0.5,100,1 to 3,0.5097
+F,variance 0.5,100,1 and 2,0.5321
+F,variance 0.5,100,2 and 3,0.4804
+F,variance 0.5,100,1 to 3,0.57225
+F,variance 0.5,100,1 and 2,0.54755
+F,variance 0.5,100,2 and 3,0.42225
+F,variance 0.5,100,1 to 3,0.5767
+F,variance 0.5,100,1 and 2,0.4687
+F,variance 0.5,100,2 and 3,0.42005000000000003
+F,variance 0.5,100,1 to 3,0.47515
+F,variance 0.5,100,1 and 2,0.4661
+F,variance 0.5,100,2 and 3,0.54105
+F,variance 0.5,100,1 to 3,0.49515
+F,variance 0.5,100,1 and 2,0.41855
+F,variance 0.5,100,2 and 3,0.4283
+F,variance 0.5,100,1 to 3,0.36345
+F,skewness 0.5,100,1 and 2,0.45505
+F,skewness 0.5,100,2 and 3,0.45275
+F,skewness 0.5,100,1 to 3,0.51285
+F,skewness 0.5,100,1 and 2,0.57865
+F,skewness 0.5,100,2 and 3,0.56325
+F,skewness 0.5,100,1 to 3,0.6025
+F,skewness 0.5,100,1 and 2,0.49885
+F,skewness 0.5,100,2 and 3,0.50505
+F,skewness 0.5,100,1 to 3,0.53665
+F,skewness 0.5,100,1 and 2,0.5045000000000001
+F,skewness 0.5,100,2 and 3,0.47035000000000005
+F,skewness 0.5,100,1 to 3,0.5906
+F,skewness 0.5,100,1 and 2,0.44904999999999995
+F,skewness 0.5,100,2 and 3,0.5234
+F,skewness 0.5,100,1 to 3,0.47535000000000005
+F,skewness 0.5,100,1 and 2,0.48775
+F,skewness 0.5,100,2 and 3,0.43160000000000004
+F,skewness 0.5,100,1 to 3,0.49125
+F,skewness 0.5,100,1 and 2,0.5301
+F,skewness 0.5,100,2 and 3,0.46415
+F,skewness 0.5,100,1 to 3,0.5201
+F,skewness 0.5,100,1 and 2,0.46524999999999994
+F,skewness 0.5,100,2 and 3,0.4525
+F,skewness 0.5,100,1 to 3,0.46904999999999997
+F,skewness 0.5,100,1 and 2,0.4533
+F,skewness 0.5,100,2 and 3,0.5690999999999999
+F,skewness 0.5,100,1 to 3,0.48260000000000003
+F,skewness 0.5,100,1 and 2,0.46745
+F,skewness 0.5,100,2 and 3,0.50825
+F,skewness 0.5,100,1 to 3,0.50855
+F,dependence 0.5,100,1 and 2,0.43184999999999996
+F,dependence 0.5,100,2 and 3,0.6529499999999999
+F,dependence 0.5,100,1 to 3,0.5808
+F,dependence 0.5,100,1 and 2,0.5731999999999999
+F,dependence 0.5,100,2 and 3,0.60355
+F,dependence 0.5,100,1 to 3,0.5826
+F,dependence 0.5,100,1 and 2,0.50765
+F,dependence 0.5,100,2 and 3,0.69215
+F,dependence 0.5,100,1 to 3,0.6054
+F,dependence 0.5,100,1 and 2,0.61685
+F,dependence 0.5,100,2 and 3,0.7646999999999999
+F,dependence 0.5,100,1 to 3,0.7416999999999999
+F,dependence 0.5,100,1 and 2,0.45975
+F,dependence 0.5,100,2 and 3,0.61435
+F,dependence 0.5,100,1 to 3,0.60005
+F,dependence 0.5,100,1 and 2,0.49365
+F,dependence 0.5,100,2 and 3,0.5631499999999999
+F,dependence 0.5,100,1 to 3,0.5371
+F,dependence 0.5,100,1 and 2,0.5578
+F,dependence 0.5,100,2 and 3,0.5968
+F,dependence 0.5,100,1 to 3,0.52315
+F,dependence 0.5,100,1 and 2,0.5783
+F,dependence 0.5,100,2 and 3,0.51725
+F,dependence 0.5,100,1 to 3,0.5008
+F,dependence 0.5,100,1 and 2,0.601
+F,dependence 0.5,100,2 and 3,0.6770499999999999
+F,dependence 0.5,100,1 to 3,0.62645
+F,dependence 0.5,100,1 and 2,0.5146000000000001
+F,dependence 0.5,100,2 and 3,0.6124
+F,dependence 0.5,100,1 to 3,0.5809500000000001
+F,mean 1.0,100,1 and 2,0.9764999999999999
+F,mean 1.0,100,2 and 3,0.9672000000000001
+F,mean 1.0,100,1 to 3,0.97565
+F,mean 1.0,100,1 and 2,0.9776499999999999
+F,mean 1.0,100,2 and 3,0.97805
+F,mean 1.0,100,1 to 3,0.9737
+F,mean 1.0,100,1 and 2,0.9697
+F,mean 1.0,100,2 and 3,0.96875
+F,mean 1.0,100,1 to 3,0.9666
+F,mean 1.0,100,1 and 2,0.98055
+F,mean 1.0,100,2 and 3,0.9785499999999999
+F,mean 1.0,100,1 to 3,0.98325
+F,mean 1.0,100,1 and 2,0.97385
+F,mean 1.0,100,2 and 3,0.9781
+F,mean 1.0,100,1 to 3,0.97475
+F,mean 1.0,100,1 and 2,0.9586
+F,mean 1.0,100,2 and 3,0.95745
+F,mean 1.0,100,1 to 3,0.9693999999999999
+F,mean 1.0,100,1 and 2,0.9643999999999999
+F,mean 1.0,100,2 and 3,0.9604
+F,mean 1.0,100,1 to 3,0.9672499999999999
+F,mean 1.0,100,1 and 2,0.97415
+F,mean 1.0,100,2 and 3,0.97375
+F,mean 1.0,100,1 to 3,0.9721000000000001
+F,mean 1.0,100,1 and 2,0.97225
+F,mean 1.0,100,2 and 3,0.9711
+F,mean 1.0,100,1 to 3,0.96905
+F,mean 1.0,100,1 and 2,0.97005
+F,mean 1.0,100,2 and 3,0.9707
+F,mean 1.0,100,1 to 3,0.9627
+F,variance 1.0,100,1 and 2,0.42795
+F,variance 1.0,100,2 and 3,0.5997
+F,variance 1.0,100,1 to 3,0.5252
+F,variance 1.0,100,1 and 2,0.44270000000000004
+F,variance 1.0,100,2 and 3,0.4748
+F,variance 1.0,100,1 to 3,0.5289
+F,variance 1.0,100,1 and 2,0.4481
+F,variance 1.0,100,2 and 3,0.43415
+F,variance 1.0,100,1 to 3,0.43484999999999996
+F,variance 1.0,100,1 and 2,0.4602
+F,variance 1.0,100,2 and 3,0.4885
+F,variance 1.0,100,1 to 3,0.47045
+F,variance 1.0,100,1 and 2,0.56155
+F,variance 1.0,100,2 and 3,0.5257499999999999
+F,variance 1.0,100,1 to 3,0.5734
+F,variance 1.0,100,1 and 2,0.5013
+F,variance 1.0,100,2 and 3,0.48405
+F,variance 1.0,100,1 to 3,0.5309
+F,variance 1.0,100,1 and 2,0.5475
+F,variance 1.0,100,2 and 3,0.46849999999999997
+F,variance 1.0,100,1 to 3,0.4979
+F,variance 1.0,100,1 and 2,0.4143
+F,variance 1.0,100,2 and 3,0.3998
+F,variance 1.0,100,1 to 3,0.4562
+F,variance 1.0,100,1 and 2,0.43275
+F,variance 1.0,100,2 and 3,0.49574999999999997
+F,variance 1.0,100,1 to 3,0.54015
+F,variance 1.0,100,1 and 2,0.45515000000000005
+F,variance 1.0,100,2 and 3,0.43615000000000004
+F,variance 1.0,100,1 to 3,0.34795
+F,skewness 1.0,100,1 and 2,0.5604
+F,skewness 1.0,100,2 and 3,0.4015
+F,skewness 1.0,100,1 to 3,0.5749500000000001
+F,skewness 1.0,100,1 and 2,0.48605
+F,skewness 1.0,100,2 and 3,0.53375
+F,skewness 1.0,100,1 to 3,0.45495
+F,skewness 1.0,100,1 and 2,0.55595
+F,skewness 1.0,100,2 and 3,0.5367999999999999
+F,skewness 1.0,100,1 to 3,0.46414999999999995
+F,skewness 1.0,100,1 and 2,0.5625
+F,skewness 1.0,100,2 and 3,0.4991
+F,skewness 1.0,100,1 to 3,0.5187999999999999
+F,skewness 1.0,100,1 and 2,0.52895
+F,skewness 1.0,100,2 and 3,0.45995
+F,skewness 1.0,100,1 to 3,0.4596
+F,skewness 1.0,100,1 and 2,0.48795
+F,skewness 1.0,100,2 and 3,0.5558000000000001
+F,skewness 1.0,100,1 to 3,0.501
+F,skewness 1.0,100,1 and 2,0.5063
+F,skewness 1.0,100,2 and 3,0.52275
+F,skewness 1.0,100,1 to 3,0.48285
+F,skewness 1.0,100,1 and 2,0.5535
+F,skewness 1.0,100,2 and 3,0.51155
+F,skewness 1.0,100,1 to 3,0.5439499999999999
+F,skewness 1.0,100,1 and 2,0.57785
+F,skewness 1.0,100,2 and 3,0.4837
+F,skewness 1.0,100,1 to 3,0.5601
+F,skewness 1.0,100,1 and 2,0.5489
+F,skewness 1.0,100,2 and 3,0.39885000000000004
+F,skewness 1.0,100,1 to 3,0.5527
+F,dependence 1.0,100,1 and 2,0.47240000000000004
+F,dependence 1.0,100,2 and 3,0.48119999999999996
+F,dependence 1.0,100,1 to 3,0.48735
+F,dependence 1.0,100,1 and 2,0.5684
+F,dependence 1.0,100,2 and 3,0.7067
+F,dependence 1.0,100,1 to 3,0.6394000000000001
+F,dependence 1.0,100,1 and 2,0.4941
+F,dependence 1.0,100,2 and 3,0.5875
+F,dependence 1.0,100,1 to 3,0.547
+F,dependence 1.0,100,1 and 2,0.4457
+F,dependence 1.0,100,2 and 3,0.5577
+F,dependence 1.0,100,1 to 3,0.5051
+F,dependence 1.0,100,1 and 2,0.45635000000000003
+F,dependence 1.0,100,2 and 3,0.60305
+F,dependence 1.0,100,1 to 3,0.5065
+F,dependence 1.0,100,1 and 2,0.51285
+F,dependence 1.0,100,2 and 3,0.461
+F,dependence 1.0,100,1 to 3,0.43435
+F,dependence 1.0,100,1 and 2,0.5996
+F,dependence 1.0,100,2 and 3,0.5786
+F,dependence 1.0,100,1 to 3,0.6045
+F,dependence 1.0,100,1 and 2,0.50135
+F,dependence 1.0,100,2 and 3,0.42165
+F,dependence 1.0,100,1 to 3,0.4635
+F,dependence 1.0,100,1 and 2,0.5777000000000001
+F,dependence 1.0,100,2 and 3,0.69915
+F,dependence 1.0,100,1 to 3,0.72325
+F,dependence 1.0,100,1 and 2,0.5477000000000001
+F,dependence 1.0,100,2 and 3,0.68135
+F,dependence 1.0,100,1 to 3,0.63865
+F,mean 2.0,100,1 and 2,0.9944999999999999
+F,mean 2.0,100,2 and 3,0.9947
+F,mean 2.0,100,1 to 3,0.9993
+F,mean 2.0,100,1 and 2,0.99895
+F,mean 2.0,100,2 and 3,0.9983000000000001
+F,mean 2.0,100,1 to 3,0.9942
+F,mean 2.0,100,1 and 2,0.99995
+F,mean 2.0,100,2 and 3,0.9999
+F,mean 2.0,100,1 to 3,0.99995
+F,mean 2.0,100,1 and 2,1.0
+F,mean 2.0,100,2 and 3,1.0
+F,mean 2.0,100,1 to 3,0.99995
+F,mean 2.0,100,1 and 2,0.9924000000000001
+F,mean 2.0,100,2 and 3,0.9986
+F,mean 2.0,100,1 to 3,0.99605
+F,mean 2.0,100,1 and 2,0.9999
+F,mean 2.0,100,2 and 3,0.9995999999999999
+F,mean 2.0,100,1 to 3,0.9994999999999999
+F,mean 2.0,100,1 and 2,0.9994
+F,mean 2.0,100,2 and 3,0.99925
+F,mean 2.0,100,1 to 3,0.9992
+F,mean 2.0,100,1 and 2,0.98875
+F,mean 2.0,100,2 and 3,0.9943
+F,mean 2.0,100,1 to 3,0.9943
+F,mean 2.0,100,1 and 2,0.99425
+F,mean 2.0,100,2 and 3,0.99415
+F,mean 2.0,100,1 to 3,0.99435
+F,mean 2.0,100,1 and 2,0.9934499999999999
+F,mean 2.0,100,2 and 3,0.994
+F,mean 2.0,100,1 to 3,0.99315
+F,variance 2.0,100,1 and 2,0.4964
+F,variance 2.0,100,2 and 3,0.40245
+F,variance 2.0,100,1 to 3,0.5491
+F,variance 2.0,100,1 and 2,0.42555000000000004
+F,variance 2.0,100,2 and 3,0.54895
+F,variance 2.0,100,1 to 3,0.44445
+F,variance 2.0,100,1 and 2,0.5451
+F,variance 2.0,100,2 and 3,0.49624999999999997
+F,variance 2.0,100,1 to 3,0.5141
+F,variance 2.0,100,1 and 2,0.40815
+F,variance 2.0,100,2 and 3,0.5136
+F,variance 2.0,100,1 to 3,0.47265
+F,variance 2.0,100,1 and 2,0.62915
+F,variance 2.0,100,2 and 3,0.494
+F,variance 2.0,100,1 to 3,0.4996
+F,variance 2.0,100,1 and 2,0.4808
+F,variance 2.0,100,2 and 3,0.56945
+F,variance 2.0,100,1 to 3,0.5023
+F,variance 2.0,100,1 and 2,0.55415
+F,variance 2.0,100,2 and 3,0.5263
+F,variance 2.0,100,1 to 3,0.5771999999999999
+F,variance 2.0,100,1 and 2,0.5600499999999999
+F,variance 2.0,100,2 and 3,0.55095
+F,variance 2.0,100,1 to 3,0.5811
+F,variance 2.0,100,1 and 2,0.53715
+F,variance 2.0,100,2 and 3,0.4517
+F,variance 2.0,100,1 to 3,0.5357000000000001
+F,variance 2.0,100,1 and 2,0.4309
+F,variance 2.0,100,2 and 3,0.35055000000000003
+F,variance 2.0,100,1 to 3,0.35000000000000003
+F,skewness 2.0,100,1 and 2,0.49
+F,skewness 2.0,100,2 and 3,0.5399
+F,skewness 2.0,100,1 to 3,0.4571
+F,skewness 2.0,100,1 and 2,0.51935
+F,skewness 2.0,100,2 and 3,0.51475
+F,skewness 2.0,100,1 to 3,0.57695
+F,skewness 2.0,100,1 and 2,0.51
+F,skewness 2.0,100,2 and 3,0.56425
+F,skewness 2.0,100,1 to 3,0.5098
+F,skewness 2.0,100,1 and 2,0.4755
+F,skewness 2.0,100,2 and 3,0.5209
+F,skewness 2.0,100,1 to 3,0.48205
+F,skewness 2.0,100,1 and 2,0.54115
+F,skewness 2.0,100,2 and 3,0.56595
+F,skewness 2.0,100,1 to 3,0.5765
+F,skewness 2.0,100,1 and 2,0.55035
+F,skewness 2.0,100,2 and 3,0.5448
+F,skewness 2.0,100,1 to 3,0.5166
+F,skewness 2.0,100,1 and 2,0.48174999999999996
+F,skewness 2.0,100,2 and 3,0.4277
+F,skewness 2.0,100,1 to 3,0.44695
+F,skewness 2.0,100,1 and 2,0.3981
+F,skewness 2.0,100,2 and 3,0.53905
+F,skewness 2.0,100,1 to 3,0.59525
+F,skewness 2.0,100,1 and 2,0.48195
+F,skewness 2.0,100,2 and 3,0.5858
+F,skewness 2.0,100,1 to 3,0.4568
+F,skewness 2.0,100,1 and 2,0.6062
+F,skewness 2.0,100,2 and 3,0.48385
+F,skewness 2.0,100,1 to 3,0.5643
+F,dependence 2.0,100,1 and 2,0.6237
+F,dependence 2.0,100,2 and 3,0.7716000000000001
+F,dependence 2.0,100,1 to 3,0.74875
+F,dependence 2.0,100,1 and 2,0.6963499999999999
+F,dependence 2.0,100,2 and 3,0.7779499999999999
+F,dependence 2.0,100,1 to 3,0.77135
+F,dependence 2.0,100,1 and 2,0.55045
+F,dependence 2.0,100,2 and 3,0.5987
+F,dependence 2.0,100,1 to 3,0.65605
+F,dependence 2.0,100,1 and 2,0.7056
+F,dependence 2.0,100,2 and 3,0.72
+F,dependence 2.0,100,1 to 3,0.70385
+F,dependence 2.0,100,1 and 2,0.58665
+F,dependence 2.0,100,2 and 3,0.5252
+F,dependence 2.0,100,1 to 3,0.5266
+F,dependence 2.0,100,1 and 2,0.6676
+F,dependence 2.0,100,2 and 3,0.6602
+F,dependence 2.0,100,1 to 3,0.6305000000000001
+F,dependence 2.0,100,1 and 2,0.4747
+F,dependence 2.0,100,2 and 3,0.52165
+F,dependence 2.0,100,1 to 3,0.5146499999999999
+F,dependence 2.0,100,1 and 2,0.601
+F,dependence 2.0,100,2 and 3,0.72505
+F,dependence 2.0,100,1 to 3,0.6523
+F,dependence 2.0,100,1 and 2,0.48414999999999997
+F,dependence 2.0,100,2 and 3,0.53325
+F,dependence 2.0,100,1 to 3,0.47019999999999995
+F,dependence 2.0,100,1 and 2,0.57945
+F,dependence 2.0,100,2 and 3,0.5581
+F,dependence 2.0,100,1 to 3,0.51205
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,0.9999
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,mean 4.0,100,1 and 2,1.0
+F,mean 4.0,100,2 and 3,1.0
+F,mean 4.0,100,1 to 3,1.0
+F,variance 4.0,100,1 and 2,0.5579
+F,variance 4.0,100,2 and 3,0.48075
+F,variance 4.0,100,1 to 3,0.57485
+F,variance 4.0,100,1 and 2,0.44065
+F,variance 4.0,100,2 and 3,0.4463
+F,variance 4.0,100,1 to 3,0.5001
+F,variance 4.0,100,1 and 2,0.4223
+F,variance 4.0,100,2 and 3,0.5627
+F,variance 4.0,100,1 to 3,0.544
+F,variance 4.0,100,1 and 2,0.5138
+F,variance 4.0,100,2 and 3,0.5046999999999999
+F,variance 4.0,100,1 to 3,0.5498000000000001
+F,variance 4.0,100,1 and 2,0.54355
+F,variance 4.0,100,2 and 3,0.53445
+F,variance 4.0,100,1 to 3,0.55075
+F,variance 4.0,100,1 and 2,0.53045
+F,variance 4.0,100,2 and 3,0.5839
+F,variance 4.0,100,1 to 3,0.5438000000000001
+F,variance 4.0,100,1 and 2,0.45645
+F,variance 4.0,100,2 and 3,0.5483
+F,variance 4.0,100,1 to 3,0.43279999999999996
+F,variance 4.0,100,1 and 2,0.53435
+F,variance 4.0,100,2 and 3,0.61005
+F,variance 4.0,100,1 to 3,0.6379
+F,variance 4.0,100,1 and 2,0.4618
+F,variance 4.0,100,2 and 3,0.43535
+F,variance 4.0,100,1 to 3,0.48745
+F,variance 4.0,100,1 and 2,0.4521
+F,variance 4.0,100,2 and 3,0.5500499999999999
+F,variance 4.0,100,1 to 3,0.45245
+F,skewness 4.0,100,1 and 2,0.5107999999999999
+F,skewness 4.0,100,2 and 3,0.5082
+F,skewness 4.0,100,1 to 3,0.46190000000000003
+F,skewness 4.0,100,1 and 2,0.45245
+F,skewness 4.0,100,2 and 3,0.48350000000000004
+F,skewness 4.0,100,1 to 3,0.43665
+F,skewness 4.0,100,1 and 2,0.4933
+F,skewness 4.0,100,2 and 3,0.43305
+F,skewness 4.0,100,1 to 3,0.48260000000000003
+F,skewness 4.0,100,1 and 2,0.50115
+F,skewness 4.0,100,2 and 3,0.4745
+F,skewness 4.0,100,1 to 3,0.49870000000000003
+F,skewness 4.0,100,1 and 2,0.52995
+F,skewness 4.0,100,2 and 3,0.44120000000000004
+F,skewness 4.0,100,1 to 3,0.53575
+F,skewness 4.0,100,1 and 2,0.4144
+F,skewness 4.0,100,2 and 3,0.55455
+F,skewness 4.0,100,1 to 3,0.4562
+F,skewness 4.0,100,1 and 2,0.48025
+F,skewness 4.0,100,2 and 3,0.43700000000000006
+F,skewness 4.0,100,1 to 3,0.45775
+F,skewness 4.0,100,1 and 2,0.5599000000000001
+F,skewness 4.0,100,2 and 3,0.44999999999999996
+F,skewness 4.0,100,1 to 3,0.5445
+F,skewness 4.0,100,1 and 2,0.55765
+F,skewness 4.0,100,2 and 3,0.48455
+F,skewness 4.0,100,1 to 3,0.55035
+F,skewness 4.0,100,1 and 2,0.48605
+F,skewness 4.0,100,2 and 3,0.5172
+F,skewness 4.0,100,1 to 3,0.48429999999999995
+F,dependence 4.0,100,1 and 2,0.4862
+F,dependence 4.0,100,2 and 3,0.71485
+F,dependence 4.0,100,1 to 3,0.6616
+F,dependence 4.0,100,1 and 2,0.72565
+F,dependence 4.0,100,2 and 3,0.77335
+F,dependence 4.0,100,1 to 3,0.73205
+F,dependence 4.0,100,1 and 2,0.5565
+F,dependence 4.0,100,2 and 3,0.55565
+F,dependence 4.0,100,1 to 3,0.59765
+F,dependence 4.0,100,1 and 2,0.55175
+F,dependence 4.0,100,2 and 3,0.77795
+F,dependence 4.0,100,1 to 3,0.74915
+F,dependence 4.0,100,1 and 2,0.5646
+F,dependence 4.0,100,2 and 3,0.7027
+F,dependence 4.0,100,1 to 3,0.6309499999999999
+F,dependence 4.0,100,1 and 2,0.5423
+F,dependence 4.0,100,2 and 3,0.67995
+F,dependence 4.0,100,1 to 3,0.6332
+F,dependence 4.0,100,1 and 2,0.5854
+F,dependence 4.0,100,2 and 3,0.615
+F,dependence 4.0,100,1 to 3,0.6133
+F,dependence 4.0,100,1 and 2,0.6483500000000001
+F,dependence 4.0,100,2 and 3,0.6523000000000001
+F,dependence 4.0,100,1 to 3,0.65525
+F,dependence 4.0,100,1 and 2,0.50175
+F,dependence 4.0,100,2 and 3,0.6737500000000001
+F,dependence 4.0,100,1 to 3,0.50015
+F,dependence 4.0,100,1 and 2,0.6144
+F,dependence 4.0,100,2 and 3,0.5843499999999999
+F,dependence 4.0,100,1 to 3,0.6082000000000001
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,mean 8.0,100,1 and 2,1.0
+F,mean 8.0,100,2 and 3,1.0
+F,mean 8.0,100,1 to 3,1.0
+F,variance 8.0,100,1 and 2,0.49785
+F,variance 8.0,100,2 and 3,0.59635
+F,variance 8.0,100,1 to 3,0.50425
+F,variance 8.0,100,1 and 2,0.58455
+F,variance 8.0,100,2 and 3,0.7103
+F,variance 8.0,100,1 to 3,0.6442000000000001
+F,variance 8.0,100,1 and 2,0.514
+F,variance 8.0,100,2 and 3,0.50625
+F,variance 8.0,100,1 to 3,0.4911
+F,variance 8.0,100,1 and 2,0.5128
+F,variance 8.0,100,2 and 3,0.6057
+F,variance 8.0,100,1 to 3,0.548
+F,variance 8.0,100,1 and 2,0.5019
+F,variance 8.0,100,2 and 3,0.4726
+F,variance 8.0,100,1 to 3,0.54265
+F,variance 8.0,100,1 and 2,0.4921
+F,variance 8.0,100,2 and 3,0.47495000000000004
+F,variance 8.0,100,1 to 3,0.4431
+F,variance 8.0,100,1 and 2,0.4443
+F,variance 8.0,100,2 and 3,0.5161
+F,variance 8.0,100,1 to 3,0.5035000000000001
+F,variance 8.0,100,1 and 2,0.4174
+F,variance 8.0,100,2 and 3,0.46975
+F,variance 8.0,100,1 to 3,0.42924999999999996
+F,variance 8.0,100,1 and 2,0.52755
+F,variance 8.0,100,2 and 3,0.5499
+F,variance 8.0,100,1 to 3,0.5508
+F,variance 8.0,100,1 and 2,0.5507
+F,variance 8.0,100,2 and 3,0.57175
+F,variance 8.0,100,1 to 3,0.51655
+F,skewness 8.0,100,1 and 2,0.45609999999999995
+F,skewness 8.0,100,2 and 3,0.5588
+F,skewness 8.0,100,1 to 3,0.51635
+F,skewness 8.0,100,1 and 2,0.48355
+F,skewness 8.0,100,2 and 3,0.50115
+F,skewness 8.0,100,1 to 3,0.45275
+F,skewness 8.0,100,1 and 2,0.5084
+F,skewness 8.0,100,2 and 3,0.50885
+F,skewness 8.0,100,1 to 3,0.5184
+F,skewness 8.0,100,1 and 2,0.47215
+F,skewness 8.0,100,2 and 3,0.4183
+F,skewness 8.0,100,1 to 3,0.5378
+F,skewness 8.0,100,1 and 2,0.5162
+F,skewness 8.0,100,2 and 3,0.53105
+F,skewness 8.0,100,1 to 3,0.52075
+F,skewness 8.0,100,1 and 2,0.5292
+F,skewness 8.0,100,2 and 3,0.44325
+F,skewness 8.0,100,1 to 3,0.5216999999999999
+F,skewness 8.0,100,1 and 2,0.5025
+F,skewness 8.0,100,2 and 3,0.519
+F,skewness 8.0,100,1 to 3,0.5225
+F,skewness 8.0,100,1 and 2,0.5224500000000001
+F,skewness 8.0,100,2 and 3,0.52315
+F,skewness 8.0,100,1 to 3,0.45
+F,skewness 8.0,100,1 and 2,0.5149
+F,skewness 8.0,100,2 and 3,0.43845
+F,skewness 8.0,100,1 to 3,0.4455
+F,skewness 8.0,100,1 and 2,0.5367500000000001
+F,skewness 8.0,100,2 and 3,0.4195
+F,skewness 8.0,100,1 to 3,0.5539
+F,dependence 8.0,100,1 and 2,0.50465
+F,dependence 8.0,100,2 and 3,0.66385
+F,dependence 8.0,100,1 to 3,0.6654
+F,dependence 8.0,100,1 and 2,0.61315
+F,dependence 8.0,100,2 and 3,0.6598499999999999
+F,dependence 8.0,100,1 to 3,0.596
+F,dependence 8.0,100,1 and 2,0.6872999999999999
+F,dependence 8.0,100,2 and 3,0.8161499999999999
+F,dependence 8.0,100,1 to 3,0.776
+F,dependence 8.0,100,1 and 2,0.4689
+F,dependence 8.0,100,2 and 3,0.55
+F,dependence 8.0,100,1 to 3,0.532
+F,dependence 8.0,100,1 and 2,0.61485
+F,dependence 8.0,100,2 and 3,0.6612
+F,dependence 8.0,100,1 to 3,0.60705
+F,dependence 8.0,100,1 and 2,0.46840000000000004
+F,dependence 8.0,100,2 and 3,0.7273
+F,dependence 8.0,100,1 to 3,0.63095
+F,dependence 8.0,100,1 and 2,0.4803
+F,dependence 8.0,100,2 and 3,0.575
+F,dependence 8.0,100,1 to 3,0.50725
+F,dependence 8.0,100,1 and 2,0.6286
+F,dependence 8.0,100,2 and 3,0.7492000000000001
+F,dependence 8.0,100,1 to 3,0.69165
+F,dependence 8.0,100,1 and 2,0.47350000000000003
+F,dependence 8.0,100,2 and 3,0.60025
+F,dependence 8.0,100,1 to 3,0.5247
+F,dependence 8.0,100,1 and 2,0.58755
+F,dependence 8.0,100,2 and 3,0.8156500000000001
+F,dependence 8.0,100,1 to 3,0.79335
+U,cell cycle,2000,1 and 2,0.6486111111111111
+U,cell cycle,2000,2 and 3,0.5704861111111111
+U,cell cycle,2000,1 to 3,0.7138888888888889
+U,time course,500,1 and 2,0.7596199524940618
+U,time course,500,2 and 3,0.8505938242280285
+U,time course,500,1 to 3,0.8394299287410927
+U,ORL,1024,1 and 2,0.19125
+U,ORL,1024,2 and 3,0.179
+U,ORL,1024,1 to 3,0.2425
+U,texts,8266,1 and 2,0.37033898305084745
+U,texts,8266,2 and 3,0.4576271186440678
+U,texts,8266,1 to 3,0.37203389830508476
+U,COIL20,1024,1 and 2,0.5415277777777778
+U,COIL20,1024,2 and 3,0.630625
+U,COIL20,1024,1 to 3,0.7420138888888889
+U,digits,633,1 and 2,0.28595
+U,digits,633,2 and 3,0.35675
+U,digits,633,1 to 3,0.3946
+U,fashion,783,1 and 2,0.3271
+U,fashion,783,2 and 3,0.448
+U,fashion,783,1 to 3,0.46535

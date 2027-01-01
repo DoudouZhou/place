@@ -1,0 +1,400 @@
+kind,i,source,name,n,p,method,setting,default,same,d,seconds,seconds_all,item
+U,0,U,cell cycle,288,2000,PCA,"standardized, 1",False,0.465625,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 2",False,0.5881944444444445,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 3",False,0.6534722222222222,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 5",False,0.6611111111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 10",False,0.6670138888888889,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 20",False,0.7576388888888889,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, 50",False,0.6510416666666666,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Euclidean distance,standardized,True,0.3885416666666667,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"standardized, 5",False,0.6649305555555556,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"standardized, 5",False,0.6277777777777778,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"standardized, 15",False,0.6763888888888889,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"standardized, 15",True,0.6329861111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"standardized, 30",True,0.7118055555555556,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"standardized, 30",False,0.6465277777777778,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"standardized, 50",False,0.7524305555555556,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"standardized, 50",False,0.61875,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 1",False,0.4663194444444444,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 2",False,0.5722222222222222,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 3",False,0.665625,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 5",False,0.6663194444444445,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 10",False,0.6739583333333333,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 20",False,0.775,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"original, 50",False,0.6881944444444444,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Euclidean distance,original,False,0.4201388888888889,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"original, 5",False,0.6642361111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"original, 5",False,0.6795138888888889,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"original, 15",False,0.6864583333333333,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"original, 15",False,0.6788194444444444,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"original, 30",False,0.7180555555555556,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"original, 30",False,0.6579861111111112,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,t-SNE,"original, 50",False,0.7409722222222223,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,UMAP,"original, 50",False,0.6708333333333333,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,PCA,"standardized, parallel analysis",True,0.7628472222222222,19.0,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Manhattan distance,standardized,True,0.4534722222222222,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"MDS, Manhattan","standardized, 2",True,0.5892361111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"MDS, Manhattan","standardized, 3",False,0.6027777777777777,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"MDS, Manhattan","standardized, 5",False,0.7204861111111112,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"MDS, Manhattan","standardized, 10",False,0.8006944444444445,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"MDS, Manhattan","standardized, 20",False,0.7538194444444445,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"t-SNE, Manhattan","standardized, 5",False,0.5347222222222222,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"UMAP, Manhattan","standardized, 5",False,0.4986111111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"t-SNE, Manhattan","standardized, 15",False,0.5552083333333333,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"UMAP, Manhattan","standardized, 15",True,0.5184027777777778,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"t-SNE, Manhattan","standardized, 30",True,0.6222222222222222,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"UMAP, Manhattan","standardized, 30",False,0.5246527777777777,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"t-SNE, Manhattan","standardized, 50",False,0.6517361111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,"UMAP, Manhattan","standardized, 50",False,0.5291666666666667,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.5704861111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.5840277777777778,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.7447916666666666,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.5704861111111111,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.5885416666666666,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.7395833333333334,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.5690972222222223,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.5920138888888888,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.73125,,,25.99142479896545,0
+U,0,U,cell cycle,288,2000,Meta-visualization,standardized,True,0.7177083333333333,,24.77210259437561,25.99142479896545,0
+U,1,U,time course,421,500,PCA,"standardized, 1",False,0.7163895486935867,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 2",False,0.8216152019002375,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 3",False,0.861520190023753,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 5",False,0.8912114014251782,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 10",False,0.8983372921615201,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 20",False,0.91187648456057,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, 50",False,0.9102137767220904,,,35.275850772857666,1
+U,1,U,time course,421,500,Euclidean distance,standardized,True,0.9078384798099762,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"standardized, 5",False,0.9185273159144892,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"standardized, 5",False,0.9377672209026128,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"standardized, 15",False,0.9330166270783848,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"standardized, 15",True,0.9363420427553444,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"standardized, 30",True,0.9332541567695962,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"standardized, 30",False,0.9375296912114014,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"standardized, 50",False,0.9299287410926366,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"standardized, 50",False,0.9332541567695962,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 1",False,0.7372921615201901,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 2",False,0.7817102137767221,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 3",False,0.861520190023753,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 5",False,0.8726840855106889,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 10",False,0.8762470308788599,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 20",False,0.8980997624703088,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"original, 50",False,0.8957244655581947,,,35.275850772857666,1
+U,1,U,time course,421,500,Euclidean distance,original,False,0.8959619952494062,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"original, 5",False,0.9073634204275536,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"original, 5",False,0.9133016627078384,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"original, 15",False,0.923040380047506,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"original, 15",False,0.9216152019002376,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"original, 30",False,0.91353919239905,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"original, 30",False,0.9282660332541568,,,35.275850772857666,1
+U,1,U,time course,421,500,t-SNE,"original, 50",False,0.9197149643705465,,,35.275850772857666,1
+U,1,U,time course,421,500,UMAP,"original, 50",False,0.9270783847980998,,,35.275850772857666,1
+U,1,U,time course,421,500,PCA,"standardized, parallel analysis",True,0.9109263657957244,17.0,,35.275850772857666,1
+U,1,U,time course,421,500,Manhattan distance,standardized,True,0.9173396674584324,,,35.275850772857666,1
+U,1,U,time course,421,500,"MDS, Manhattan","standardized, 2",True,0.831353919239905,,,35.275850772857666,1
+U,1,U,time course,421,500,"MDS, Manhattan","standardized, 3",False,0.873396674584323,,,35.275850772857666,1
+U,1,U,time course,421,500,"MDS, Manhattan","standardized, 5",False,0.8931116389548693,,,35.275850772857666,1
+U,1,U,time course,421,500,"MDS, Manhattan","standardized, 10",False,0.9026128266033254,,,35.275850772857666,1
+U,1,U,time course,421,500,"MDS, Manhattan","standardized, 20",False,0.913064133016627,,,35.275850772857666,1
+U,1,U,time course,421,500,"t-SNE, Manhattan","standardized, 5",False,0.9223277909738716,,,35.275850772857666,1
+U,1,U,time course,421,500,"UMAP, Manhattan","standardized, 5",False,0.919477434679335,,,35.275850772857666,1
+U,1,U,time course,421,500,"t-SNE, Manhattan","standardized, 15",False,0.930166270783848,,,35.275850772857666,1
+U,1,U,time course,421,500,"UMAP, Manhattan","standardized, 15",True,0.936579572446556,,,35.275850772857666,1
+U,1,U,time course,421,500,"t-SNE, Manhattan","standardized, 30",True,0.9327790973871734,,,35.275850772857666,1
+U,1,U,time course,421,500,"UMAP, Manhattan","standardized, 30",False,0.9425178147268408,,,35.275850772857666,1
+U,1,U,time course,421,500,"t-SNE, Manhattan","standardized, 50",False,0.9327790973871734,,,35.275850772857666,1
+U,1,U,time course,421,500,"UMAP, Manhattan","standardized, 50",False,0.9261282660332542,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.8510688836104513,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.8909738717339667,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.9092636579572446,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.8505938242280285,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.895249406175772,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.907125890736342,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.8496437054631829,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.8995249406175772,,,35.275850772857666,1
+U,1,U,time course,421,500,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.9090261282660332,,,35.275850772857666,1
+U,1,U,time course,421,500,Meta-visualization,standardized,True,0.9330166270783848,,35.27164363861084,35.275850772857666,1
+U,2,U,ORL,400,1024,PCA,"standardized, 1",False,0.12825,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 2",False,0.18225,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 3",False,0.25675,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 5",False,0.3395,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 10",False,0.43025,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 20",False,0.48125,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, 50",False,0.5105,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Euclidean distance,standardized,True,0.49225,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"standardized, 5",False,0.5685,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"standardized, 5",False,0.566,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"standardized, 15",False,0.568,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"standardized, 15",True,0.5055,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"standardized, 30",True,0.54275,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"standardized, 30",False,0.47925,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"standardized, 50",False,0.50225,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"standardized, 50",False,0.44425,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 1",False,0.1265,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 2",False,0.163,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 3",False,0.245,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 5",False,0.32675,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 10",False,0.42125,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 20",False,0.4855,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"original, 50",False,0.50675,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Euclidean distance,original,False,0.4865,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"original, 5",False,0.58775,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"original, 5",False,0.56525,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"original, 15",False,0.54725,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"original, 15",False,0.4975,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"original, 30",False,0.49925,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"original, 30",False,0.4665,,,38.66526246070862,2
+U,2,U,ORL,400,1024,t-SNE,"original, 50",False,0.4815,,,38.66526246070862,2
+U,2,U,ORL,400,1024,UMAP,"original, 50",False,0.42275,,,38.66526246070862,2
+U,2,U,ORL,400,1024,PCA,"standardized, parallel analysis",True,0.495,25.0,,38.66526246070862,2
+U,2,U,ORL,400,1024,Manhattan distance,standardized,True,0.498,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"MDS, Manhattan","standardized, 2",True,0.192,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"MDS, Manhattan","standardized, 3",False,0.26625,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"MDS, Manhattan","standardized, 5",False,0.34225,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"MDS, Manhattan","standardized, 10",False,0.424,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"MDS, Manhattan","standardized, 20",False,0.4765,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"t-SNE, Manhattan","standardized, 5",False,0.571,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"UMAP, Manhattan","standardized, 5",False,0.5395,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"t-SNE, Manhattan","standardized, 15",False,0.524,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"UMAP, Manhattan","standardized, 15",True,0.5175,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"t-SNE, Manhattan","standardized, 30",True,0.49825,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"UMAP, Manhattan","standardized, 30",False,0.4775,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"t-SNE, Manhattan","standardized, 50",False,0.46375,,,38.66526246070862,2
+U,2,U,ORL,400,1024,"UMAP, Manhattan","standardized, 50",False,0.4265,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.1705,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.2715,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.376,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.179,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.2745,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.36725,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.1865,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.2885,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.358,,,38.66526246070862,2
+U,2,U,ORL,400,1024,Meta-visualization,standardized,True,0.431,,38.65601706504822,38.66526246070862,2
+U,3,U,texts,590,8266,PCA,"standardized, 1",False,0.303728813559322,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 2",False,0.4213559322033898,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 3",False,0.4269491525423728,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 5",False,0.4416949152542372,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 10",False,0.4606779661016949,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 20",False,0.4703389830508475,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, 50",False,0.5603389830508475,,,148.05395078659058,3
+U,3,U,texts,590,8266,Euclidean distance,standardized,True,0.2554237288135593,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"standardized, 5",False,0.5416949152542373,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"standardized, 5",False,0.5274576271186441,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"standardized, 15",False,0.558135593220339,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"standardized, 15",True,0.5510169491525424,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"standardized, 30",True,0.5720338983050848,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"standardized, 30",False,0.5433898305084746,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"standardized, 50",False,0.5933898305084746,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"standardized, 50",False,0.5393220338983051,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 1",False,0.3320338983050847,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 2",False,0.3779661016949152,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 3",False,0.4088135593220339,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 5",False,0.4896610169491525,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 10",False,0.5461016949152543,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 20",False,0.6064406779661017,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"original, 50",False,0.6161016949152542,,,148.05395078659058,3
+U,3,U,texts,590,8266,Euclidean distance,original,False,0.3616949152542373,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"original, 5",False,0.6291525423728813,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"original, 5",False,0.6179661016949153,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"original, 15",False,0.6330508474576271,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"original, 15",False,0.633728813559322,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"original, 30",False,0.6396610169491526,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"original, 30",False,0.6120338983050847,,,148.05395078659058,3
+U,3,U,texts,590,8266,t-SNE,"original, 50",False,0.6311864406779661,,,148.05395078659058,3
+U,3,U,texts,590,8266,UMAP,"original, 50",False,0.5950847457627119,,,148.05395078659058,3
+U,3,U,texts,590,8266,PCA,"standardized, parallel analysis",True,0.4969491525423729,173.0,,148.05395078659058,3
+U,3,U,texts,590,8266,Manhattan distance,standardized,True,0.2557627118644068,,,148.05395078659058,3
+U,3,U,texts,590,8266,"MDS, Manhattan","standardized, 2",True,0.4447457627118644,,,148.05395078659058,3
+U,3,U,texts,590,8266,"MDS, Manhattan","standardized, 3",False,0.4666101694915254,,,148.05395078659058,3
+U,3,U,texts,590,8266,"MDS, Manhattan","standardized, 5",False,0.4991525423728813,,,148.05395078659058,3
+U,3,U,texts,590,8266,"MDS, Manhattan","standardized, 10",False,0.4933898305084745,,,148.05395078659058,3
+U,3,U,texts,590,8266,"MDS, Manhattan","standardized, 20",False,0.5,,,148.05395078659058,3
+U,3,U,texts,590,8266,"t-SNE, Manhattan","standardized, 5",False,0.2774576271186441,,,148.05395078659058,3
+U,3,U,texts,590,8266,"UMAP, Manhattan","standardized, 5",False,0.6955932203389831,,,148.05395078659058,3
+U,3,U,texts,590,8266,"t-SNE, Manhattan","standardized, 15",False,0.265593220338983,,,148.05395078659058,3
+U,3,U,texts,590,8266,"UMAP, Manhattan","standardized, 15",True,0.5510169491525424,,,148.05395078659058,3
+U,3,U,texts,590,8266,"t-SNE, Manhattan","standardized, 30",True,0.3689830508474576,,,148.05395078659058,3
+U,3,U,texts,590,8266,"UMAP, Manhattan","standardized, 30",False,0.5094915254237288,,,148.05395078659058,3
+U,3,U,texts,590,8266,"t-SNE, Manhattan","standardized, 50",False,0.3374576271186441,,,148.05395078659058,3
+U,3,U,texts,590,8266,"UMAP, Manhattan","standardized, 50",False,0.4913559322033898,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.5589830508474576,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.818135593220339,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.8671186440677966,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.4576271186440678,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.6179661016949153,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.6791525423728814,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.4161016949152542,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.4894915254237288,,,148.05395078659058,3
+U,3,U,texts,590,8266,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.5064406779661017,,,148.05395078659058,3
+U,3,U,texts,590,8266,Meta-visualization,standardized,True,0.5754237288135593,,147.00728797912598,148.05395078659058,3
+U,4,U,COIL20,1440,1024,PCA,"standardized, 1",False,0.2690972222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 2",False,0.6353472222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 3",False,0.7995138888888889,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 5",False,0.8579861111111111,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 10",False,0.8988888888888888,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 20",False,0.9271527777777778,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, 50",False,0.9225,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Euclidean distance,standardized,True,0.9033333333333332,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"standardized, 5",False,0.9764583333333332,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"standardized, 5",False,0.9567361111111112,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"standardized, 15",False,0.9482638888888888,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"standardized, 15",True,0.8772222222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"standardized, 30",True,0.9091666666666668,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"standardized, 30",False,0.8490277777777778,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"standardized, 50",False,0.8995833333333333,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"standardized, 50",False,0.846875,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 1",False,0.2497222222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 2",False,0.6445833333333333,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 3",False,0.826875,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 5",False,0.8796527777777777,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 10",False,0.9079861111111112,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 20",False,0.9291666666666668,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"original, 50",False,0.9259027777777776,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Euclidean distance,original,False,0.9092361111111112,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"original, 5",False,0.9969444444444444,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"original, 5",False,0.9857638888888888,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"original, 15",False,0.9540277777777778,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"original, 15",False,0.879375,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"original, 30",False,0.9159027777777776,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"original, 30",False,0.8476388888888889,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,t-SNE,"original, 50",False,0.9059027777777776,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,UMAP,"original, 50",False,0.8517361111111111,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,PCA,"standardized, parallel analysis",True,0.925625,38.0,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Manhattan distance,standardized,True,0.9263194444444444,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"MDS, Manhattan","standardized, 2",True,0.6314583333333333,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"MDS, Manhattan","standardized, 3",False,0.8385416666666666,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"MDS, Manhattan","standardized, 5",False,0.8728472222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"MDS, Manhattan","standardized, 10",False,0.9209027777777776,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"MDS, Manhattan","standardized, 20",False,0.9347916666666668,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"t-SNE, Manhattan","standardized, 5",False,0.9938194444444444,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"UMAP, Manhattan","standardized, 5",False,0.9690972222222224,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"t-SNE, Manhattan","standardized, 15",False,0.9475,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"UMAP, Manhattan","standardized, 15",True,0.8729166666666667,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"t-SNE, Manhattan","standardized, 30",True,0.9216666666666666,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"UMAP, Manhattan","standardized, 30",False,0.8641666666666666,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"t-SNE, Manhattan","standardized, 50",False,0.911875,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,"UMAP, Manhattan","standardized, 50",False,0.8672222222222222,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.6020833333333333,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.8263194444444445,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.8511805555555556,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.630625,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.8361111111111111,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.8543055555555555,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.6332638888888888,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.8465277777777778,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.8591666666666666,,,148.18203687667847,4
+U,4,U,COIL20,1440,1024,Meta-visualization,standardized,True,0.8896527777777777,,148.09973883628845,148.18203687667847,4
+U,5,U,digits,2000,633,PCA,"standardized, 1",False,0.2347,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 2",False,0.34735,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 3",False,0.43325,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 5",False,0.6109,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 10",False,0.753,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 20",False,0.796,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, 50",False,0.8073,,,231.67741203308103,5
+U,5,U,digits,2000,633,Euclidean distance,standardized,True,0.76925,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"standardized, 5",False,0.82425,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"standardized, 5",False,0.83215,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"standardized, 15",False,0.82725,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"standardized, 15",True,0.81255,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"standardized, 30",True,0.82405,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"standardized, 30",False,0.7978,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"standardized, 50",False,0.8157,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"standardized, 50",False,0.7844,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 1",False,0.256,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 2",False,0.37765,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 3",False,0.433,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 5",False,0.61125,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 10",False,0.77985,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 20",False,0.84825,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"original, 50",False,0.84635,,,231.67741203308103,5
+U,5,U,digits,2000,633,Euclidean distance,original,False,0.8297,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"original, 5",False,0.87175,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"original, 5",False,0.8676,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"original, 15",False,0.8746,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"original, 15",False,0.8683,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"original, 30",False,0.86415,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"original, 30",False,0.84705,,,231.67741203308103,5
+U,5,U,digits,2000,633,t-SNE,"original, 50",False,0.8628,,,231.67741203308103,5
+U,5,U,digits,2000,633,UMAP,"original, 50",False,0.80415,,,231.67741203308103,5
+U,5,U,digits,2000,633,PCA,"standardized, parallel analysis",True,0.79775,85.0,,231.67741203308103,5
+U,5,U,digits,2000,633,Manhattan distance,standardized,True,0.78785,,,231.67741203308103,5
+U,5,U,digits,2000,633,"MDS, Manhattan","standardized, 2",True,0.38495,,,231.67741203308103,5
+U,5,U,digits,2000,633,"MDS, Manhattan","standardized, 3",False,0.42675,,,231.67741203308103,5
+U,5,U,digits,2000,633,"MDS, Manhattan","standardized, 5",False,0.6176,,,231.67741203308103,5
+U,5,U,digits,2000,633,"MDS, Manhattan","standardized, 10",False,0.79085,,,231.67741203308103,5
+U,5,U,digits,2000,633,"MDS, Manhattan","standardized, 20",False,0.8268,,,231.67741203308103,5
+U,5,U,digits,2000,633,"t-SNE, Manhattan","standardized, 5",False,0.81545,,,231.67741203308103,5
+U,5,U,digits,2000,633,"UMAP, Manhattan","standardized, 5",False,0.828,,,231.67741203308103,5
+U,5,U,digits,2000,633,"t-SNE, Manhattan","standardized, 15",False,0.82045,,,231.67741203308103,5
+U,5,U,digits,2000,633,"UMAP, Manhattan","standardized, 15",True,0.8202,,,231.67741203308103,5
+U,5,U,digits,2000,633,"t-SNE, Manhattan","standardized, 30",True,0.82365,,,231.67741203308103,5
+U,5,U,digits,2000,633,"UMAP, Manhattan","standardized, 30",False,0.8035,,,231.67741203308103,5
+U,5,U,digits,2000,633,"t-SNE, Manhattan","standardized, 50",False,0.8134,,,231.67741203308103,5
+U,5,U,digits,2000,633,"UMAP, Manhattan","standardized, 50",False,0.8,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.3556,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.5042,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.6963,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.35675,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.4974,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.7062,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.3619,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.50085,,,231.67741203308103,5
+U,5,U,digits,2000,633,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.71585,,,231.67741203308103,5
+U,5,U,digits,2000,633,Meta-visualization,standardized,True,0.7658,,231.40935850143435,231.67741203308103,5
+U,6,U,fashion,2000,783,PCA,"standardized, 1",False,0.2271,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 2",False,0.4337,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 3",False,0.5116,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 5",False,0.6,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 10",False,0.6464,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 20",False,0.6803,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, 50",False,0.69125,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Euclidean distance,standardized,True,0.68095,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"standardized, 5",False,0.6703,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"standardized, 5",False,0.6631,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"standardized, 15",False,0.6733,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"standardized, 15",True,0.6607,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"standardized, 30",True,0.67255,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"standardized, 30",False,0.65375,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"standardized, 50",False,0.6709,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"standardized, 50",False,0.6458,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 1",False,0.2282,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 2",False,0.4379,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 3",False,0.5187,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 5",False,0.5985,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 10",False,0.65745,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 20",False,0.68305,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"original, 50",False,0.6932,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Euclidean distance,original,False,0.6821,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"original, 5",False,0.6793,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"original, 5",False,0.6597,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"original, 15",False,0.6802,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"original, 15",False,0.65945,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"original, 30",False,0.6731,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"original, 30",False,0.6517,,,224.80769443511963,6
+U,6,U,fashion,2000,783,t-SNE,"original, 50",False,0.6661,,,224.80769443511963,6
+U,6,U,fashion,2000,783,UMAP,"original, 50",False,0.646,,,224.80769443511963,6
+U,6,U,fashion,2000,783,PCA,"standardized, parallel analysis",True,0.6889,41.0,,224.80769443511963,6
+U,6,U,fashion,2000,783,Manhattan distance,standardized,True,0.6912,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"MDS, Manhattan","standardized, 2",True,0.43995,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"MDS, Manhattan","standardized, 3",False,0.5073,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"MDS, Manhattan","standardized, 5",False,0.6024,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"MDS, Manhattan","standardized, 10",False,0.64465,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"MDS, Manhattan","standardized, 20",False,0.67885,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"t-SNE, Manhattan","standardized, 5",False,0.6745,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"UMAP, Manhattan","standardized, 5",False,0.659,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"t-SNE, Manhattan","standardized, 15",False,0.67285,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"UMAP, Manhattan","standardized, 15",True,0.6483,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"t-SNE, Manhattan","standardized, 30",True,0.66925,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"UMAP, Manhattan","standardized, 30",False,0.6409,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"t-SNE, Manhattan","standardized, 50",False,0.66485,,,224.80769443511963,6
+U,6,U,fashion,2000,783,"UMAP, Manhattan","standardized, 50",False,0.6396,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 3",False,0.4438,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 5",False,0.5723,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.25, eigenvectors 2 to 10",False,0.6332,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 3",True,0.448,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 5",False,0.57695,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.5, eigenvectors 2 to 10",False,0.6256,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 3",False,0.4472,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 5",False,0.57845,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Kernel-spectral embedding,"standardized, 0.75, eigenvectors 2 to 10",False,0.62515,,,224.80769443511963,6
+U,6,U,fashion,2000,783,Meta-visualization,standardized,True,0.636,,224.7287528514862,224.80769443511963,6

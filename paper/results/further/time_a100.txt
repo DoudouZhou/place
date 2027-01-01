@@ -1,0 +1,12 @@
+Wall-clock seconds on one NVIDIA A100-PCIE-40GB (PyTorch 2.8.0, CUDA 12.8), 30 Dec 2026, 10:43 to 10:47. Program: times_gpu_visualization.py, the same operations as place_torch.py, random parameters.
+n p coordinates_network visualization peak_memory_GB
+300 100 0.035 0.473 0.28
+900 100 0.23 0.478 2.26
+1000 1000 0.536 0.479 3.37
+1000 10000 4.655 0.48 3.37
+2000 100 0.683 0.802 3.37
+5000 100 2.057 4.526 3.37
+10000 100 4.374 17.825 6.06
+10000 1000 10.379 17.822 6.06
+Seconds of the package beside the network (sorting, standardizing, combining the parts), one core of the processor in the cloud:
+300 100 0.00 | 900 100 0.02 | 1000 1000 0.07 | 1000 10000 0.89 | 2000 100 0.16 | 5000 100 0.74 | 10000 100 2.74 | 10000 1000 4.67

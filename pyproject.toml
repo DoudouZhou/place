@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "place-dr"
+version = "1.0.0"
+description = "PLACE: a foundation model for dimension reduction"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Doudou Zhou", email = "ddzhou@nus.edu.sg" }]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+fast = ["numba"]
+gpu = ["torch"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+place_dr = ["place.npz"]

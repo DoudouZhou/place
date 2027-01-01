@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try PLACE with your data</title>
+<meta name="description" content="PLACE, a foundation model for dimension reduction, in the browser: choose a CSV file, and it computes coordinates and a visualization and decides how many dimensions are needed.">
+<style>
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/atkinson-hyperlegible-next-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--ground:#fff;--ink:#000;--quiet:#55595f;--rule:#c9cdd2;--link:#1f4e9e;--field:#f3f5f7;--pick:#30123b;--on-pick:#fff;--own:#c2222e;--dot:#4a6fa5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--ground:#17191c;--ink:#f4f5f6;--quiet:#aeb4bb;--rule:#43484e;--link:#9dbdf2;--field:#22262a;--pick:#e6d9ec;--on-pick:#17191c;--own:#ff7a80;--dot:#8fb0e0}}
+:root[data-theme=dark]{color-scheme:dark;--ground:#17191c;--ink:#f4f5f6;--quiet:#aeb4bb;--rule:#43484e;--link:#9dbdf2;--field:#22262a;--pick:#e6d9ec;--on-pick:#17191c;--own:#ff7a80;--dot:#8fb0e0}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.55 "Atkinson Hyperlegible Next",Verdana,sans-serif}
+.page{max-width:68rem;margin:0 auto;padding:0 1.5rem 5rem}
+a{color:var(--link);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;padding:1.5rem 0 0}
+h1{font-size:clamp(2.1rem,5.2vw,3.25rem);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:2.25rem 0 .9rem;text-wrap:balance}
+p{margin:0 0 1rem;max-width:41rem}
+.lead{font-size:1.3rem;line-height:1.45;max-width:36em}
+fieldset{border:0;margin:1.75rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+legend{float:left;padding:0 .8rem 0 0;color:var(--quiet)}
+fieldset label{position:relative}
+fieldset input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+fieldset span{display:block;padding:.5rem .9rem;border:1px solid var(--rule);background:var(--ground)}
+fieldset input:hover+span{border-color:var(--ink)}
+fieldset input:checked+span{background:var(--pick);border-color:var(--pick);color:var(--on-pick)}
+fieldset input:focus-visible+span{outline:3px solid var(--link);outline-offset:2px}
+.drop{border:2px dashed var(--rule);padding:1.4rem 1.25rem;margin:0 0 1rem;max-width:52rem}.drop.over{border-color:var(--link);background:var(--field)}
+.drop p{margin:.7rem 0 0;color:var(--quiet);font-size:1rem}
+input[type=file]{font:inherit;font-size:1rem;max-width:100%}
+.line{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;min-height:2.9rem;margin:0 0 .4rem}
+.line p{margin:0}
+select,button{font:inherit;font-size:1rem;min-height:2.75rem;padding:0 .9rem;border:1px solid var(--rule);background:var(--ground);color:var(--ink);max-width:100%}
+button{background:var(--pick);color:var(--on-pick);border-color:var(--pick);cursor:pointer}button:disabled{opacity:.45;cursor:default}
+progress{display:block;width:100%;height:.5rem;accent-color:var(--own);margin:0 0 .9rem}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem .9rem}
+.panels canvas{display:block;width:100%;aspect-ratio:1/1;border:1px solid var(--rule)}
+.panels .own canvas{border:2px solid var(--own)}.panels .own b{color:var(--own);font-weight:600}
+.panels p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .75rem;margin:.3rem 0 0;font-size:1rem;line-height:1.35}
+.panels b{font-weight:400}.panels span{color:var(--quiet)}
+.result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:1.5rem 3rem;margin:2.25rem 0 0;align-items:center}
+dl{margin:0}dd{flex:none}dl div{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-top:1px solid var(--rule)}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--quiet);font-size:13px}
+.note{color:var(--quiet);font-size:1rem;margin-top:1.5rem;max-width:46rem}
+[hidden]{display:none!important}
+@media (max-width:46rem){legend{float:none;width:100%}.panels{grid-template-columns:repeat(2,minmax(0,1fr))}.panels .own{grid-column:1/-1}.result{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="page">
+<nav aria-label="Links">
+<a href="index.html">Project page</a>
+<a href="https://arxiv.org/abs/2612.48748">Paper</a>
+<a href="https://github.com/DoudouZhou/place">Code</a>
+</nav>
+<h1>Try PLACE with your data</h1>
+<p class="lead">PLACE computes coordinates and a visualization and decides how many dimensions are needed. There is nothing to set. The calculation runs in your browser, and your data stay on your computer.</p>
+
+<fieldset id="which"><legend>Data</legend></fieldset>
+<div class="drop" id="drop" hidden>
+<input type="file" id="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values" aria-label="Choose a CSV file">
+<p>Choose a CSV file with one observation per line, or drop it here. The first line can contain the names of the variables. Missing values are imputed by the median, and columns with text are used only for the colors. A variable that you choose for the colors is not used for the coordinates.</p>
+</div>
+<div class="line"><p id="about" aria-live="polite"></p><p id="left" aria-hidden="true"></p><label id="colors" hidden>Color <select id="color"></select></label></div>
+<progress id="bar" max="1" value="0" aria-label="Progress"></progress>
+
+<div class="panels" id="panels"></div>
+<div class="result" id="result" hidden>
+<dl>
+<div><dt>Number of dimensions, chosen by PLACE</dt><dd id="d"></dd></div>
+<div><dt>Proportion of the positions that is recovered</dt><dd id="recovered"></dd></div>
+<div><dt>Computing time</dt><dd id="time"></dd></div>
+</dl>
+<div id="curve"></div>
+</div>
+<p style="margin-top:1.5rem"><button id="save" type="button" disabled>Download the coordinates</button></p>
+<p class="note" id="note"></p>
+</div>
+
+<script type="module">
+const get = id => document.getElementById(id), WORD = "ViUq9z37OBkCZoL+eSjCBphptxGi9gT6fcAuCoMJwQJf8tQEboyvE1jixely82Xzc9Jo6ZFekvlz3YTwLHCn6awSqubS1djvE8kJCt7AuwKKAd32wu+f6+X76RUMLkP2vYlS8upKxBTyB+sGonqrGeDugPACc/IW7WFB6ztwohYQjyD6+M3U6iMAPQ9vjEAJJAELEm1iyfI9aWvwIyo2Ei3CmBEpqlwDz5l7+kpa7As1Kdr9VCxT+JioEf5HkaoKkxBX6czBnhQrYCH2yNW56AmmuQwCK/IIMWImAjx09O4Zvtb59OIQ5+yhlBl0ynT8KRge8YTDgf8wQgoUdBADAvnDNQLOk/cCrabAFOL6HgpfWYbmj9HU7LJY6usrePkBjz3o5aywogfTJWYBAmbG7yBGJhFOKLoD0z5FGKFjSQu9Xz8Wvw/f7FrJIwXO7lX6aI5u/gHOuedNy3bsIQub+vTvD/aCFbXyIxAq/waN7vsqXBUC0y5NEW3zywu5RgwZl3s/Ev2qagBgj1EaAaZR/y97vuajaFvrtz3pEgFtWAVPd7EQ7nl37aIELQyG9B0A3AYEGlCNnhjSXrXqkQ2H75CUUur2bc7/AH0H7HnyEPnLi2kEoUEo5sxfEvAo21rsjIuSDGwTqe85+R0SmpXw9B4GAgVYWhcHFKHHFB2ecv2XB8wQmz/G6wljgP+xL0rsP+vQ7rRt7ufRZCAFKK3aBGMnZvUDPq7uQkjl7REHjvmpKdAMJaAGEurCafypkMvuIJU1Fu7F0+51vvINOsfGE4+RiealljwZVF0GEmExBhCJEjH1dxSC6byXKRKxnZ0Y0qzxC9O+wRYtdPr9kb9u/BcwGRRZikP9617qBRFhkQ+BwUAOeIzk8Z2pJQbMCvsMu0oQ8H+jvgJIypr4TGOQ9e0NYvUELqkXdW0NGFh3suoADTgJ+zlm63YFoRRXYNsZZ/9y8m53jhXOLe/8m84R794uUAqbW0PucMiB5t/27xPyBJr0cuzq6XvDzPgKoFz7Jlss6vL3Mf5QNzHwqxeM5po2VhLowMvptKjSC7tm6RLawBAafglL/kQLRhRjj5Xqosb9BhNYyPLDnOwBQzYAGHJ42fwhjb7sGysH9WM1tA8SocH/nyGB+2JZLwKISGDuAcRh8aiVPQ3wa739HnXF5y8QL/DJStrsO5jmAbj9yRLjvvvvHktyD9AyM/FB8xEITGUb+IiK8A+jyCj1mViW9RWLw/WqMhns4f4IFhmT+fmX5nrpJSRgBXIiCApjnjkVfxbI7dkGGfBW+mjxgEdI6iL3TfRz7AHyRNSB7S8xCPTMcZECm6tUFqY/bhu8wpIIVL+M9CWTxRMKlQkH9Ab/Cd6vcQNHZ3oD1yl0A6pldxfApj8E/MfhFyAlpfPmroQQqHRmAsxfa+0zwb3mFMUv50OQgRK1llMEX62KE8wps/J9QmXqjGA6CQLf6ewGY4kXXjGPF6CaghYEb24SuJa2/oYxd/GQOsQUQgLkFBwBYBrTWmTzeZBk8g8OogxzykEA7/mz9VLYqeo6ODHpXo9o8GyUdApKChf4iCv+7+acd/ksqgAS6qK7EKMQfvqROYYYG7MADkhbCBgGDVn9OjA96fvsTOfpNozsPJRr7bMlfva6Jvr4XlxW/hhq3gIWJ7ELFgVED/rKyRa69qEN86yg/YnBJ+/RpbIXqY74FXGTTxn/WhgULfrZ+OAsGQPRWcUOEpSrD2T2NvdUOkzn/m5c7r7HcBALc3ABI5J7B3WZUv+O+OgHnCsLD5kCShbkwCXyTvymBR4kuwwlnG8REoo48aqiLf25Lo35j8pNDZmXuPjma4oVib7P54/zHunLWH0aE3Ti62uRbgQ=";
+const LIBRARY = ["https://cdn.jsdelivr.net/gh/scikit-learn/scikit-learn@1.5.2", "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.5.2"].map(a => a + "/sklearn/datasets/data/");      // the example data sets of scikit-learn, two addresses
+const LIMIT = 500, VALUES = 5e5;
+
+// ---------------------------------------------------------------- example data.  A data set: { columns: [{ name, values, text, known }], color, note, truth }.  A column with known: true contains the truth and is used only for the colors
+function random(seed) {                                                    // uniform (mulberry32 of T. Ettinger, public domain) and normal random numbers with a fixed seed
+  let a = seed >>> 0; const u = () => { a = a + 0x6d2b79f5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  return { u, z: () => Math.sqrt(-2 * Math.log(1 - u())) * Math.cos(2 * Math.PI * u()) };
+}
+const range = n => Array.from({ length: n }, (_, i) => i), named = (X, name = j => "x" + (j + 1)) => X.map((values, j) => ({ name: name(j), values }));
+function groups() {
+  const r = random(7), n = 200, group = range(n).map(i => i < n / 2 ? "group 1" : "group 2");
+  const X = range(100).map(j => group.map(g => r.z() * Math.sqrt((g === "group 1") === (j % 2 === 0) ? 4 / 3 : 2 / 3)));
+  return { columns: [...named(X), { name: "group", values: group, text: true }], color: "group", note: "Two groups of 100 observations. The 100 variables have the same means in both groups. For half of the variables, the variance is twice as large in the first group, and for the other half, it is twice as large in the second group." };
+}
+function word() {
+  const r = random(3), b = new Int16Array(Uint8Array.from(atob(WORD), c => c.charCodeAt(0)).buffer), n = b.length / 2, Z = range(n).map(i => [b[2 * i] / 32000, b[2 * i + 1] / 32000]);
+  const X = range(200).map(j => { const s = r.z(), t = r.z(), m = Z.map(z => s * z[0] + t * z[1]), q = m.reduce((a, v) => a + v, 0) / n, c = Math.sqrt(m.reduce((a, v) => a + (v - q) ** 2, 0) / n); return m.map(v => (j < 15 ? 9 * v / c : 0) + r.z()); });
+  return { columns: [...named(X), { name: "position from left to right", values: Z.map(z => z[0]), known: true }], color: "position from left to right", truth: [Z.map(z => z[0]), Z.map(z => z[1])], note: "The true positions of 350 observations spell the word PLACE. Only 15 of the 200 variables depend on these positions, and the others contain only noise. The panels show the two coordinates of PLACE, the first two principal components, and t-SNE, each rotated to match the true positions." };
+}
+const library = (file, title, note, n) => async () => {
+  let r; for (const a of LIBRARY) { r = await fetch(a + file).catch(() => null); if (r?.ok) break; } if (!r?.ok) throw new Error("load");
+  const text = file.endsWith(".gz") ? await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).text() : await r.text(), L = text.trim().split("\n").map(l => l.split(",")).slice(0, n);
+  const head = file.endsWith(".gz") ? null : L.shift(), p = L[0].length - 1, names = head?.slice(2);
+  return { columns: [...named(range(p).map(j => L.map(l => +l[j]))), { name: title, values: L.map(l => names ? names[+l[p]] : String(+l[p])), text: true }], color: title, note };
+};
+const EXAMPLES = [["A word, 15 informative variables", word], ["Two groups, different variances", groups], ["Digits", library("digits.csv.gz", "digit", "The first 500 images of handwritten digits in scikit-learn, with 64 pixels each. The model has not seen the classes.", 500)],
+  ["Breast cancer", library("breast_cancer.csv", "diagnosis", "The breast cancer data of scikit-learn: 30 measurements for 569 tumors. The model has not seen the diagnosis.")], ["Wine", library("wine_data.csv", "cultivar", "The wine data of scikit-learn: 13 measurements for 178 wines. The model has not seen the cultivars.")], ["Your own data", null]];
+
+// ---------------------------------------------------------------- CSV files
+function parse(text) {
+  text = text.replace(/^\ufeff/, "").replace(/\r\n?/g, "\n"); const top = text.split("\n", 30).filter(l => l.trim() !== "").map(l => l.replace(/"[^"]*"/g, ""));
+  const numbers = q => top.slice(1).reduce((a, l) => a + (l.includes(q) ? l.split(q).filter(s => s.trim() !== "" && !Number.isNaN(Number(q === ";" ? s.replace(",", ".") : s))).length : 0), 0), most = L => L.sort((a, b) => b[0] - a[0])[0];      // the separator with which most values are numbers
+  let sep = most(["\t", ";", ","].map(q => [numbers(q), q])); sep = sep[0] ? sep[1] : most(["\t", ";", ","].map(q => [(top[0] ?? "").split(q).length, q]))[1];
+  const rows = []; let row = [], cell = "", quoted = false;
+  for (let i = 0; i <= text.length; i++) {
+    const c = text[i];
+    if (quoted && c !== undefined) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else quoted = false; } else cell += c; }
+    else if (c === '"' && cell === "") quoted = true;
+    else if (c === sep) { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === undefined) { row.push(cell); cell = ""; if (row.length > 1 || row[0].trim() !== "") rows.push(row); row = []; }
+    else cell += c;
+  }
+  if (quoted) throw Object.assign(new Error("A quotation mark in this file is not closed."), { say: true });
+  const count = new Map(); for (const r of rows) count.set(r.length, (count.get(r.length) ?? 0) + 1); const width = [...count].sort((a, b) => b[1] - a[1])[0][0];
+  if (rows[0].length === width - 1 && rows[0].every(v => v.trim() !== "" && Number.isNaN(Number(v)))) rows[0].unshift("");      // the names of the lines have no name of their own
+  const odd = rows.findIndex(r => r.length < width || r.slice(width).some(v => v.trim() !== "")); if (odd >= 0) throw Object.assign(new Error(`Line ${odd + 1} of the table has ${rows[odd].length === 1 ? "one value" : rows[odd].length + " values"}, but most lines have ${width}.`), { say: true });
+  const missing = s => /^(|na|n\/a|nan|null|none|\?|\.)$/i.test(s), number = s => missing(s) ? NaN : Number(sep === ";" ? s.replace(",", ".") : s), bad = s => !missing(s) && Number.isNaN(number(s));
+  const cells = rows.map(r => range(width).map(j => (r[j] ?? "").trim())), header = cells.length > 1 && cells[0].some((s, j) => bad(s) && !bad(cells[1][j])) || cells[0].every(bad), names = header ? cells.shift() : [];
+  return range(width).map(j => {
+    const s = cells.map(r => r[j]), text = s.some(bad), values = text ? s.map(v => missing(v) ? "missing" : v) : s.map(number), name = names[j] || "column " + (j + 1);
+    return { name, values, text, count: !text && (values.every((v, i) => v === i) || values.every((v, i) => v === i + 1)) };                   // count: numbers of the lines
+  });
+}
+
+// ---------------------------------------------------------------- figures
+// Turbo color map: Copyright 2019 Google LLC, Apache License 2.0, designed by A. Mikhailov, polynomial approximation by R. Du
+const turbo = t => { const p = [[.13572138, 4.6153926, -42.66032258, 132.13108234, -152.94239396, 59.28637943], [.09140261, 2.19418839, 4.84296658, -14.18503333, 4.27729857, 2.82956604], [.1066733, 12.64194608, -60.58204836, 110.36276771, -89.90310912, 27.34824973]]; return "rgb(" + p.map(a => Math.round(255 * Math.min(1, Math.max(0, a.reduceRight((s, k) => s * t + k, 0))))).join(",") + ")"; };
+const TEN = ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2", "#7f7f7f", "#bcbd22", "#17becf"];
+const PANELS = ["PLACE", "PCA", "t-SNE"].map((name, i) => { const d = document.createElement("div"), c = document.createElement("canvas"), p = document.createElement("p"), b = document.createElement("b"), t = document.createElement("span"); if (!i) d.className = "own"; c.setAttribute("role", "img"); b.textContent = name; p.append(b, t); d.append(c, p); get("panels").append(d); return { name, c, t, P: null }; });
+const plot = q => {
+  const c = q.c, k = Math.min(3, devicePixelRatio || 1), w = c.clientWidth; if (!w) return; c.width = c.height = Math.round(w * k); const g = c.getContext("2d"); g.setTransform(k, 0, 0, k, 0, 0); if (!q.P) return;
+  const [x, y] = q.P, lo = a => a.reduce((s, v) => Math.min(s, v), 1e300), hi = a => a.reduce((s, v) => Math.max(s, v), -1e300), a = lo(x), b = hi(x), e = lo(y), f = hi(y), s = (w - 24) / Math.max(b - a, f - e, 1e-12), r = Math.max(1.6, w / 130);
+  for (let i = 0; i < x.length; i++) { g.fillStyle = now.paint[i]; g.beginPath(); g.arc(w / 2 + (x[i] - (a + b) / 2) * s, w / 2 - (y[i] - (e + f) / 2) * s, r, 0, 7); g.fill(); }
+};
+const near = P => range(P[0].length).map(i => { const d = P[0].map((x, j) => (x - P[0][i]) ** 2 + (P[1][j] - P[1][i]) ** 2); return range(d.length).filter(j => j !== i).sort((a, b) => d[a] - d[b]).slice(0, 10); });                // the ten nearest neighbors
+const same = (P, g) => { const L = near(P); return L.reduce((s, l, i) => s + l.filter(j => g[j] === g[i]).length / l.length, 0) / L.length; };
+const common = (P, T) => { const a = near(P), b = near(T); return a.reduce((s, l, i) => s + l.filter(j => b[i].includes(j)).length / l.length, 0) / a.length; };
+function align(P, T) {                                                     // rotation, with or without a reflection, that brings P closest to T
+  const c = a => { const m = a.reduce((s, v) => s + v, 0) / a.length; return Array.from(a, v => v - m); }, [x, y] = P.map(c), [u, v] = T.map(c), d = (a, b) => a.reduce((s, z, i) => s + z * b[i], 0), xu = d(x, u), xv = d(x, v), yu = d(y, u), yv = d(y, v);
+  const one = [xu + yv, xv - yu], two = [xu - yv, xv + yu], flip = Math.hypot(...two) > Math.hypot(...one), [a, b] = flip ? two : one, h = Math.hypot(a, b) || 1, f = flip ? -1 : 1;
+  return [x.map((z, i) => (z * a - f * y[i] * b) / h), x.map((z, i) => (z * b + f * y[i] * a) / h)];
+}
+function curve(r) {
+  const m = Math.max(4, Math.min(r.n - 1, Math.ceil(r.d * 2.2))), W = 460, H = 210, L = 44, B = 34, X = d => L + (W - L - 12) * (d - 1) / (m - 1), Y = v => 10 + (H - B - 10) * (1 - v), step = [1, 2, 5, 10, 20, 50, 100].find(s => m / s <= 8) ?? 200, at = range(m).map(d => d + 1).filter(d => d === 1 || d % step === 0), v = r.curve[r.d - 1], left = X(r.d) > W * .55;
+  get("curve").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Recovered proportion for each number of dimensions. With ${r.d} dimensions, ${Math.round(100 * v)}% are recovered.">
+${[0, .5, 1].map(t => `<path d="M${L} ${Y(t)}H${W - 12}" stroke="var(--rule)"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end">${100 * t}%</text>`).join("")}${at.map(d => `<text x="${X(d)}" y="${H - B + 18}" text-anchor="middle">${d}</text>`).join("")}
+<path d="${range(m).map(d => (d ? "L" : "M") + X(d + 1).toFixed(1) + " " + Y(r.curve[d]).toFixed(1)).join("")}" fill="none" stroke="var(--dot)" stroke-width="2.5"/><path d="M${X(r.d)} ${Y(0)}V${Y(v)}" stroke="var(--own)" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="${X(r.d)}" cy="${Y(v)}" r="6" fill="var(--own)"/>
+<text x="${X(r.d) + (left ? -10 : 10)}" y="${Y(Math.max(0, v - .22))}" text-anchor="${left ? "end" : "start"}" style="fill:var(--own);font-weight:600">${r.d} ${r.d > 1 ? "dimensions" : "dimension"}</text><text x="${(L + W) / 2}" y="${H - 1}" text-anchor="middle">Number of dimensions</text></svg>`;
+}
+
+// ---------------------------------------------------------------- calculation
+let now = { paint: [] }, id = 0, worker = null;
+const message = (text, wrong) => { get("about").textContent = text; get("about").style.color = wrong ? "var(--own)" : ""; };
+let begun = 0, total = null, speed = null, clock = 0;                      // the remaining time: from the part that is finished, and before that from the speed of the last calculation
+function remaining() {
+  const e = (performance.now() - begun) / 1000, s = total === null ? null : Math.max(1, total - e); clearTimeout(clock);
+  get("left").textContent = s === null ? "" : "about " + (s >= 90 ? Math.round(s / 60) + " min" : (s > 20 ? 5 * Math.round(s / 5) : Math.ceil(s)) + " s") + " left"; clock = setTimeout(remaining, 500);
+}
+function finish() { clearTimeout(clock); get("left").textContent = ""; }
+function clear() { finish(); PANELS.forEach(q => { q.P = null; q.t.textContent = ""; plot(q); }); get("result").hidden = true; get("save").disabled = true; get("bar").value = 0; }
+function paint() {
+  const c = now.color === null ? null : now.data.columns.find(q => q.name === now.color); now.group = null;
+  if (!c) { now.paint = now.rows.map(() => getComputedStyle(document.documentElement).getPropertyValue("--dot").trim()); return; }
+  const v = now.rows.map(i => c.values[i]), u = [...new Set(v)];
+  if (c.text || u.length <= 10) { u.sort((a, b) => c.text ? String(a).localeCompare(String(b), "en", { numeric: true }) : a - b); now.group = v.map(x => u.indexOf(x)); now.paint = now.group.map(g => u.length <= 10 ? TEN[g] : turbo(.03 + .94 * g / (u.length - 1))); if (u.length < 2 || u.length > v.length / 3) now.group = null; }
+  else { const w = v.filter(x => !Number.isNaN(x)), a = Math.min(...w), b = Math.max(...w); now.paint = v.map(x => Number.isNaN(x) ? "#999" : turbo(.03 + .94 * (x - a) / (b - a || 1))); }
+}
+function show(q, P) { const T = now.data.truth; q.P = T ? align(P, T) : P; plot(q); const s = T ? common(q.P, T) : now.group ? same(P, now.group) : null; q.t.textContent = s === null ? "" : Math.round(100 * s) + (T ? "% of neighbors recovered" : "% of neighbors in the same group"); q.c.setAttribute("aria-label", q.name + (s === null ? "" : ", " + q.t.textContent)); }
+const numeric = c => c && !c.text && !c.count && !c.known;                  // variables that can be used for the calculation
+function run() {
+  worker?.terminate(); worker = new Worker(new URL("worker.js", import.meta.url), { type: "module" }); const me = ++id; clear(); now.r = null;
+  const D = now.data.columns.filter(c => numeric(c) && c.name !== now.color), N = now.data.columns[0].values.length, r = random(1), pick = (n, k) => { const o = range(n); if (n > k) { for (let i = 0; i < k; i++) { const j = i + Math.floor(r.u() * (n - i)); [o[i], o[j]] = [o[j], o[i]]; } o.length = k; o.sort((a, b) => a - b); } return o; };
+  if (D.length < 2) return message("The data set has fewer than two numeric variables.", true);
+  now.rows = pick(N, LIMIT); const J = pick(D.length, Math.floor(VALUES / now.rows.length)); paint();
+  const size = `${now.rows.length} observations, ${J.length} variables`, part = [N > now.rows.length && `${now.rows.length} of the ${N.toLocaleString("en")} observations`, D.length > J.length && `${J.length} of the ${D.length.toLocaleString("en")} variables`].filter(Boolean);
+  get("note").textContent = (now.data.note ? now.data.note + " " : "") + (part.length ? `This page uses ${part.join(" and ")}, selected at random. The Python package has no such limit.` : ""); message("Calculating: " + size); const work = now.rows.length ** 2 * J.length; begun = performance.now(); total = speed && speed * work; remaining();
+  worker.onerror = () => { if (me === id) finish(), message("This browser cannot run the calculation. Please use a recent version of Chrome, Edge, Firefox, or Safari.", true); };
+  worker.onmessage = ({ data: { id: from, step, value } }) => {
+    if (from !== id) return;
+    if (step === "progress") { get("bar").value = value; total = (performance.now() - begun) / 1000 / value; remaining(); }
+    if (step === "pca") show(PANELS[1], value); if (step === "tsne") show(PANELS[2], value);
+    if (step === "place") { finish(); speed = value.seconds / work; now.r = value; show(PANELS[0], now.data.truth ? value.coordinates.slice(0, 2) : value.visualization); get("d").textContent = value.d; get("recovered").textContent = Math.round(100 * value.recovered) + "%"; get("time").textContent = value.seconds.toFixed(1) + " s"; get("result").hidden = false; curve(value); get("save").disabled = false; get("bar").value = 1; message(size); }
+    if (step === "error") finish(), message(value === "small" ? "PLACE needs at least 10 observations and 2 numeric variables that vary." : value === "memory" ? "There is not enough memory for this data set in the browser. Please use the Python package." : "This browser cannot run the calculation. Please use a recent version of Chrome, Edge, Firefox, or Safari.", true);
+  };
+  worker.postMessage({ id: me, X: J.map(j => Float64Array.from(now.rows, i => D[j].values[i])) });
+}
+function use(data) {
+  now = { data, color: data.color ?? null, paint: [] }; const s = get("color"), list = data.columns.filter(c => !c.count); s.replaceChildren(new Option("none", ""), ...(list.length > 200 ? list.filter(c => c.text || c.name === data.color) : list).map(c => new Option(c.name, c.name))); s.value = now.color ?? ""; get("colors").hidden = false; run();
+}
+get("color").addEventListener("change", e => {
+  const was = now.data.columns.find(c => c.name === now.color), next = now.data.columns.find(c => c.name === e.target.value); now.color = e.target.value || null;
+  if (numeric(was) || numeric(next)) return run();                                                      // the column that gives the colors is not used for the coordinates
+  paint(); PANELS.forEach(q => q.P && show(q, q.P));
+});
+let own = null;                                                            // the file that the visitor chose last
+async function open(file) {
+  own = file; worker?.terminate(); const me = ++id; clear(); now.r = null; get("colors").hidden = true; get("note").textContent = "";
+  if (file.size > 2e7) return message("The file is larger than 20 MB. Please use the Python package.", true);
+  message("Reading the file"); try { const text = await file.text(); if (me !== id) return; const c = parse(text); if (c[0].values.length < 10) return message("The file has fewer than 10 lines.", true); use({ columns: c, color: c.find(q => q.text && new Set(q.values).size <= 30)?.name, note: "" }); } catch (e) { if (me === id) message(e.say ? e.message : "This file could not be read as a table.", true); }
+}
+get("file").addEventListener("change", e => e.target.files[0] && open(e.target.files[0]));      // the picker is emptied when a file is dropped
+for (const t of ["dragenter", "dragover"]) get("drop").addEventListener(t, e => { e.preventDefault(); get("drop").classList.add("over"); }); for (const t of ["dragleave", "drop"]) get("drop").addEventListener(t, e => { e.preventDefault(); get("drop").classList.remove("over"); });
+get("drop").addEventListener("drop", e => { if (e.dataTransfer.files[0]) { get("file").value = ""; open(e.dataTransfer.files[0]); } });
+get("save").addEventListener("click", () => {
+  const r = now.r, Y = r.coordinates.slice(0, r.d), L = [["observation", ...Y.map((_, k) => "coordinate " + (k + 1)), "visualization 1", "visualization 2", "expected error"].join(",")]; for (let i = 0; i < r.n; i++) L.push([now.rows[i] + 1, ...Y.map(y => y[i].toFixed(6)), r.visualization[0][i].toFixed(4), r.visualization[1][i].toFixed(4), r.error[i].toFixed(4)].join(","));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([L.join("\n") + "\n"], { type: "text/csv" })); a.download = "place_coordinates.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4);
+});
+const loaded = {}; let wanted = 0;
+async function choose(i) {
+  wanted = i; const make = EXAMPLES[i][1]; worker?.terminate(); id++; clear(); get("colors").hidden = true; get("note").textContent = ""; get("drop").hidden = !!make; if (!make) { if (own) open(own); else message("Choose a file."); return; }
+  try { message("Loading the data"); loaded[i] ??= await make(); if (wanted === i) use(loaded[i]); } catch (e) { if (wanted === i) message("The data set could not be loaded.", true); }
+}
+EXAMPLES.forEach(([t], i) => { const l = document.createElement("label"), a = document.createElement("input"), b = document.createElement("span"); a.type = "radio"; a.name = "which"; a.id = "which" + i; a.checked = !i; a.addEventListener("change", () => choose(i)); b.textContent = t; l.append(a, b); get("which").append(l); });
+let frame = 0; addEventListener("resize", () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(() => PANELS.forEach(plot)); });
+choose(0);
+</script>
+</body>
+</html>
