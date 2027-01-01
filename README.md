@@ -46,7 +46,7 @@ The page [Complete results](https://doudouzhou.github.io/place/results.html) con
 ## Use it in Python
 
 ```bash
-pip install git+https://github.com/DoudouZhou/place
+pip install place-dr
 ```
 
 ```python

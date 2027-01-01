@@ -5,9 +5,9 @@
 ## Install
 
 ```bash
-pip install git+https://github.com/DoudouZhou/place                          # needs numpy
-pip install "place-dr[fast] @ git+https://github.com/DoudouZhou/place"       # with numba, for a faster visualization
-pip install "place-dr[gpu] @ git+https://github.com/DoudouZhou/place"        # with PyTorch, for a graphics card
+pip install place-dr            # needs numpy
+pip install "place-dr[fast]"    # with numba, for a faster visualization
+pip install "place-dr[gpu]"     # with PyTorch, for a graphics card
 ```
 
 The trained model is part of the package (1.5 MB), so nothing else has to be downloaded.
