@@ -61,10 +61,12 @@ Variables that are computed from the others, such as ratios and weighted sums, h
 * Missing values are imputed by the median of the variable. Represent categorical variables by indicator variables.
 * Seconds for the coordinates plus seconds for the visualization:
 
-| Observations | Variables | Graphics card (NVIDIA RTX PRO 6000) | One CPU core (2.3 GHz) |
+| Observations | Variables | Graphics card (NVIDIA RTX PRO 6000) | One CPU core |
 |---|---|---|---|
-| 300 | 100 | 0.04 + 0.2 | 6.7 + 0.4 |
-| 1000 | 1000 | 0.8 + 0.4 | 169 + 5 |
-| 2000 | 100 | 1.6 + 0.8 | 210 + 21 |
-| 5000 | 100 | 5.6 + 5.8 | 616 + 167 |
-| 10,000 | 100 | 15 + 24 | 1376 + 784 |
+| 300 | 100 | 0.04 + 0.2 | 6.7 + 0.1 |
+| 1000 | 1000 | 0.8 + 0.2 | 169 + 0.6 |
+| 2000 | 100 | 1.3 + 0.2 | 210 + 3 |
+| 5000 | 100 | 4.0 + 0.5 | 616 + 18 |
+| 10,000 | 100 | 8.4 + 2.0 | 1376 + 73 |
+
+  The CPU times are for the installation with numba. The coordinates were timed on an Intel Xeon core with 2.3 GHz and the visualization on one with 2.6 GHz. By default, the visualization uses all cores. Its first call takes about five seconds longer, because the program is compiled.

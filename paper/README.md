@@ -2,6 +2,8 @@
 
 This folder contains the programs of the simulation studies, the analysis of the real data, the tables, and the figures, together with the results that the paper reports. The programs use the released model in `../src/place_dr`. Only the timing on a graphics card uses random parameters, because the time does not depend on their values. Tables and figures whose number starts with S belong to the supplementary material.
 
+The results are those of version 1.0.0 of the package ([commit bfdad0e](https://github.com/DoudouZhou/place/tree/bfdad0e)). Version 1.1.0 computes the visualization faster. For 118 data sets of Table 2, its coordinates are identical, and its visualization keeps 67.4% of the true neighbors on average, compared with 67.0%.
+
 ## Rebuild the tables and figures
 
 ```bash
