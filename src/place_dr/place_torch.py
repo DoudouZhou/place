@@ -135,6 +135,14 @@ def network(P, X, device="cuda", L=6, block=512):
     return N.last(P, f(l.flip(0)), f(V.flip(1)).copy(), f(g), f(u.diagonal(0, 0, 1).T), f(u.mean(1)))
 
 
+@torch.no_grad()
+def cubes(Z, device):
+    """for every observation, the sum of the cubes of its inner products with all observations, with 64 bits"""
+    Z = torch.as_tensor(Z, device=device, dtype=torch.float64)
+    n, p = Z.shape
+    return torch.cat([((Z[i : i + 2000] @ Z.T / p) ** 3).sum(1) for i in range(0, n, 2000)]).cpu().numpy()
+
+
 def _neighbors(Y, targets, device, block):
     """n x n matrix of the neighbor probabilities, averaged over the entropies in targets; the same formulas as _neighbors in place.py.  Distances with 64 bits, the rest with 32 bits"""
     Y = torch.as_tensor(Y, device=device, dtype=torch.float64)
@@ -224,7 +232,7 @@ def _forces(P, y, a, block, W, B):
 
 
 @torch.no_grad()
-def picture(Y, targets, y, steps, early, lr, a, device="cuda", block=2000):
+def picture(Y, targets, y, steps, early, lr, a, device="cuda", block=3000):
     """the visualization; the same formulas as _neighbors and _run in place.py"""
     P = _neighbors(Y, targets, device, block)
     y = torch.as_tensor(y, device=device, dtype=torch.float32)

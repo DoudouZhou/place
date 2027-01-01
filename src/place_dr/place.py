@@ -493,11 +493,16 @@ def _z(X):
     return (X - X.mean(0)) / np.where(s > 1e-12, s, np.inf)
 
 
-def _canon(X):
+def _canon(X, device=None):
     """An order of the observations and an order and a sign of the variables that depend on the data alone, so that the result does not depend on how the data set was written down."""
     Z = _z(X)
     n, p = Z.shape
-    k = np.concatenate([((Z[i : i + 2000] @ Z.T / p) ** 3).sum(1) for i in range(0, n, 2000)])
+    if device is None:
+        k = np.concatenate([((Z[i : i + 2000] @ Z.T / p) ** 3).sum(1) for i in range(0, n, 2000)])
+    else:
+        from . import place_torch as T_
+
+        k = T_.cubes(Z, device)
     k = np.round(k / (np.abs(k).max() or 1.0), 12)
     o = np.argsort(k, kind="stable") if len(np.unique(k)) == n else np.lexsort(np.vstack([X.T[::-1], k]))
     X = X[o]
@@ -518,7 +523,7 @@ def fit(X, path=None, gain=0.01, rows=None, anchors=None, seed=0, device=None):
     n, p = X.shape
     rows = rows or int(np.clip(5e6 // p, 300, 1000))
     anchors = anchors or rows // 2
-    o, X = _canon(X)
+    o, X = _canon(X, device)
     back = np.argsort(o)  # smaller parts when there are many variables, to limit the memory
     if n <= rows:
         V, l, e = network(P, _z(X))

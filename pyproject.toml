@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "place-dr"
-version = "1.0.0"
+version = "1.1.0"
 description = "PLACE: a foundation model for dimension reduction"
 readme = "README.md"
 requires-python = ">=3.10"
