@@ -62,3 +62,35 @@ def test_torch_visualization_is_finite():
             assert y.shape == (len(x), d)
             assert np.isfinite(y).all()
             assert np.linalg.norm(y - y.mean(axis=0)) > 0
+
+
+def test_visualization_formulas_agree():
+    from place_dr import place as N
+
+    r = np.random.default_rng(2)
+    Y = r.normal(size=(120, 4))
+    Y[:40] = Y[0]  # repeated observations
+    targets = [np.log(2.0**j) for j in range(1, 6)]
+    P = N._neighbors_np(Y, targets)
+    assert np.allclose(P, P.T) and abs(P.sum() - 1) < 1e-5
+    others = [(N._neighbors(Y, targets), N._forces)]
+    try:
+        import torch
+        from place_dr import place_torch as T
+
+        W, B = torch.empty(50**2), torch.empty(50**2)
+        others.append(
+            (
+                T._neighbors(Y, targets, "cpu", 50).numpy(),
+                lambda P, y, a: T._forces(torch.tensor(P), torch.tensor(y, dtype=torch.float32), a, 50, W, B),
+            )
+        )
+    except ImportError:
+        pass
+    for Q, forces in others:
+        assert np.allclose(Q, P, rtol=2e-3)
+        for d in (2, 3):
+            y = r.normal(size=(120, d)) * 3
+            A, R, Z = N._forces_np(P, y, d - 1.0)
+            a, b, z = (np.asarray(t) for t in forces(Q, y, d - 1.0))
+            assert np.allclose(a - b / z, A - R / Z, atol=2e-3 * np.abs(A - R / Z).max())

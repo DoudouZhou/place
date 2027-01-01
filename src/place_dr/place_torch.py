@@ -135,44 +135,106 @@ def network(P, X, device="cuda", L=6, block=512):
     return N.last(P, f(l.flip(0)), f(V.flip(1)).copy(), f(g), f(u.diagonal(0, 0, 1).T), f(u.mean(1)))
 
 
+def _neighbors(Y, targets, device, block):
+    """n x n matrix of the neighbor probabilities, averaged over the entropies in targets; the same formulas as _neighbors in place.py.  Distances with 64 bits, the rest with 32 bits"""
+    Y = torch.as_tensor(Y, device=device, dtype=torch.float64)
+    n = len(Y)
+    k = min(n - 2, 30)
+    q = (Y**2).sum(1)
+    P = torch.empty((n, n), device=device)
+    for i in range(0, n, block):
+        r = torch.arange(i, min(i + block, n), device=device)
+        D = torch.addmm(q[r, None] + q, Y[r], Y.T, alpha=-2).clamp_(min=0)
+        D[r - i, r] = torch.inf
+        x = D.topk(k + 1, 1, largest=False)[0]
+        m = x[:, :1]
+        s = x[:, k:] - m
+        D -= m
+        D[r - i, r] = 0
+        far = D.max(1, keepdim=True)[0]
+        if bool((s <= 1e-12 * far).any()):  # many repeated observations: the first later distance that is not zero
+            s = torch.where(s <= 1e-12 * far, torch.where(D > 1e-12 * far, D, torch.inf).min(1, keepdim=True)[0], s)
+            s = torch.where(torch.isinf(s), 1.0, s)
+        D = (D / s).float()
+        t = torch.zeros((len(r), 1), device=device)
+        p = torch.zeros_like(D)
+        u, e = torch.empty_like(D), torch.empty_like(D)
+        for h in targets:
+            lo, hi = torch.full_like(t, -40.0), torch.full_like(t, 20.0)
+            for _ in range(60):
+                torch.mul(D, torch.exp(t), out=u)
+                torch.neg(u, out=e).exp_()
+                e[r - i, r] = 0
+                Z = e.sum(1, keepdim=True)
+                e.mul_(u)
+                m1 = e.sum(1, keepdim=True) / Z
+                v = e.mul_(u).nan_to_num_(0.0).sum(1, keepdim=True) / Z - m1**2
+                x = torch.log(Z) + m1 - h
+                lo, hi = torch.where(x > 0, t, lo), torch.where(x > 0, hi, t)
+                new = t + x / v
+                new = torch.where((new > lo) & (new < hi), new, (lo + hi) / 2)
+                done = (x.abs() < 1e-5) | (hi - lo < 1e-5)
+                t = torch.where(done, t, new)
+                if bool(done.all()):
+                    break
+            torch.mul(D, -torch.exp(t), out=e).exp_()
+            e[r - i, r] = 0
+            p += e.div_(e.sum(1, keepdim=True))
+        P[i : i + block] = p
+    for i in range(0, n, block):  # symmetric, with sum one
+        for j in range(i, n, block):
+            A = (P[i : i + block, j : j + block] + P[j : j + block, i : i + block].T) / (2 * n * len(targets))
+            P[i : i + block, j : j + block] = A.clamp_(min=1e-12)
+            P[j : j + block, i : i + block] = A.T
+    return P
+
+
+def _forces(P, y, a, block, W, B):
+    """the same sums as _forces in place.py.  The matrices are symmetric, so every pair of blocks is computed once; W and B are working memory"""
+    n, d = y.shape
+    A, R, Z = torch.zeros_like(y), torch.zeros_like(y), 0.0
+    one = torch.cat([y, torch.ones_like(y[:, :1])], 1)
+    for i in range(0, n, block):
+        I = slice(i, min(i + block, n))
+        for j in range(i, n, block):
+            J = slice(j, min(j + block, n))
+            size = (I.stop - i) * (J.stop - j)
+            w, b = (M[:size].view(I.stop - i, J.stop - j) for M in (W, B))
+            torch.sub(y[I, 0, None], y[None, J, 0], out=w).square_()
+            for l in range(1, d):
+                torch.sub(y[I, l, None], y[None, J, l], out=b)
+                w.addcmul_(b, b)
+            if a != 1:
+                w /= a
+            w.add_(1).reciprocal_()
+            if a == 1:
+                k = w
+            else:
+                k = w ** ((a + 1) / 2)
+            Z = Z + k.sum() * (1 if i == j else 2)
+            torch.mul(P[I, J], w, out=b)
+            k = k.mul_(w) if a != 1 else w.square_()
+            for S, M in ((A, b), (R, k)):
+                s = M @ one[J]
+                S[I] += s[:, d:] * y[I] - s[:, :d]
+                if i != j:
+                    s = M.T @ one[I]
+                    S[J] += s[:, d:] * y[J] - s[:, :d]
+    return A, R, Z - n
+
+
 @torch.no_grad()
-def picture(D, targets, y, steps, early, lr, a, device="cuda"):
-    """neighbor probabilities, averaged over the entropies in targets, and the gradient steps of the visualization; the same formulas as _cond and _run in place.py"""
-    D = torch.as_tensor(D, device=device, dtype=torch.float64)
-    n = len(D)
-    off = ~torch.eye(n, dtype=torch.bool, device=device)
-    D = D - torch.where(off, D, torch.inf).min(1, keepdim=True)[0]
-    s = torch.sort(torch.where(off, D, torch.inf), 1)[0][:, min(n - 2, 30)] + 1e-300
-    P = torch.zeros_like(D)
-    # After row shifting the diagonal can be negative. Avoid overflow before applying the mask.
-    D = D.masked_fill(~off, 0.0)
-    for Hh in targets:
-        lo, hi = torch.full((n,), -20.0, device=device, dtype=torch.float64), torch.full(
-            (n,), 20.0, device=device, dtype=torch.float64
-        )
-        for _ in range(60):
-            b = (torch.exp((lo + hi) / 2) / s)[:, None]
-            e = torch.exp(-b * D) * off
-            Z = e.sum(1)
-            up = torch.log(Z) + (e * D * b).sum(1) / Z > Hh
-            m = (lo + hi) / 2
-            lo = torch.where(up, m, lo)
-            hi = torch.where(up, hi, m)
-        e = torch.exp(-(torch.exp((lo + hi) / 2) / s)[:, None] * D) * off
-        P += e / e.sum(1, keepdim=True) / len(targets)
-    P = torch.clamp((P + P.T) / (2 * n), min=1e-12)
-    y = torch.as_tensor(y, device=device, dtype=torch.float64)
-    v = torch.zeros_like(y)
-    g = torch.ones_like(y)
-    ex, c = (a + 1) / 2, 2 * (a + 1) / a
+def picture(Y, targets, y, steps, early, lr, a, device="cuda", block=2000):
+    """the visualization; the same formulas as _neighbors and _run in place.py"""
+    P = _neighbors(Y, targets, device, block)
+    y = torch.as_tensor(y, device=device, dtype=torch.float32)
+    v, g = torch.zeros_like(y), torch.ones_like(y)
+    c = 2 * (a + 1) / a
+    W, B = (torch.empty(min(block, len(y)) ** 2, device=device) for _ in range(2))
     for t in range(steps):
-        s = (y**2).sum(1)
-        w = 1 / (1 + torch.clamp(s[:, None] + s[None] - 2 * y @ y.T, min=0) / a)
-        w.fill_diagonal_(0)
-        k = w if a == 1 else w**ex
-        M = c * ((12.0 if t < early else 1.0) * P - k / k.sum()) * w
-        G = M.sum(1)[:, None] * y - M @ y
+        A, R, Z = _forces(P, y, a, block, W, B)
+        G = c * ((12.0 if t < early else 1.0) * A - R / Z)
         g = torch.where(G * v < 0, g + 0.2, torch.clamp(g * 0.8, min=0.01))
         v = (0.5 if t < early else 0.8) * v - lr * g * G
         y = y + v
-    return y.cpu().numpy()
+    return y.cpu().numpy().astype(float)

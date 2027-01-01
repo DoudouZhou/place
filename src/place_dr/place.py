@@ -215,121 +215,214 @@ def last(P, l, V, g, own_, mean_):
 
 
 # ---------------------------------------------------------------- the map: neighbor probabilities as in t-SNE, averaged over the perplexities 2, 4, 8, ..., n/2
-def _cond_np(D, H):
-    n = len(D)
-    D = D + np.diag([np.inf] * n)
-    D = D - D.min(1, keepdims=True)
-    s = np.sort(D, 1)[:, min(n - 2, 30)] + 1e-300
-    lo, hi = np.full(n, -20.0), np.full(n, 20.0)
-    E = np.where(np.isinf(D), 0, D)
-    for _ in range(60):
-        b = np.exp((lo + hi) / 2) / s
-        e = np.exp(-b[:, None] * D)
-        Z = e.sum(1)
-        up = np.log(Z) + (e * E).sum(1) * b / Z > H
-        m = (lo + hi) / 2
-        lo = np.where(up, m, lo)
-        hi = np.where(up, hi, m)
-    e = np.exp(-(np.exp((lo + hi) / 2) / s)[:, None] * D)
-    return e / e.sum(1, keepdims=True)
+def _sharp(x, lo, hi, t):
+    """One step to the log precision t at which the neighbor probabilities have a given entropy: Newton's method, or bisection if the step leaves the interval [lo, hi].
+    x: entropy minus the given entropy, and the derivative of the entropy, at t."""
+    lo, hi = np.where(x[0] > 0, t, lo), np.where(x[0] > 0, hi, t)
+    with np.errstate(all="ignore"):
+        u = t - x[0] / x[1]
+    return lo, hi, np.where((u > lo) & (u < hi), u, (lo + hi) / 2)
 
 
-def _run_np(P, y, steps, early, lr, a):
-    v = np.zeros_like(y)
-    g = np.ones_like(y)
-    e = (a + 1) / 2
-    c = 2 * (a + 1) / a
-    for t in range(steps):
-        s = (y**2).sum(1)
-        w = 1 / (1 + np.maximum(s[:, None] + s[None] - 2 * y @ y.T, 0) / a)
-        np.fill_diagonal(w, 0)
-        k = w if a == 1 else w**e
-        M = c * ((12.0 if t < early else 1.0) * P - k / k.sum()) * w
-        G = M.sum(1)[:, None] * y - M @ y
-        g = np.where(G * v < 0, g + 0.2, np.maximum(g * 0.8, 0.01))
-        v = (0.5 if t < early else 0.8) * v - lr * g * G
-        y = y + v
-    return y
+def _scale(x):
+    """the distance to the 31st neighbor, or to the first later one that is not zero if there are many repeated observations.  x: sorted distances, the last one is not used"""
+    n = x.shape[1]
+    j = ((np.arange(n) >= min(n - 2, 30)) & (x > 1e-12 * x[:, n - 2, None])).argmax(1)
+    s = x[np.arange(len(x)), j]
+    return np.where((s > 0) & (j < n - 1), s, 1.0)
+
+
+def _neighbors_np(Y, targets):
+    """n x n matrix of the neighbor probabilities, symmetric, with sum one"""
+    n = len(Y)
+    P = np.zeros((n, n), np.float32)
+    q = (Y**2).sum(1)
+    for i in range(0, n, 500):
+        r = np.arange(i, min(i + 500, n))
+        D = np.maximum(q[r, None] + q - 2 * Y[r] @ Y.T, 0)
+        D[r - i, r] = np.inf
+        D -= D.min(1, keepdims=True)
+        D /= _scale(np.sort(D, 1))[:, None]
+        E = np.where(np.isinf(D), 0, D)
+        t = np.zeros(len(r))
+        for h in targets:
+            lo, hi = np.full(len(r), -40.0), np.full(len(r), 20.0)
+            for _ in range(60):
+                b = np.exp(t)[:, None]
+                e = np.exp(-b * D)
+                Z = e.sum(1)
+                e *= E
+                m = e.sum(1) / Z
+                x = np.log(Z) + b[:, 0] * m - h, -(b[:, 0] ** 2) * ((e * E).sum(1) / Z - m**2)
+                lo, hi, u = _sharp(x, lo, hi, t)
+                done = (np.abs(x[0]) < 1e-9) | (hi - lo < 1e-9)
+                t = np.where(done, t, u)
+                if done.all():
+                    break
+            e = np.exp(-np.exp(t)[:, None] * D)
+            P[r] += e / e.sum(1, keepdims=True)
+    return _symmetric(P, len(targets))
+
+
+def _symmetric(P, k):
+    n = len(P)
+    for i in range(0, n, 1000):
+        for j in range(i, n, 1000):
+            A = (P[i : i + 1000, j : j + 1000] + P[j : j + 1000, i : i + 1000].T) / (2 * n * k)
+            P[i : i + 1000, j : j + 1000] = A = np.maximum(A, 1e-12)
+            P[j : j + 1000, i : i + 1000] = A.T
+    return P
+
+
+def _forces_np(P, y, a):
+    """for every observation, the sums of P w (y_i - y_j) and of k w (y_i - y_j), with w = 1 / (1 + |y_i - y_j|^2 / a) and k = w^((a + 1) / 2), and the sum of k"""
+    n = len(y)
+    A, R, Z = np.zeros_like(y), np.zeros_like(y), 0.0
+    for i in range(0, n, 500):
+        u = y[i : i + 500]
+        w = 1 / (1 + ((u[:, None] - y[None]) ** 2).sum(2) / a)
+        k = w if a == 1 else w ** ((a + 1) / 2)
+        Z += k.sum() - len(u)
+        k = k * w
+        w = P[i : i + 500] * w
+        A[i : i + 500] = w.sum(1)[:, None] * u - w @ y
+        R[i : i + 500] = k.sum(1)[:, None] * u - k @ y
+    return A, R, Z
 
 
 if _nb:
     _keep = __name__.endswith("place")  # compiled code is kept on disk only under the file's own name
 
-    @_nb.njit(cache=_keep)
-    def _cond(D, H):
-        n = len(D)
-        P = np.zeros((n, n))
-        for i in range(n):
-            m = np.inf
-            for j in range(n):
-                if j != i and D[i, j] < m:
-                    m = D[i, j]
-            s = np.sort(D[i])[min(n - 1, 31)] - m + 1e-300
-            lo, hi = -20.0, 20.0
-            for _ in range(60):
-                b = np.exp((lo + hi) / 2) / s
-                Z = 0.0
-                a = 0.0
+    @_nb.njit(parallel=True, fastmath=True, cache=_keep)
+    def _rows(Y, targets, P):
+        n, K = Y.shape
+        T = Y.T.copy()
+        for i in _nb.prange(n):
+            D = np.zeros(n)
+            for k in range(K):
+                c = T[k, i]
+                z = T[k]
                 for j in range(n):
-                    if j != i:
-                        e = np.exp(-b * (D[i, j] - m))
+                    D[j] += (z[j] - c) * (z[j] - c)
+            D[i] = 1e300
+            o = np.argsort(D)
+            x = D[o]
+            m0 = x[0]
+            k = min(n - 2, 30)
+            while k < n - 2 and x[k] - m0 <= 1e-12 * (x[n - 2] - m0):  # many repeated observations
+                k += 1
+            s = x[k] - m0
+            s = s if s > 0 else 1.0
+            for j in range(n - 1):
+                x[j] = (x[j] - m0) / s
+            p = np.zeros(n)
+            t = 0.0
+            for h in targets:
+                lo, hi = -40.0, 20.0
+                for _ in range(60):
+                    b = np.exp(t)
+                    Z = m = v = 0.0
+                    for j in range(n - 1):
+                        u = b * x[j]
+                        if u > 40.0:
+                            break
+                        e = np.exp(-u)
                         Z += e
-                        a += e * b * (D[i, j] - m)
-                if np.log(Z) + a / Z > H:
-                    lo = (lo + hi) / 2
-                else:
-                    hi = (lo + hi) / 2
-            for j in range(n):
-                if j != i:
-                    P[i, j] = np.exp(-b * (D[i, j] - m)) / Z
-        return P
+                        m += e * u
+                        v += e * u * u
+                    m /= Z
+                    v = v / Z - m * m
+                    f = np.log(Z) + m - h
+                    if f > 0:
+                        lo = t
+                    else:
+                        hi = t
+                    if abs(f) < 1e-9 or hi - lo < 1e-9:
+                        break
+                    u = t + f / v if v > 1e-12 else 1e9
+                    t = u if lo < u < hi else (lo + hi) / 2
+                b = np.exp(t)
+                Z = 0.0
+                for c in (0, 1):  # the sum, then the probabilities
+                    for j in range(n - 1):
+                        u = b * x[j]
+                        if u > 40.0:
+                            break
+                        if c:
+                            p[j] += np.exp(-u) / Z
+                        else:
+                            Z += np.exp(-u)
+            for j in range(n - 1):
+                P[i, o[j]] = p[j]
 
-    @_nb.njit(fastmath=True, cache=_keep)
-    def _run(P, y, steps, early, lr, a):
+    def _neighbors(Y, targets):
+        P = np.zeros((len(Y), len(Y)), np.float32)
+        _rows(np.ascontiguousarray(Y), np.asarray(targets), P)
+        return _symmetric(P, len(targets))
+
+    @_nb.njit(parallel=True, fastmath=True, cache=_keep)
+    def _pull(P, x, y, z, a, A, R, S):
+        n = len(x)
+        a_ = np.float32(1 / a)
+        one = np.float32(1)
+        for i in _nb.prange(n):
+            p = P[i]
+            xi, yi, zi = x[i], y[i], z[i]
+            s = a0 = a1 = a2 = r0 = r1 = r2 = np.float32(0)
+            if a == 1.0:
+                for j in range(n):
+                    dx, dy = xi - x[j], yi - y[j]
+                    w = one / (one + dx * dx + dy * dy)
+                    s += w
+                    u = p[j] * w
+                    v = w * w
+                    a0 += u * dx
+                    a1 += u * dy
+                    r0 += v * dx
+                    r1 += v * dy
+            else:
+                for j in range(n):
+                    dx, dy, dz = xi - x[j], yi - y[j], zi - z[j]
+                    w = one / (one + (dx * dx + dy * dy + dz * dz) * a_)
+                    k = w * np.sqrt(w)
+                    s += k
+                    u = p[j] * w
+                    v = k * w
+                    a0 += u * dx
+                    a1 += u * dy
+                    a2 += u * dz
+                    r0 += v * dx
+                    r1 += v * dy
+                    r2 += v * dz
+            A[i, 0], A[i, 1], A[i, 2] = a0, a1, a2
+            R[i, 0], R[i, 1], R[i, 2] = r0, r1, r2
+            S[i] = s - one
+
+    def _forces(P, y, a):
         n, d = y.shape
-        v = np.zeros_like(y)
-        gain = np.ones_like(y)
-        G = np.zeros_like(y)
-        q = np.zeros((n, n))
-        e = -(a + 1) / 2
-        c = 2 * (a + 1) / a
-        for t in range(steps):
-            ee = 12.0 if t < early else 1.0
-            mom = 0.5 if t < early else 0.8
-            Z = 0.0
-            for i in range(n):
-                for j in range(i):
-                    s = 0.0
-                    for k in range(d):
-                        s += (y[i, k] - y[j, k]) ** 2
-                    w = 1 / (1 + s / a)
-                    q[i, j] = w
-                    Z += 2 * (w if a == 1.0 else w ** (-e))
-            G[:] = 0.0
-            for i in range(n):
-                for j in range(i):
-                    w = q[i, j]
-                    m = c * (ee * P[i, j] - (w if a == 1.0 else w ** (-e)) / Z) * w
-                    for k in range(d):
-                        g = m * (y[i, k] - y[j, k])
-                        G[i, k] += g
-                        G[j, k] -= g
-            for i in range(n):
-                for k in range(d):
-                    gain[i, k] = gain[i, k] + 0.2 if G[i, k] * v[i, k] < 0 else max(gain[i, k] * 0.8, 0.01)
-                    v[i, k] = mom * v[i, k] - lr * gain[i, k] * G[i, k]
-                    y[i, k] += v[i, k]
-        return y
+        if d > 3:
+            return _forces_np(P, y, a)
+        q = np.zeros((3, n), np.float32)
+        q[:d] = y.T
+        A, R, S = np.zeros((n, 3), np.float32), np.zeros((n, 3), np.float32), np.zeros(n, np.float32)
+        _pull(P, q[0], q[1], q[2], a, A, R, S)
+        return A[:, :d], R[:, :d], S.sum(dtype=float)
 
 else:
-    _cond, _run = _cond_np, _run_np
+    _neighbors, _forces = _neighbors_np, _forces_np
 
 
-def _sq(C):
-    s = (C**2).sum(1)
-    D = np.maximum(s[:, None] + s[None] - 2 * C @ C.T, 0)
-    np.fill_diagonal(D, 0)
-    return D
+def _run(P, y, steps, early, lr, a):
+    """gradient steps of the visualization"""
+    v, g = np.zeros_like(y), np.ones_like(y)
+    c = 2 * (a + 1) / a
+    for t in range(steps):
+        A, R, Z = _forces(P, y, a)
+        G = c * ((12.0 if t < early else 1.0) * A - R / Z)
+        g = np.where(G * v < 0, g + 0.2, np.maximum(g * 0.8, 0.01))
+        v = (0.5 if t < early else 0.8) * v - lr * g * G
+        y = y + v
+    return y
 
 
 def _axes(V, l):
@@ -358,7 +451,6 @@ class Result:
         """A visualization in d = 2 or 3 dimensions that aims to preserve the neighborhoods.  perplexity: effective number of neighbors, if a single one is wanted.  Otherwise all of them have the same weight."""
         n = self.n
         Y = self._Y[:, (self._Y**2).sum(0) > 1e-10 * (self._Y**2).sum()]
-        D = _sq(Y)
         target = [
             np.log(k)
             for k in ([float(perplexity)] if perplexity else [2.0**j for j in range(1, 40) if 2.0**j <= n / 2])
@@ -370,13 +462,8 @@ class Result:
         if self._device is not None:
             from . import place_torch as T_
 
-            return T_.picture(D, target, y, *step, self._device)[self._back]
-        P = np.zeros((n, n))
-        for t in target:  # one matrix at a time, because each needs 8 n^2 bytes
-            P += _cond(D, t)
-        P /= len(target)
-        P = np.maximum((P + P.T) / (2 * n), 1e-12)
-        return _run(P.copy(), y.copy(), *step)[self._back]
+            return T_.picture(Y, target, y, *step, self._device)[self._back]
+        return _run(_neighbors(Y, target), y, *step)[self._back]
 
     position, map = coordinates, visualization  # the names in the programs of the paper
 
