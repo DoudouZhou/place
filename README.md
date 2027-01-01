@@ -6,7 +6,7 @@
 
 <a href="https://doudouzhou.github.io/place"><img src="docs/figures/demo.gif" width="880" alt="Animation: 1,000 points spell a word and turn into the rows of a table. From the table, PCA, t-SNE, and UMAP show clouds of points, and PLACE shows the word."></a>
 
-[**Play the demo**](https://doudouzhou.github.io/place) &nbsp;|&nbsp; [**Run it on your own data**](https://doudouzhou.github.io/place/try.html) &nbsp;|&nbsp; [**Paper**](https://arxiv.org/abs/2612.48748) &nbsp;|&nbsp; [**How to use it**](USAGE.md)
+[**Play the demo**](https://doudouzhou.github.io/place) &nbsp;|&nbsp; [**Run it on your own data**](https://doudouzhou.github.io/place/try.html) &nbsp;|&nbsp; [**Paper**](https://arxiv.org/abs/2612.48748) &nbsp;|&nbsp; [**Hugging Face**](https://huggingface.co/ddzhou/PLACE) &nbsp;|&nbsp; [**How to use it**](USAGE.md)
 
 </div>
 
